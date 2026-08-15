@@ -43,6 +43,22 @@ describe('initMap', () => {
   });
 });
 
+describe('locate me (click on empty map)', () => {
+  it('drops a here-marker and flies to house level on the first click', () => {
+    const spy = vi.spyOn(mv.map, 'flyTo');
+    mv.map.fire('click', { latlng: { lat: 59.955, lng: 10.75 } });
+    expect(spy).toHaveBeenCalledWith({ lat: 59.955, lng: 10.75 }, 18, expect.objectContaining({ animate: true }));
+    expect(document.querySelector('.here-marker')).not.toBeNull();
+    spy.mockRestore();
+  });
+
+  it('reuses the same marker (re-zooms) on a later click instead of adding another', () => {
+    mv.map.fire('click', { latlng: { lat: 59.956, lng: 10.751 } });
+    mv.map.fire('click', { latlng: { lat: 59.957, lng: 10.752 } });
+    expect(document.querySelectorAll('.here-marker').length).toBe(1);
+  });
+});
+
 describe('markerStyle', () => {
   it('uses the base style for unselected houses', () => {
     selectedId = null;

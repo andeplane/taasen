@@ -9,6 +9,13 @@ const BASE_STYLE: L.CircleMarkerOptions = { radius: 5.2, color: 'rgba(255,255,25
 const SEL_STYLE: L.CircleMarkerOptions = { radius: 8, color: '#ffffff', weight: 2.2, fillOpacity: .95 };
 const HOVER_STYLE: L.CircleMarkerOptions = { radius: 11, color: '#ffffff', weight: 3, fillColor: '#ff3b6b' };
 
+// "you are here": tapping empty map fills the view with a house or two
+const HERE_ZOOM = 18;
+const hereIcon = L.divIcon({
+  className: 'here-marker', html: '<span class="here-pulse"></span><span class="here-dot"></span>',
+  iconSize: [22, 22], iconAnchor: [11, 11],
+});
+
 export interface MapView {
   map: L.Map;
   markerStyle(h: House): L.CircleMarkerOptions;
@@ -72,11 +79,20 @@ export function initMap(opts: MapViewOptions): MapView {
     // autoPan off: the popup is repositioned into view instead of scrolling the map
     const m = L.circleMarker([h.lat, h.lon], markerStyle(h))
       .bindPopup(() => popupHtml(h), { autoPan: false });
-    m.on('click', () => opts.onMarkerClick(h));
+    // stop this from also reaching the map's own click handler (locate-me below)
+    m.on('click', e => { L.DomEvent.stopPropagation(e); opts.onMarkerClick(h); });
     m.addTo(map);
     h.marker = m;
   });
   map.fitBounds(L.latLngBounds(houses.map(h => [h.lat, h.lon])), { padding: [20, 20] });
+
+  // "locate me": click anywhere on the map (not on a house) to zoom to house level there
+  let hereMarker: L.Marker | null = null;
+  map.on('click', e => {
+    if (hereMarker) hereMarker.setLatLng(e.latlng);
+    else hereMarker = L.marker(e.latlng, { icon: hereIcon, interactive: false, keyboard: false }).addTo(map);
+    map.flyTo(e.latlng, HERE_ZOOM, { animate: true, duration: .8 });
+  });
 
   // Keep popups fully inside the map container by translating them, never by panning the map.
   map.on('popupopen', e => {
