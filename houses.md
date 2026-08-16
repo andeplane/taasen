@@ -1,6 +1,6 @@
 # Tåsen/Korsvoll — property knowledge graph
 
-Area: **bydel Nordre Aker, Oslo** (kommune 0301). Generated 2026-07-10.
+Area: **bydel Nordre Aker, Oslo** (kommune 0301). Generated 2026-08-16.
 
 Data are property-level, from Kartverket's open registers and 1881
 Eiendomspriser (latest tinglysingsdato and registered buyer/transferee — no
@@ -12,8 +12,8 @@ login). The dataset contains personal names and is for **private/local use**.
 
 ## Summary
 
-- **1803 address points** map to **1374 distinct properties**.
-- Housing mix (by distinct property): **692 Enebolig**, **408 Tomannsbolig**, **204 Rekkehus/småhus**, **19 Leilighetsbygg**, **51 Ukjent/annet**.
+- **2375 address points** map to **1697 distinct properties**.
+- Housing mix (by distinct property): **830 Enebolig**, **534 Tomannsbolig**, **228 Rekkehus/småhus**, **23 Leilighetsbygg**, **81 Ukjent/annet**.
 
 | Street | Addresses | Properties | Enebolig | Tomannsbolig | Rekkehus/småhus | Leilighetsbygg | Annet |
 |---|--:|--:|--:|--:|--:|--:|--:|
@@ -57,6 +57,20 @@ login). The dataset contains personal names and is for **private/local use**.
 | Rødbråtbakken | 9 | 9 | 6 | 3 | 0 | 0 | 0 |
 | Krokusveien | 22 | 20 | 12 | 8 | 0 | 0 | 0 |
 | Øvre Langås vei | 33 | 24 | 19 | 0 | 4 | 0 | 1 |
+| Irisveien | 39 | 33 | 8 | 19 | 2 | 0 | 4 |
+| Kløverveien | 11 | 10 | 7 | 0 | 0 | 0 | 3 |
+| Syrenveien | 21 | 19 | 11 | 6 | 0 | 0 | 2 |
+| Humleveien | 23 | 23 | 13 | 9 | 0 | 0 | 1 |
+| Nils Lauritssøns vei | 94 | 73 | 33 | 23 | 9 | 2 | 6 |
+| Østhellinga | 18 | 12 | 6 | 4 | 1 | 0 | 1 |
+| Løvåsveien | 10 | 5 | 2 | 2 | 1 | 0 | 0 |
+| Tåsen allé | 25 | 21 | 0 | 19 | 1 | 0 | 1 |
+| Claus Borchs vei | 19 | 16 | 6 | 9 | 0 | 0 | 1 |
+| Bredo Stabells vei | 27 | 3 | 1 | 0 | 2 | 0 | 0 |
+| Ugleveien | 18 | 9 | 5 | 2 | 2 | 0 | 0 |
+| Jutulveien | 58 | 11 | 0 | 2 | 6 | 1 | 2 |
+| Pastor Fangens vei | 47 | 28 | 9 | 10 | 2 | 1 | 5 |
+| John Colletts allé | 162 | 74 | 38 | 24 | 7 | 0 | 5 |
 
 ## Per-address detail
 
@@ -126,31 +140,31 @@ login). The dataset contains personal names and is for **private/local use**.
 | Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
 |---|---|--:|---|--:|---|---|---|---|
 | 2 | Ukjent/annet | 3223 | over 100 m² | 2002 | 47/371 | 0462 | 1883-05-04 | – |
-| 10A | Rekkehus/småhus | 14793 | over 50 m² | 1920 | 47/53 | 0853 | 2026-04-07 | Joar Slettan,Kristin Sønnesyn Berg |
-| 10B | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-04-07 | Joar Slettan,Kristin Sønnesyn Berg |
-| 10C | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-04-07 | Joar Slettan,Kristin Sønnesyn Berg |
-| 10D | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-04-07 | Joar Slettan,Kristin Sønnesyn Berg |
-| 12 | Rekkehus/småhus | 14793 | over 70 m² | 1919 | 47/53 | 0853 | 2026-04-07 | Joar Slettan,Kristin Sønnesyn Berg |
+| 10A | Rekkehus/småhus | 14793 | over 50 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 10B | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 10C | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 10D | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 12 | Rekkehus/småhus | 14793 | over 70 m² | 1919 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
 | 13 | Ukjent/annet | 1106 | – | – | 53/465 | 0853 | 2004-04-20 | – |
-| 14A | Tomannsbolig | 12059 | over 150 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 14B | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 14C | Tomannsbolig | 12059 | – | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 14D | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 14E | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 14F | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 14G | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 14H | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
+| 14A | Tomannsbolig | 12059 | over 150 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 14B | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 14C | Tomannsbolig | 12059 | – | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 14D | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 14E | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 14F | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 14G | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 14H | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
 | 15A | Rekkehus/småhus | 1648 | over 70 m² | 1926 | 53/99 | 0853 | 2021-04-14 | Karin Helgøy |
 | 15B | Rekkehus/småhus | 1648 | over 50 m² | 1926 | 53/99 | 0853 | 2021-04-14 | Karin Helgøy |
-| 16A | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 16B | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
+| 16A | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 16B | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
 | 17A | Rekkehus/småhus | 1315 | over 50 m² | 1925 | 53/100 | 0853 | 2023-03-06 | Linn Tale Haugen,Øystein Austad |
 | 17C | Rekkehus/småhus | 1315 | over 150 m² | 1925 | 53/100 | 0853 | 2023-03-06 | Linn Tale Haugen,Øystein Austad |
 | 17D | Rekkehus/småhus | 1315 | over 50 m² | 1925 | 53/100 | 0853 | 2023-03-06 | Linn Tale Haugen,Øystein Austad |
-| 18A | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 18B | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 18C | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
-| 18D | Tomannsbolig | 12059 | over 150 m² | 1920 | 47/56 | 0853 | 2021-04-09 | Tone Hjelt Jensen |
+| 18A | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 18B | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 18C | Tomannsbolig | 12059 | over 70 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 18D | Tomannsbolig | 12059 | over 150 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
 | 19A | Enebolig | 1337 | over 200 m² | 1922 | 53/50 | 0853 | 2023-04-04 | Tvetydig – seksjonert/flere treff |
 | 19B | Enebolig | 1337 | over 100 m² | 2022 | 53/50 | 0853 | 2023-04-04 | Tvetydig – seksjonert/flere treff |
 | 19C | Enebolig | 1337 | over 100 m² | 2022 | 53/50 | 0853 | 2023-04-04 | Tvetydig – seksjonert/flere treff |
@@ -168,12 +182,12 @@ login). The dataset contains personal names and is for **private/local use**.
 | 32 | Ukjent/annet | 5878 | – | – | 53/8 | 0870 | 1915-12-03 | Oslo Kommune |
 | 33A | Rekkehus/småhus | 8327 | over 100 m² | 1925 | 53/121 | 0870 | 2026-07-06 | Patricia See Yan Natvig,Tobias Borgen Ore |
 | 33B | Rekkehus/småhus | 8327 | over 150 m² | 1925 | 53/121 | 0870 | 2026-07-06 | Patricia See Yan Natvig,Tobias Borgen Ore |
-| 34A | Rekkehus/småhus | 17187 | over 50 m² | 1924 | 53/72 | 0870 | 2024-02-01 | Tvetydig – seksjonert/flere treff |
-| 34B | Rekkehus/småhus | 17187 | over 50 m² | 1924 | 53/72 | 0870 | 2024-02-01 | Tvetydig – seksjonert/flere treff |
+| 34A | Rekkehus/småhus | 17187 | over 50 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 34B | Rekkehus/småhus | 17187 | over 50 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
 | 35A | Rekkehus/småhus | 8327 | over 100 m² | 1925 | 53/121 | 0870 | 2026-07-06 | Patricia See Yan Natvig,Tobias Borgen Ore |
 | 35B | Rekkehus/småhus | 8327 | over 70 m² | 1925 | 53/121 | 0870 | 2026-07-06 | Patricia See Yan Natvig,Tobias Borgen Ore |
-| 36A | Rekkehus/småhus | 17187 | over 100 m² | 1924 | 53/72 | 0870 | 2024-02-01 | Tvetydig – seksjonert/flere treff |
-| 36B | Rekkehus/småhus | 17187 | over 70 m² | 1924 | 53/72 | 0870 | 2024-02-01 | Tvetydig – seksjonert/flere treff |
+| 36A | Rekkehus/småhus | 17187 | over 100 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 36B | Rekkehus/småhus | 17187 | over 70 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
 | 37A | Rekkehus/småhus | 8327 | over 150 m² | 1925 | 53/121 | 0870 | 2026-07-06 | Patricia See Yan Natvig,Tobias Borgen Ore |
 | 37B | Rekkehus/småhus | 8327 | over 100 m² | 1925 | 53/121 | 0870 | 2026-07-06 | Patricia See Yan Natvig,Tobias Borgen Ore |
 | 38 | Rekkehus/småhus | 1130 | over 100 m² | 1928 | 53/123 | 0870 | 1980-06-27 | Taasenv 38 As |
@@ -2062,3 +2076,645 @@ login). The dataset contains personal names and is for **private/local use**.
 | 32 | Enebolig | 997 | over 250 m² | 2011 | 57/426 | 0881 | 2011-02-04 | Nina Bergan |
 | 34 | Enebolig | 1622 | over 150 m² | 1974 | 57/340 | 0881 | 1974-01-02 | Anne Karin Bergan |
 | 36 | Ukjent/annet | 956 | – | – | 57/348 | 0881 | 1974-12-23 | Anne Karin Bergan |
+
+### Irisveien
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Tomannsbolig | 1134 | over 150 m² | 1932 | 48/113 | 0870 | 2022-11-03 | Sisira Sunimal Ediriweera,Vivi Ediriweera Norén |
+| 2 | Tomannsbolig | 1080 | over 150 m² | 1931 | 48/114 | 0870 | 2010-08-03 | Karl-Fredrik Tangen,Lisbeth Fullu Skyberg |
+| 3 | Enebolig | 713 | over 200 m² | 1930 | 48/128 | 0870 | 2018-08-09 | Trine Lunde,Trygve Bendiksby |
+| 4 | Enebolig | 1170 | over 250 m² | 1930 | 54/106 | 0870 | 1995-02-13 | Eivind Grønstad,Nina Zandjani |
+| 5 | Enebolig | 1128 | over 200 m² | 1932 | 54/120 | 0870 | 2021-11-19 | Astrid M Ore Hammarstrøm,Jørn Hammarstrøm |
+| 6 | Tomannsbolig | 1214 | over 150 m² | 1932 | 54/114 | 0870 | 2017-08-04 | Tvetydig – seksjonert/flere treff |
+| 7 | Tomannsbolig | 1079 | over 150 m² | 1933 | 54/130 | 0870 | 2014-02-03 | Mel Sheranti M B De,Øyvind Gabrielsen |
+| 8 | Tomannsbolig | 1214 | over 150 m² | 1931 | 54/112 | 0870 | 2013-07-09 | Jon Dagson Heggstad,Margrethe Mohr Lunde |
+| 9 | Enebolig | 1102 | over 200 m² | 1932 | 54/128 | 0870 | 1989-03-30 | Marit Helene Lund |
+| 10 | Tomannsbolig | 576 | over 200 m² | 1932 | 54/116 | 0870 | 2018-02-07 | Tvetydig – seksjonert/flere treff |
+| 11 | Tomannsbolig | 1147 | over 300 m² | 1932 | 54/124 | 0870 | 2000-12-27 | Else Berit B. Brevik,Kjell Lauritz Brevik |
+| 12 | Tomannsbolig | 563 | over 100 m² | 1933 | 54/123 | 0870 | 2004-12-14 | Tvetydig – seksjonert/flere treff |
+| 13A | Tomannsbolig | 74 | over 70 m² | 2013 | 54/127 | 0870 | 2026-03-25 | Tvetydig – seksjonert/flere treff |
+| 13B | Tomannsbolig | 74 | over 250 m² | 2013 | 54/127 | 0870 | 2026-03-25 | Tvetydig – seksjonert/flere treff |
+| 14 | Enebolig | 1156 | over 300 m² | 1932 | 54/119 | 0870 | 1996-06-20 | Riitta Anneli Hellman,Terje Johan Grimstad |
+| 15A | Tomannsbolig | 833 | over 50 m² | 1934 | 54/129 | 0870 | 1999-11-19 | Lise Koht |
+| 15B | Ukjent/annet | 496 | over 70 m² | 1934 | 54/187 | 0870 | 2022-10-25 | Sigrid Lunde |
+| 16 | Tomannsbolig | 1214 | over 200 m² | 1933 | 54/118 | 0870 | 2020-04-01 | Randi Johanne Saastad |
+| 17 | Tomannsbolig | 1344 | over 250 m² | 1933 | 54/145 | 0870 | 2010-09-01 | Jacob Ferdinand Bull,Tina Louise Aass Bull |
+| 18A | Ukjent/annet | 1135 | over 100 m² | 1934 | 54/155 | 0870 | 2006-04-10 | Tvetydig – seksjonert/flere treff |
+| 18B | Tomannsbolig | 1156 | over 70 m² | 1932 | 54/147 | 0870 | 2023-07-25 | Tvetydig – seksjonert/flere treff |
+| 18C | Tomannsbolig | 1156 | over 70 m² | 1932 | 54/147 | 0870 | 2023-07-25 | Tvetydig – seksjonert/flere treff |
+| 19A | Tomannsbolig | 958 | over 100 m² | 1934 | 54/146 | 0870 | 2020-07-07 | Tvetydig – seksjonert/flere treff |
+| 19B | Enebolig | 414 | over 150 m² | 1989 | 54/407 | 0870 | 1989-03-10 | Hanne Solem,Terje Naume |
+| 20A | Ukjent/annet | 2498 | – | – | 54/208 | 0870 | 1938-06-15 | Berg Tennisklubb |
+| 20B | Ukjent/annet | 468 | over 200 m² | 1958 | 54/295 | 0870 | 2024-11-29 | Celine Marie Moe,Jens-Petter Aarhus |
+| 20C | Rekkehus/småhus | 314 | over 150 m² | 1958 | 54/296 | 0870 | 2023-05-03 | Jarle Sjong-Jacobsen,Maren K Sjong-Jacobsen |
+| 20D | Rekkehus/småhus | 682 | over 150 m² | 1958 | 54/209 | 0870 | 2018-09-11 | Jakob Røed Lindholm,Veronica Røed Lindholm |
+| 21A | Tomannsbolig | 1410 | over 70 m² | 1933 | 54/148 | 0870 | 2014-10-29 | Tvetydig – seksjonert/flere treff |
+| 21B | Tomannsbolig | 1410 | over 50 m² | 1933 | 54/148 | 0870 | 2014-10-29 | Tvetydig – seksjonert/flere treff |
+| 21C | Tomannsbolig | 1410 | over 50 m² | 1988 | 54/148 | 0870 | 2014-10-29 | Tvetydig – seksjonert/flere treff |
+| 21D | Tomannsbolig | 1410 | over 50 m² | 1988 | 54/148 | 0870 | 2014-10-29 | Tvetydig – seksjonert/flere treff |
+| 22 | Enebolig | 1177 | over 150 m² | 1935 | 54/149 | 0870 | 2001-04-06 | Turid Mohr Høgrann |
+| 23 | Enebolig | 1527 | over 200 m² | 1933 | 54/153 | 0870 | 2009-04-22 | Hanne Svarstad,Tor-Arve Benjaminsen |
+| 24 | Tomannsbolig | 1178 | over 200 m² | 1933 | 54/150 | 0870 | 1997-01-14 | Kari Lundgård,Oddvar Ringstad |
+| 26A | Tomannsbolig | 1230 | over 70 m² | 1934 | 54/151 | 0870 | 2011-07-29 | Tvetydig – seksjonert/flere treff |
+| 26B | Tomannsbolig | 1230 | over 50 m² | 1934 | 54/151 | 0870 | 2011-07-29 | Tvetydig – seksjonert/flere treff |
+| 28 | Tomannsbolig | 1183 | over 200 m² | 1932 | 54/152 | 0870 | 2025-01-13 | Andreas Skaranger,Taja Zaikova Skaranger |
+| 30 | Tomannsbolig | 1338 | over 50 m² | 1934 | 54/154 | 0870 | 2002-10-04 | Tvetydig – seksjonert/flere treff |
+
+### Kløverveien
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Ukjent/annet | 1663 | – | 1930 | 54/88 | 0870 | 2018-04-12 | Karl Phiere Karlsson,Margrethe T. Skomedal |
+| 2 | Ukjent/annet | 1206 | over 150 m² | 1993 | 54/89 | 0870 | 1989-07-13 | Helene Louise Skaug,Vidar Skaug |
+| 3 | Enebolig | 891 | over 150 m² | 1929 | 54/63 | 0870 | 2011-09-15 | Berit Kolberg Rossiné |
+| 4 | Enebolig | 901 | over 200 m² | 1931 | 54/98 | 0870 | 2021-02-23 | Agnes Kroepelien,Henrik Asbjørn Skram |
+| 5 | Ukjent/annet | 5416 | – | – | 54/428 | 0870 | – | – |
+| 6 | Enebolig | 906 | over 200 m² | 1930 | 54/80 | 0870 | 2023-02-16 | Kjerstin Klevdal Nielsen,Morten Dalsmo |
+| 8 | Enebolig | 833 | over 150 m² | 1929 | 54/61 | 0870 | 2021-09-17 | Matilda Vinje,Svend Vinje |
+| 10 | Enebolig | 836 | over 300 m² | 2015 | 54/113 | 0870 | 2007-08-09 | Ellen Skarpen,Geir Moe |
+| 12 | Enebolig | 910 | over 250 m² | 1934 | 54/122 | 0870 | 2005-11-23 | Elisabeth Kollerød,Kyrre Nielsen Høidalen |
+| 14 | Enebolig | 1231 | over 70 m² | 1933 | 54/133 | 0870 | 1983-12-28 | Bjørg Vatsgar |
+| 16 | Enebolig | 1231 | over 250 m² | 2003 | 54/133 | 0870 | 1983-12-28 | Bjørg Vatsgar |
+
+### Syrenveien
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Tomannsbolig | 953 | over 70 m² | 1933 | 54/105 | 0870 | 2004-04-19 | Tvetydig – seksjonert/flere treff |
+| 1B | Enebolig | 672 | over 150 m² | 1983 | 54/416 | 0870 | 1998-02-02 | Brit Ubøe Storbraaten,Glenn Storbraaten |
+| 2 | Enebolig | 970 | over 150 m² | 1930 | 54/69 | 0870 | 2020-11-04 | Kristian Elvestad |
+| 3 | Tomannsbolig | 936 | over 200 m² | 1931 | 54/104 | 0870 | 2023-05-22 | Ellen Wang Thommessen,Øyvind Lie Thommessen |
+| 4 | Enebolig | 975 | over 100 m² | 1930 | 54/70 | 0870 | 2003-12-18 | Tone Tinnes |
+| 5 | Ukjent/annet | 935 | over 150 m² | 1930 | 54/91 | 0870 | 2017-07-12 | Bente Opdal,Petter Toneff |
+| 6 | Enebolig | 918 | over 150 m² | 1929 | 54/71 | 0870 | 2019-09-04 | Sicilie Knudsen Tveøy,Vidar Tveøy Knudsen |
+| 7 | Enebolig | 923 | over 150 m² | 1931 | 54/100 | 0870 | 1938-09-06 | Hellestræ A |
+| 8 | Enebolig | 957 | over 100 m² | 1932 | 54/72 | 0870 | 2013-04-30 | Hilde Jorunn Fagerli,Marius Lømo |
+| 9 | Tomannsbolig | 891 | over 100 m² | 1932 | 54/101 | 0870 | 2014-07-02 | Sjur Arnstein Flatlandsmo,Unni Grete Mathisen |
+| 10 | Enebolig | 881 | over 150 m² | 1929 | 54/73 | 0870 | 2004-10-04 | Heidi E Riborg Lona,Tarjei Lona |
+| 11 | Tomannsbolig | 918 | over 100 m² | 1932 | 54/111 | 0870 | 2002-03-19 | Astrid Hauge Aass,Kristin Hauge Aass |
+| 12A | Ukjent/annet | 851 | over 150 m² | 1933 | 54/136 | 0870 | 2017-10-04 | Tvetydig – seksjonert/flere treff |
+| 12B | Ukjent/annet | 851 | over 100 m² | 1933 | 54/136 | 0870 | 2017-10-04 | Tvetydig – seksjonert/flere treff |
+| 13 | Enebolig | 1123 | over 200 m² | 1933 | 54/141 | 0870 | 2018-06-07 | Audun Skjevling Bratrud,Eli Ringstad Skeid |
+| 14 | Enebolig | 872 | over 200 m² | 1933 | 54/135 | 0870 | 1999-11-03 | Kristine E Stray Ryssdal |
+| 15 | Enebolig | 1063 | over 200 m² | 1934 | 54/137 | 0870 | 2023-08-15 | Christer Mjåset,Marit Catherine Orhagen |
+| 16 | Enebolig | 950 | over 200 m² | 1933 | 54/134 | 0870 | 2011-06-01 | Frode Bjerkvoll,Ingrid Herder |
+| 17 | Tomannsbolig | 1128 | over 70 m² | 1934 | 54/138 | 0870 | 2011-01-11 | Tvetydig – seksjonert/flere treff |
+| 19A | Tomannsbolig | 1016 | over 100 m² | 1996 | 54/139 | 0870 | 2023-07-28 | Tvetydig – seksjonert/flere treff |
+| 19B | Tomannsbolig | 1016 | over 50 m² | 1997 | 54/139 | 0870 | 2023-07-28 | Tvetydig – seksjonert/flere treff |
+
+### Humleveien
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Tomannsbolig | 786 | over 100 m² | 1929 | 54/64 | 0870 | 2011-09-21 | Joachim Scott Erenius,Karen Birgitte Bruusgaard |
+| 2 | Enebolig | 862 | over 200 m² | 1935 | 54/142 | 0870 | 2010-09-08 | Helle Tjaberg,Pål Marius Rødseth |
+| 3 | Enebolig | 804 | over 100 m² | 1932 | 54/65 | 0870 | 2020-12-07 | Torstein Solli |
+| 4A | Tomannsbolig | 773 | over 30 m² | 1933 | 54/143 | 0870 | 2021-10-28 | Tvetydig – seksjonert/flere treff |
+| 4B | Enebolig | 818 | over 150 m² | 1982 | 54/392 | 0870 | 2026-07-21 | Hanne Berg-Rogstad,Kristian Berg-Rogstad |
+| 5 | Ukjent/annet | 872 | over 150 m² | 1929 | 54/75 | 0870 | 2010-07-13 | Anne Brit Stenberg,Bård Asle Øyan |
+| 7 | Enebolig | 834 | over 250 m² | 1930 | 54/76 | 0870 | 1992-09-08 | Dorothee Kaiser Gjessing,Hakon Gjessing |
+| 8A | Tomannsbolig | 882 | over 200 m² | 1933 | 48/143 | 0870 | 2022-09-02 | Tvetydig – seksjonert/flere treff |
+| 8B | Enebolig | 370 | over 100 m² | 2006 | 48/380 | 0870 | 2010-01-20 | Mauritz Wahl,Tanja Wahl |
+| 9 | Enebolig | 904 | over 100 m² | 1929 | 54/77 | 0870 | 2014-03-28 | Erik Helstad,Guri Galtung Kjæserud |
+| 10 | Tomannsbolig | 786 | over 150 m² | 1931 | 48/112 | 0870 | 2008-03-04 | Eilif Tom Ertresvåg,Liv Inger Trøan |
+| 11 | Enebolig | 840 | over 150 m² | 1930 | 54/78 | 0870 | 1977-03-07 | Erling Aadland |
+| 12 | Enebolig | 810 | over 200 m² | 1975 | 48/256 | 0870 | 2013-08-13 | Kirsten Engelstad |
+| 13 | Tomannsbolig | 836 | over 50 m² | 1934 | 48/138 | 0870 | 2004-08-05 | Tvetydig – seksjonert/flere treff |
+| 14 | Enebolig | 802 | over 150 m² | 1932 | 48/103 | 0870 | 2015-10-22 | Nora B Bremnæs Petersen,Snorre Bjarkås Bryne |
+| 15 | Tomannsbolig | 872 | over 150 m² | 1933 | 54/126 | 0870 | 2007-11-02 | Cathrine Smestad,Henrik Stenwig Li |
+| 16 | Enebolig | 824 | over 250 m² | 1931 | 48/107 | 0870 | 1989-07-31 | Lillian Hjorth,Tore Jan Stavland |
+| 17 | Tomannsbolig | 1037 | over 150 m² | 1934 | 54/140 | 0870 | 2016-03-02 | Svein Ramstad |
+| 18 | Enebolig | 799 | over 200 m² | 1929 | 48/106 | 0870 | 2002-01-31 | Arne Jægersborg,Siv Merethe Øveraasen |
+| 19 | Tomannsbolig | 1183 | over 150 m² | 1932 | 54/121 | 0870 | 2002-07-19 | Annika Maria D Melinder,Dag Stokland |
+| 20 | Enebolig | 833 | over 150 m² | 1932 | 48/119 | 0870 | 1998-10-20 | Hilde Lausund,Semund Haukland |
+| 22 | Tomannsbolig | 938 | over 200 m² | 1932 | 48/118 | 0870 | 2023-10-22 | Tobias Lunder Dishington,Zanna Rustad Belegu |
+| 24 | Enebolig | 512 | over 150 m² | 1991 | 48/350 | 0870 | 1995-09-05 | – |
+
+### Nils Lauritssøns vei
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Rekkehus/småhus | 17695 | over 100 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 2A | Ukjent/annet | 1188 | – | – | 47/295 | 0854 | 1987-06-19 | Damplassen Barnehage Sa |
+| 3 | Rekkehus/småhus | 17695 | over 100 m² | 1921 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 5 | Rekkehus/småhus | 17695 | over 100 m² | 1921 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 7 | Rekkehus/småhus | 17695 | over 150 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 8 | Tomannsbolig | 979 | over 70 m² | 1928 | 47/122 | 0854 | 2000-06-30 | Rita Hølmebakk Steen,Søren Torben M Hølmebakk |
+| 9 | Rekkehus/småhus | 17695 | over 150 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 10 | Tomannsbolig | 946 | over 200 m² | 1928 | 47/121 | 0854 | 2026-02-01 | Live Houmb Sjøli,Morten Alexander Méd Daae |
+| 11 | Rekkehus/småhus | 17695 | over 150 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 12 | Enebolig | 1259 | over 250 m² | 1929 | 48/55 | 0854 | 2001-06-18 | Anne-Britt Evensen Norum,Ingar Norum |
+| 12B | Enebolig | 1158 | over 300 m² | 1973 | 48/271 | 0854 | 2001-09-17 | Karoline Aasgaard,Ståle Slettebakken |
+| 13A | Enebolig | 1341 | over 200 m² | 1931 | 48/122 | 0854 | 2001-01-24 | Christian Ruth,Toril Melander Stene |
+| 13B | Tomannsbolig | 725 | over 150 m² | 1931 | 48/85 | 0854 | 2010-08-23 | Annbjørg Eide Falck,Pål Falck |
+| 13C | Enebolig | 630 | over 250 m² | 1971 | 48/265 | 0854 | 2006-09-20 | Iacob Mathiesen,Randi M Ruud Mathiesen |
+| 14 | Enebolig | 1248 | over 150 m² | 1928 | 48/59 | 0854 | 1974-12-30 | Berit Aagenæs Lund,Kaare Hjalmar Lund |
+| 14B | Enebolig | 982 | over 200 m² | 1964 | 48/254 | 0854 | 2021-09-01 | Eli Anne Larsen,Martin Kolstad Svendsen |
+| 15A | Enebolig | 835 | over 200 m² | 1929 | 48/84 | 0854 | 1993-06-11 | Hilde Lorentzen,Håkon Wergeland Lorentzen |
+| 15B | Enebolig | 749 | over 100 m² | 1987 | 48/316 | 0854 | 2001-09-06 | Astrid Sletten Idebøen,Per Kristian Idebøen |
+| 16A | Enebolig | 927 | over 250 m² | 1928 | 48/60 | 0854 | 1998-05-26 | Aamo Alv Skogstad,Aase Aspen |
+| 16B | Enebolig | 927 | over 70 m² | 1928 | 48/60 | 0854 | 1998-05-26 | Aamo Alv Skogstad,Aase Aspen |
+| 16C | Tomannsbolig | 788 | over 70 m² | 1928 | 48/351 | 0854 | 1998-05-26 | – |
+| 16D | Enebolig | 791 | over 150 m² | 1997 | 48/352 | 0854 | 2004-02-24 | Jon Haakon Eeg-Henriksen |
+| 17 | Tomannsbolig | 1593 | over 200 m² | 1929 | 48/83 | 0854 | 2022-12-27 | Ingrid Arnesen |
+| 18A | Enebolig | 792 | over 150 m² | 2017 | 48/387 | 0854 | 2017-05-30 | Tvetydig – seksjonert/flere treff |
+| 18B | Enebolig | 792 | over 200 m² | 2017 | 48/387 | 0854 | 2017-05-30 | Tvetydig – seksjonert/flere treff |
+| 18C | Enebolig | 792 | over 150 m² | 2017 | 48/387 | 0854 | 2017-05-30 | Tvetydig – seksjonert/flere treff |
+| 18D | Enebolig | 792 | over 150 m² | 2017 | 48/387 | 0854 | 2017-05-30 | Tvetydig – seksjonert/flere treff |
+| 18E | Tomannsbolig | 803 | over 250 m² | 1928 | 48/61 | 0854 | 2013-09-10 | Bibbi-Melissa J Rønes,Petter Rønes |
+| 19 | Tomannsbolig | 820 | over 150 m² | 1930 | 48/82 | 0854 | 1992-07-07 | Tore Bratsberg |
+| 19B | Tomannsbolig | 798 | over 100 m² | 1987 | 48/305 | 0854 | 2025-04-02 | Tvetydig – seksjonert/flere treff |
+| 19C | Tomannsbolig | 798 | over 70 m² | 1987 | 48/305 | 0854 | 2025-04-02 | Tvetydig – seksjonert/flere treff |
+| 20A | Enebolig | 2619 | over 200 m² | 2014 | 48/58 | 0854 | 2020-09-14 | Tvetydig – seksjonert/flere treff |
+| 20B | Enebolig | 2619 | over 150 m² | 2014 | 48/58 | 0854 | 2020-09-14 | Tvetydig – seksjonert/flere treff |
+| 20C | Enebolig | 2619 | over 150 m² | 2014 | 48/58 | 0854 | 2020-09-14 | Tvetydig – seksjonert/flere treff |
+| 20D | Enebolig | 2619 | over 200 m² | 2015 | 48/58 | 0854 | 2020-09-14 | Tvetydig – seksjonert/flere treff |
+| 20E | Enebolig | 2619 | over 150 m² | 2015 | 48/58 | 0854 | 2020-09-14 | Tvetydig – seksjonert/flere treff |
+| 20F | Enebolig | 2619 | over 200 m² | 1929 | 48/58 | 0854 | 2020-09-14 | Tvetydig – seksjonert/flere treff |
+| 21A | Tomannsbolig | 838 | over 100 m² | 1928 | 48/81 | 0854 | 2018-09-13 | Tvetydig – seksjonert/flere treff |
+| 21B | Tomannsbolig | 714 | over 70 m² | 1990 | 48/295 | 0854 | 1990-09-21 | Tvetydig – seksjonert/flere treff |
+| 21C | Tomannsbolig | 714 | over 70 m² | 1990 | 48/295 | 0854 | 1990-09-21 | Tvetydig – seksjonert/flere treff |
+| 22 | Enebolig | 1527 | over 100 m² | 1932 | 48/57 | 0854 | 2015-12-10 | Ellen E Stang Møller |
+| 23 | Enebolig | 874 | over 150 m² | 1928 | 48/80 | 0854 | 2013-08-19 | Bodil K Høstmælingen,Øystein Eggen |
+| 23B | Enebolig | 603 | over 150 m² | 1980 | 48/282 | 0854 | 2014-03-04 | Ole Askheim-Thygeson,Randi Askheim-Thygeson |
+| 23C | Enebolig | 510 | over 100 m² | 2013 | 48/384 | 0854 | 2022-11-14 | Lotte M Stangeland Haavik,Ulrik Sverdrup-Thygeson |
+| 24A | Enebolig | 879 | over 300 m² | 2020 | 48/362 | 0854 | 2016-12-01 | Fredrik Walsøe,Julie Lindgren |
+| 24B | Enebolig | 1117 | over 300 m² | 1923 | 48/32 | 0854 | 2016-12-01 | Gregers Barman Gabrielsen,Marte Hole Gabrielsen |
+| 25 | Tomannsbolig | 996 | over 200 m² | 1930 | 48/75 | 0854 | 2010-06-22 | Anna E Atar Einarsson,Dan Atar |
+| 26 | Leilighetsbygg | 2432 | over 300 m² | 1927 | 48/51 | 0854 | 1987-12-30 | Dag Hol |
+| 27A | Enebolig | 778 | over 300 m² | 1998 | 48/361 | 0854 | 2023-12-19 | Andre F H A Wesenberg,C H Keskitalo-Wesenberg |
+| 27B | Enebolig | 751 | over 250 m² | 1929 | 48/74 | 0854 | 1998-06-30 | Elin Skagestad,Rolf Jørgensen |
+| 29 | Tomannsbolig | 1464 | over 30 m² | 1928 | 48/77 | 0854 | 1988-01-25 | Tvetydig – seksjonert/flere treff |
+| 30 | Enebolig | 2596 | over 200 m² | 1926 | 48/39 | 0854 | 1993-01-13 | Kari Stangeland,Mikkel Mundal |
+| 31 | Rekkehus/småhus | 1859 | over 70 m² | 2000 | 48/86 | 0854 | 2024-02-19 | Tvetydig – seksjonert/flere treff |
+| 32A | Rekkehus/småhus | 420 | over 150 m² | 1989 | 48/320 | 0854 | 2014-07-02 | Eivind Sandøy-Seiness,Yngve Sandøy-Seiness |
+| 32B | Rekkehus/småhus | 260 | over 70 m² | 1989 | 48/321 | 0854 | 2005-12-02 | Brynjar Lia,Hilde Viik |
+| 32C | Rekkehus/småhus | 236 | over 100 m² | 1989 | 48/322 | 0854 | 2006-06-06 | John Müller Thomasgaard,Undis Rønning |
+| 32D | Rekkehus/småhus | 295 | over 70 m² | 1988 | 48/323 | 0854 | 1996-03-06 | Lars Michele Hvalbye,Toril Gunnholt Hvalbye |
+| 32E | Rekkehus/småhus | 157 | over 150 m² | 1989 | 48/324 | 0854 | 2013-04-09 | Endre Gjesteby,Thea Madeleine Skoug |
+| 32F | Rekkehus/småhus | 263 | over 100 m² | 1989 | 48/325 | 0854 | 1996-04-11 | Bjørn Ytterdal,Kari Gystad |
+| 33 | Enebolig | 784 | over 200 m² | 1928 | 48/87 | 0854 | 2024-12-05 | Bjørn Helge Vold,Camilla Nisi Myrdal |
+| 34 | Leilighetsbygg | 3377 | – | 1931 | 48/98 | 0870 | 2023-12-07 | – |
+| 35 | Enebolig | 1604 | over 250 m² | 1929 | 48/88 | 0854 | 2024-10-01 | Karin Wennberg Ellefsen |
+| 36 | Tomannsbolig | 1430 | over 150 m² | 1930 | 54/79 | 0870 | 2023-02-22 | Tvetydig – seksjonert/flere treff |
+| 36B | Tomannsbolig | 1064 | over 250 m² | 1986 | 54/117 | 0870 | 2022-12-21 | Johan Bernhard Andersen,Silje Melhuus Rødevand |
+| 37 | Enebolig | 2123 | under 30 m² | 1951 | 54/263 | 0870 | 1989-06-13 | Stiftelsen Kirkens Bymisjon |
+| 38 | Enebolig | 667 | over 150 m² | 1929 | 54/74 | 0870 | 2019-07-08 | Julius Getz Mørk,Therese Myhre |
+| 38B | Tomannsbolig | 755 | over 100 m² | 1938 | 54/67 | 0870 | 1995-01-05 | Hanne Runemo Lund,Per Magne Lund |
+| 38C | Ukjent/annet | 487 | over 100 m² | 1975 | 54/324 | 0870 | 2023-07-08 | Hilde Aass,Thomas Engeset |
+| 39A | Enebolig | 2326 | over 250 m² | 1833 | 54/1 | 0870 | 2026-05-26 | Hanne C Taasen Petersen |
+| 39B | Enebolig | 2326 | over 50 m² | – | 54/1 | 0870 | 2026-05-26 | Hanne C Taasen Petersen |
+| 39C | Enebolig | 719 | over 200 m² | 1977 | 54/327 | 0870 | 2009-12-07 | Hanne C Taasen Petersen,Sondre Petersen |
+| 39D | Ukjent/annet | 5381 | – | – | 54/430 | 0870 | 1971-12-03 | – |
+| 39E | Ukjent/annet | 5381 | – | – | 54/430 | 0870 | 1971-12-03 | – |
+| 40 | Enebolig | 942 | over 200 m² | 1930 | 54/90 | 0870 | 2023-01-06 | Eivind Landvik Holter,Marte Bratberg |
+| 41 | Tomannsbolig | 1239 | over 150 m² | 1936 | 54/196 | 0870 | 2021-05-25 | Ole-Henrik Taasen |
+| 42 | Rekkehus/småhus | 1158 | over 100 m² | 1933 | 54/170 | 0870 | 2024-02-15 | Tvetydig – seksjonert/flere treff |
+| 43A | Ukjent/annet | 1113 | over 150 m² | 1949 | 54/248 | 0870 | 2025-05-23 | Kristin Hygen |
+| 43D | Tomannsbolig | 740 | over 250 m² | 1924 | 53/55 | 0870 | 2012-06-19 | Brit Ragnhild Kolsø-Berge,Kenneth Kolsø-Berge |
+| 43E | Tomannsbolig | 740 | over 50 m² | 1924 | 53/55 | 0870 | 2012-06-19 | Brit Ragnhild Kolsø-Berge,Kenneth Kolsø-Berge |
+| 44 | Ukjent/annet | 1207 | over 70 m² | 1993 | 54/171 | 0870 | 2007-10-15 | Tvetydig – seksjonert/flere treff |
+| 45A | Enebolig | 599 | over 150 m² | 1984 | 54/394 | 0870 | 1996-09-04 | Dag Henning Larsen,Eli Irene Haugland |
+| 45B | Enebolig | 725 | over 200 m² | 1957 | 54/279 | 0870 | 2017-05-09 | Jenny Ebbing Skavlan,Thomas Gullestad |
+| 46 | Tomannsbolig | 1207 | over 200 m² | 1934 | 54/168 | 0870 | 2013-03-01 | Per Erik Næss |
+| 47 | Enebolig | 1301 | over 150 m² | 1967 | 54/280 | 0870 | 2025-09-29 | Ingrid Lea,Mats André Kristiansen |
+| 48 | Tomannsbolig | 1206 | over 70 m² | 1937 | 54/159 | 0870 | 2026-04-15 | Tvetydig – seksjonert/flere treff |
+| 49 | Tomannsbolig | 1033 | over 150 m² | 1937 | 53/190 | 0870 | 2008-05-29 | Nina Merete Caspari |
+| 49B | Enebolig | 629 | over 200 m² | 1972 | 53/347 | 0870 | 2012-01-11 | Einar Olav Hatlo,Rikke Danielsen Hatlo |
+| 50 | Tomannsbolig | 1207 | over 150 m² | 1933 | 54/160 | 0870 | 2024-09-04 | Tvetydig – seksjonert/flere treff |
+| 51A | Enebolig | 1253 | over 250 m² | 1936 | 53/181 | 0870 | 2009-12-10 | Tvetydig – seksjonert/flere treff |
+| 51B | Enebolig | 1253 | over 150 m² | 2007 | 53/181 | 0870 | 2009-12-10 | Tvetydig – seksjonert/flere treff |
+| 53A | Tomannsbolig | 1113 | over 100 m² | 2021 | 53/163 | 0870 | 2020-03-13 | Tvetydig – seksjonert/flere treff |
+| 53B | Tomannsbolig | 1113 | over 70 m² | 1934 | 53/163 | 0870 | 2020-03-13 | Tvetydig – seksjonert/flere treff |
+| 55 | Tomannsbolig | 1097 | over 150 m² | 1935 | 53/180 | 0870 | 2014-04-03 | Bjørg Novang |
+| 57 | Ukjent/annet | 1784 | over 50 m² | 1936 | 53/167 | 0870 | 2018-10-23 | Tvetydig – seksjonert/flere treff |
+
+### Østhellinga
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 2B | Enebolig | 527 | over 200 m² | 1986 | 53/451 | 0870 | 2022-04-08 | Candice Yau May Yu,Ole Seyersted Sandbu |
+| 3 | Ukjent/annet | 12176 | – | – | 54/251 | 0870 | 2006-02-28 | – |
+| 4A | Tomannsbolig | 704 | over 50 m² | 1936 | 53/56 | 0870 | 2003-10-29 | Tvetydig – seksjonert/flere treff |
+| 4B | Enebolig | 651 | over 250 m² | 1991 | 53/463 | 0870 | 2006-06-23 | Aud Johanne Juul Jarval,Espen Rasmus Moen |
+| 5 | Enebolig | 886 | over 100 m² | 1927 | 53/79 | 0870 | 2010-10-04 | Anne Kirsti K Karlsen,Jo Eidet |
+| 6A | Enebolig | 1306 | over 200 m² | 2022 | 53/171 | 0870 | 2025-08-25 | Tvetydig – seksjonert/flere treff |
+| 6B | Enebolig | 1306 | over 250 m² | 2022 | 53/171 | 0870 | 2025-08-25 | Tvetydig – seksjonert/flere treff |
+| 6C | Enebolig | 1306 | over 200 m² | 2022 | 53/171 | 0870 | 2025-08-25 | Tvetydig – seksjonert/flere treff |
+| 7A | Tomannsbolig | 805 | over 70 m² | 1988 | 53/78 | 0870 | 2023-09-01 | Tvetydig – seksjonert/flere treff |
+| 7B | Tomannsbolig | 805 | over 150 m² | 1988 | 53/78 | 0870 | 2023-09-01 | Tvetydig – seksjonert/flere treff |
+| 8 | Enebolig | 731 | over 100 m² | 1939 | 53/170 | 0870 | 2021-03-16 | Emma Carolina Johansson,Øyvind Aursnes Stølen |
+| 9A | Tomannsbolig | 809 | over 70 m² | 2004 | 53/114 | 0870 | 2007-09-12 | Tvetydig – seksjonert/flere treff |
+| 9B | Tomannsbolig | 809 | over 50 m² | 1926 | 53/114 | 0870 | 2007-09-12 | Tvetydig – seksjonert/flere treff |
+| 10 | Enebolig | 757 | over 150 m² | 1961 | 53/316 | 0870 | 1999-12-24 | Bjørn Hogstad,Solveig B Hanson Flock |
+| 11A | Tomannsbolig | 951 | over 50 m² | 1925 | 53/89 | 0870 | 2015-10-06 | Tvetydig – seksjonert/flere treff |
+| 11B | Tomannsbolig | 951 | over 50 m² | 1925 | 53/89 | 0870 | 2015-10-06 | Tvetydig – seksjonert/flere treff |
+| 13 | Rekkehus/småhus | 929 | over 100 m² | 1929 | 53/125 | 0870 | 2025-10-27 | Tvetydig – seksjonert/flere treff |
+| 15 | Rekkehus/småhus | 929 | over 100 m² | 1928 | 53/125 | 0870 | 2025-10-27 | Tvetydig – seksjonert/flere treff |
+
+### Løvåsveien
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1A | Rekkehus/småhus | 17187 | over 70 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 1B | Rekkehus/småhus | 17187 | over 30 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 3A | Rekkehus/småhus | 17187 | over 200 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 3B | Rekkehus/småhus | 17187 | over 100 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 5A | Rekkehus/småhus | 17187 | over 50 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 5B | Rekkehus/småhus | 17187 | over 150 m² | 1924 | 53/72 | 0870 | 2025-11-17 | Tvetydig – seksjonert/flere treff |
+| 8 | Enebolig | 1390 | over 150 m² | 1988 | 53/127 | 0870 | 2011-11-03 | Tvetydig – seksjonert/flere treff |
+| 10A | Tomannsbolig | 394 | over 100 m² | 1988 | 53/475 | 0870 | 2021-10-19 | Jacob O Bergh-Jacobsen,Line Charlotte Blakstad |
+| 10B | Tomannsbolig | 387 | over 100 m² | 1988 | 53/476 | 0870 | 2018-08-06 | Christine M Kalheim,Johan Flem Kalheim |
+| 12 | Enebolig | 618 | over 250 m² | 1981 | 53/386 | 0870 | 2012-04-04 | Marianne Sanne Tunås,Thomas Tønnessen |
+
+### Tåsen allé
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 11A | Rekkehus/småhus | 6794 | over 100 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 11B | Rekkehus/småhus | 6794 | over 100 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 11C | Rekkehus/småhus | 6794 | – | – | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 12 | Ukjent/annet | 1954 | – | – | 53/102 | 0853 | – | – |
+| 13A | Rekkehus/småhus | 6794 | over 100 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 13B | Rekkehus/småhus | 6794 | over 100 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 14 | Tomannsbolig | 974 | over 70 m² | 1924 | 53/62 | 0853 | 2013-03-14 | Pia Titterud Sunde |
+| 15A | Tomannsbolig | 482 | over 100 m² | 1921 | 53/407 | 0853 | 2001-03-13 | Audun Wickstrand Iversen,Karin Fløistad |
+| 15B | Tomannsbolig | 499 | over 100 m² | 1921 | 53/408 | 0853 | 2001-05-18 | Nina H F Pedersen,Stig Andre Pedersen |
+| 16 | Tomannsbolig | 732 | over 50 m² | 1924 | 53/63 | 0853 | 1973-12-05 | Bernhard Marquard Pausett |
+| 17A | Tomannsbolig | 495 | over 70 m² | 1921 | 53/409 | 0853 | 1997-01-06 | Pål Gunnar Brekke |
+| 17B | Tomannsbolig | 515 | over 70 m² | 1921 | 53/410 | 0853 | 1986-03-04 | Einar Dyb Kraglund,Kari Heitmann Kraglund |
+| 18 | Tomannsbolig | 724 | over 100 m² | 1924 | 53/64 | 0853 | 2007-12-03 | Ann Kristin Rye,Kaj Tøger Pedersen |
+| 19A | Tomannsbolig | 533 | over 200 m² | 1921 | 53/411 | 0853 | 2005-06-02 | Geir Sverre Hansen Bakken,Tove Irene Bakken |
+| 19B | Tomannsbolig | 536 | over 100 m² | 1921 | 53/412 | 0853 | 2011-11-02 | Regina Maria Jarstein,Stig Jarstein |
+| 20 | Tomannsbolig | 593 | over 70 m² | 1924 | 53/65 | 0853 | 2003-10-30 | Birger Kruse,Ingunn Valvatne |
+| 21A | Tomannsbolig | 551 | over 70 m² | 1921 | 53/413 | 0853 | 2024-01-16 | Naveda Jemim Garcia-Godos |
+| 21B | Tomannsbolig | 584 | over 100 m² | 1921 | 53/414 | 0853 | 2023-08-02 | Simen Ravlo,Tine Ravlo |
+| 22 | Tomannsbolig | 581 | over 70 m² | 1924 | 53/66 | 0853 | 2002-12-13 | Mei-Hung Leung Cheng,Yat Yiu Cheng |
+| 23 | Tomannsbolig | 331 | over 100 m² | 1937 | 53/415 | 0853 | 2019-06-14 | Tvetydig – seksjonert/flere treff |
+| 24 | Tomannsbolig | 656 | over 150 m² | 1924 | 53/67 | 0853 | 2019-12-05 | Aldo Maillot,Lene Hafstad |
+| 26 | Tomannsbolig | 540 | over 70 m² | 1924 | 53/68 | 0853 | 2024-07-03 | Trygve Fredrik Moe |
+| 28 | Tomannsbolig | 585 | over 200 m² | 1924 | 53/69 | 0853 | 2020-03-04 | Aadne Ravndal Aadland,Marie Ameln |
+| 30 | Tomannsbolig | 414 | over 150 m² | 1924 | 53/70 | 0853 | 2023-11-15 | Cathrine Jacobsen,Hans Hernæs Nordberg |
+| 32 | Tomannsbolig | 514 | over 100 m² | 1924 | 53/71 | 0853 | 2004-04-22 | Astrid B Krohn-Hansen,Dag Krohn-Hansen |
+
+### Claus Borchs vei
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Enebolig | 900 | over 200 m² | 1924 | 53/111 | 0853 | 2013-03-08 | Unn Ræder |
+| 2 | Tomannsbolig | 956 | over 30 m² | 1922 | 53/422 | 0853 | 2023-11-17 | Tvetydig – seksjonert/flere treff |
+| 3 | Enebolig | 1262 | over 100 m² | 1924 | 53/108 | 0853 | 2013-02-14 | Stein John Kvale |
+| 4A | Tomannsbolig | 928 | over 70 m² | 1921 | 53/421 | 0853 | 2004-07-20 | Tvetydig – seksjonert/flere treff |
+| 4B | Tomannsbolig | 928 | over 30 m² | 1921 | 53/421 | 0853 | 2004-07-20 | Tvetydig – seksjonert/flere treff |
+| 5A | Enebolig | 165 | over 200 m² | 1924 | 53/107 | 0853 | 2020-09-04 | Tvetydig – seksjonert/flere treff |
+| 5B | Enebolig | 165 | over 200 m² | 2020 | 53/107 | 0853 | 2020-09-04 | Tvetydig – seksjonert/flere treff |
+| 6 | Tomannsbolig | 937 | over 150 m² | 1921 | 53/420 | 0853 | 2000-11-16 | Claus Frimann Magelssen,May Britt Sundt Magelssen |
+| 7 | Enebolig | 774 | over 100 m² | 1924 | 53/112 | 0853 | 2001-03-20 | Kirsti Forfang Rongved,Tom-Erik Hellerud |
+| 8 | Enebolig | 943 | over 300 m² | 1921 | 53/419 | 0853 | 1990-12-10 | Geir Riise,Nina H B Riise |
+| 9 | Enebolig | 804 | over 200 m² | 1925 | 53/113 | 0853 | 2001-10-12 | Einar Ryvarden,Ingunn Rangul Askeland |
+| 10A | Tomannsbolig | 969 | over 100 m² | 1921 | 53/418 | 0853 | 2024-08-01 | Tvetydig – seksjonert/flere treff |
+| 10B | Tomannsbolig | 969 | over 100 m² | 1921 | 53/418 | 0853 | 2024-08-01 | Tvetydig – seksjonert/flere treff |
+| 11 | Tomannsbolig | 1192 | – | 1924 | 53/92 | 0853 | 2002-01-18 | Arild Anstensrud,Sissel Johanne Monsvold |
+| 12 | Tomannsbolig | 973 | over 70 m² | 1921 | 53/417 | 0853 | 2024-01-05 | Tvetydig – seksjonert/flere treff |
+| 13 | Tomannsbolig | 918 | over 50 m² | 1924 | 53/60 | 0853 | 2021-11-17 | Tvetydig – seksjonert/flere treff |
+| 14 | Tomannsbolig | 995 | over 100 m² | 1921 | 53/416 | 0853 | 1995-10-13 | Tvetydig – seksjonert/flere treff |
+| 15 | Tomannsbolig | 895 | over 70 m² | 1924 | 53/59 | 0853 | 2019-01-10 | Tvetydig – seksjonert/flere treff |
+| 19 | Ukjent/annet | 8081 | – | – | 53/489 | 0853 | 2015-07-02 | – |
+
+### Bredo Stabells vei
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Enebolig | 807 | over 150 m² | 1926 | 47/54 | 0853 | 2020-01-31 | Petter Sætherbakken |
+| 2A | Rekkehus/småhus | 7201 | over 100 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 2B | Rekkehus/småhus | 7201 | over 70 m² | 2004 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 3A | Rekkehus/småhus | 9552 | over 200 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 3B | Rekkehus/småhus | 9552 | over 150 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 4A | Rekkehus/småhus | 7201 | over 70 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 4B | Rekkehus/småhus | 7201 | over 100 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 5A | Rekkehus/småhus | 9552 | over 150 m² | 1922 | 47/64 | 0853 | 2004-04-06 | – |
+| 5B | Rekkehus/småhus | 9552 | over 150 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 6A | Rekkehus/småhus | 7201 | over 50 m² | 2005 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 6B | Rekkehus/småhus | 7201 | over 100 m² | 2005 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 7A | Rekkehus/småhus | 9552 | over 150 m² | 2000 | 47/64 | 0853 | 2004-04-06 | – |
+| 7B | Rekkehus/småhus | 9552 | over 150 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 8A | Rekkehus/småhus | 7201 | over 100 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 8B | Rekkehus/småhus | 7201 | over 150 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 9A | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 9B | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 11A | Rekkehus/småhus | 9552 | over 50 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 11B | Rekkehus/småhus | 9552 | over 150 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 13A | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 13B | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 15A | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 15B | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 17A | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 17B | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 19A | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+| 19B | Rekkehus/småhus | 9552 | over 100 m² | 1923 | 47/64 | 0853 | 2004-04-06 | – |
+
+### Ugleveien
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Enebolig | 698 | over 150 m² | 1953 | 47/238 | 0853 | 2015-05-27 | Gry C Steen Hvidsten,Hans Christian Arnseth |
+| 2 | Tomannsbolig | 1112 | over 70 m² | 1948 | 47/211 | 0853 | 2025-01-31 | Tvetydig – seksjonert/flere treff |
+| 3 | Enebolig | 811 | over 100 m² | 1926 | 47/101 | 0853 | 2014-03-13 | Emine Kale |
+| 4A | Rekkehus/småhus | 3113 | over 150 m² | 1925 | 47/89 | 0853 | 2021-11-16 | Jean Christine Cena,Per Zanussi |
+| 4B | Rekkehus/småhus | 3113 | over 100 m² | 1925 | 47/89 | 0853 | 2021-11-16 | Jean Christine Cena,Per Zanussi |
+| 5 | Enebolig | 959 | over 150 m² | 1922 | 53/76 | 0853 | 2012-11-09 | Anne Chatrine Aarhus,Finn Løvholt |
+| 6A | Rekkehus/småhus | 3113 | over 100 m² | 1925 | 47/89 | 0853 | 2021-11-16 | Jean Christine Cena,Per Zanussi |
+| 6B | Rekkehus/småhus | 3113 | over 100 m² | 1925 | 47/89 | 0853 | 2021-11-16 | Jean Christine Cena,Per Zanussi |
+| 7 | Enebolig | 1223 | over 150 m² | 1925 | 53/110 | 0853 | 2023-11-13 | Espen Surnevik |
+| 8A | Rekkehus/småhus | 6794 | over 70 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 8B | Rekkehus/småhus | 6794 | over 70 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 9A | Enebolig | 1263 | over 200 m² | 2012 | 53/423 | 0853 | 2020-10-02 | Tvetydig – seksjonert/flere treff |
+| 9B | Enebolig | 1263 | over 100 m² | 1921 | 53/423 | 0853 | 2020-10-02 | Tvetydig – seksjonert/flere treff |
+| 10A | Rekkehus/småhus | 6794 | over 100 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 10B | Rekkehus/småhus | 6794 | over 100 m² | 1925 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 11 | Tomannsbolig | 905 | over 100 m² | 1921 | 53/406 | 0853 | 1992-02-28 | Geir Paulsen,Linda Marita Kvasnes |
+| 12A | Rekkehus/småhus | 6794 | over 100 m² | 1924 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+| 12B | Rekkehus/småhus | 6794 | over 70 m² | 1924 | 53/106 | 0853 | 2025-06-30 | Ole Cato Holden,Siri Torbjørnsen Holden |
+
+### Jutulveien
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Rekkehus/småhus | 13870 | over 100 m² | 1921 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 2 | Rekkehus/småhus | 17695 | over 250 m² | 1920 | 47/215 | 0852 | 2026-02-09 | Anne Margareta Hals |
+| 3 | Rekkehus/småhus | 13870 | over 100 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 4 | Rekkehus/småhus | 17695 | over 200 m² | 1920 | 47/215 | 0852 | 2026-02-09 | Anne Margareta Hals |
+| 5 | Rekkehus/småhus | 8039 | over 100 m² | 1918 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 6 | Rekkehus/småhus | 17695 | over 200 m² | 1920 | 47/215 | 0852 | 2026-02-09 | Anne Margareta Hals |
+| 7 | Rekkehus/småhus | 8039 | over 100 m² | 1918 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 8 | Tomannsbolig | 16855 | over 300 m² | 1920 | 47/217 | 0852 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 9 | Rekkehus/småhus | 8039 | over 70 m² | 1917 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 10 | Tomannsbolig | 16855 | over 200 m² | 1920 | 47/217 | 0852 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 11 | Rekkehus/småhus | 8039 | over 50 m² | 1918 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 12 | Tomannsbolig | 16855 | over 100 m² | 1920 | 47/217 | 0852 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 13 | Rekkehus/småhus | 8039 | over 100 m² | 1918 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 14 | Tomannsbolig | 16855 | over 100 m² | 1920 | 47/217 | 0852 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 15 | Rekkehus/småhus | 8039 | over 100 m² | 1918 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 17 | Ukjent/annet | 2933 | – | – | 47/332 | 0853 | 1885-02-06 | – |
+| 18A | Rekkehus/småhus | 7201 | over 50 m² | 1922 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 18B | Rekkehus/småhus | 7201 | over 100 m² | 1922 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 20A | Rekkehus/småhus | 7201 | – | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 20B | Rekkehus/småhus | 7201 | over 50 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 22A | Rekkehus/småhus | 7201 | over 150 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 22B | Rekkehus/småhus | 7201 | over 50 m² | 1923 | 47/63 | 0853 | 2004-04-06 | Tåsen Borettslag |
+| 24A | Rekkehus/småhus | 3379 | over 100 m² | 1924 | 47/73 | 0853 | 2019-07-03 | Askild Vik Edvardsen,Beate Herfindal Fossnes |
+| 24B | Rekkehus/småhus | 3379 | over 100 m² | 1925 | 47/73 | 0853 | 2019-07-03 | Askild Vik Edvardsen,Beate Herfindal Fossnes |
+| 26A | Rekkehus/småhus | 3379 | over 100 m² | 1925 | 47/73 | 0853 | 2019-07-03 | Askild Vik Edvardsen,Beate Herfindal Fossnes |
+| 26B | Rekkehus/småhus | 3379 | over 100 m² | 1920 | 47/73 | 0853 | 2019-07-03 | Askild Vik Edvardsen,Beate Herfindal Fossnes |
+| 28A | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 28B | Tomannsbolig | 12059 | over 100 m² | 1918 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 28C | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 28D | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 29A | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 29B | Rekkehus/småhus | 14793 | – | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 29C | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 29D | Rekkehus/småhus | 14793 | over 100 m² | 1921 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 30A | Tomannsbolig | 12059 | over 100 m² | 1918 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 30B | Tomannsbolig | 12059 | over 30 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 30C | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 30D | Tomannsbolig | 12059 | over 250 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 31A | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 31B | Rekkehus/småhus | 14793 | over 50 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 31C | Rekkehus/småhus | 14793 | over 50 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 31D | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 32A | Tomannsbolig | 12059 | over 200 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 32B | Tomannsbolig | 12059 | over 100 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 32C | Tomannsbolig | 12059 | – | – | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 32D | Tomannsbolig | 12059 | over 50 m² | 1920 | 47/56 | 0853 | 2024-10-11 | Anders Bostad,Erika Stadler |
+| 33 | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 35 | Rekkehus/småhus | 14793 | over 50 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 37A | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 37B | Rekkehus/småhus | 14793 | – | – | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 37C | Rekkehus/småhus | 14793 | over 100 m² | 1922 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 37D | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 38 | Leilighetsbygg | 757 | over 70 m² | 2004 | 53/478 | 0853 | 2020-01-24 | Svein Roar Hansen |
+| 39A | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 39B | Rekkehus/småhus | 14793 | over 100 m² | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 39C | Rekkehus/småhus | 14793 | – | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 39D | Rekkehus/småhus | 14793 | – | 1920 | 47/53 | 0853 | 2026-08-14 | Hilde Yvonne S Smelror,Simen Olafson Sande |
+| 42 | Ukjent/annet | 262 | – | – | 56/22 | 0853 | 1910-05-06 | – |
+
+### Pastor Fangens vei
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Enebolig | 750 | over 200 m² | 1980 | 47/234 | 0854 | 1991-01-15 | Per Terje Norheim |
+| 2 | Tomannsbolig | 16855 | over 150 m² | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 3 | Rekkehus/småhus | 3567 | over 70 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 4 | Tomannsbolig | 16855 | over 100 m² | 1921 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 5 | Rekkehus/småhus | 3567 | over 150 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 6 | Tomannsbolig | 16855 | over 200 m² | 1910 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 7 | Rekkehus/småhus | 3567 | over 70 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 8 | Tomannsbolig | 16855 | over 150 m² | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 9 | Rekkehus/småhus | 3567 | over 150 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 10 | Rekkehus/småhus | 6609 | – | 1920 | 47/218 | 0854 | 2010-11-17 | Gunn-Astrid Sørdal,Pål Sørdal |
+| 11 | Rekkehus/småhus | 3567 | over 150 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 12 | Rekkehus/småhus | 6609 | over 150 m² | 1920 | 47/218 | 0854 | 2010-11-17 | Gunn-Astrid Sørdal,Pål Sørdal |
+| 13 | Rekkehus/småhus | 3567 | over 150 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 14 | Rekkehus/småhus | 6609 | – | 1920 | 47/218 | 0854 | 2010-11-17 | Gunn-Astrid Sørdal,Pål Sørdal |
+| 15 | Rekkehus/småhus | 3567 | over 50 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 16 | Leilighetsbygg | 6939 | over 50 m² | 1957 | 48/208 | 0854 | 2014-03-24 | Ohifs Dameforenings Boliger For Eld |
+| 17 | Rekkehus/småhus | 3567 | over 70 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 18 | Ukjent/annet | 6447 | – | – | 54/303 | 0854 | 2024-07-19 | Stiftelsen Diakonissehuset |
+| 19 | Rekkehus/småhus | 3567 | over 70 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 20A | Ukjent/annet | 2068 | – | 1968 | 54/299 | 0854 | 1968-11-14 | Pastor Fangensv 20 Borettslaget |
+| 20B | Ukjent/annet | 2068 | over 30 m² | 1967 | 54/299 | 0854 | 1968-11-14 | Pastor Fangensv 20 Borettslaget |
+| 21 | Rekkehus/småhus | 3567 | over 100 m² | 1984 | 47/285 | 0854 | 2026-03-30 | Tvetydig – seksjonert/flere treff |
+| 22 | Ukjent/annet | 2285 | – | – | 54/300 | 0877 | 2004-07-23 | – |
+| 22B | Ukjent/annet | 4968 | – | – | 54/314 | 0877 | 2004-06-10 | – |
+| 24 | Tomannsbolig | 12207 | – | – | 54/420 | 0877 | – | – |
+| 26 | Ukjent/annet | 12176 | – | – | 54/251 | 0877 | 2006-02-28 | – |
+| 28 | Ukjent/annet | 12176 | – | – | 54/251 | 0877 | 2006-02-28 | – |
+| 31 | Annet bolig | 1216 | over 100 m² | 1932 | 53/150 | 0870 | 2020-09-30 | Monica Eva Karin Dellemyr |
+| 33A | Enebolig | 534 | over 150 m² | 1996 | 53/80 | 0870 | 2009-11-03 | Cæcilie Riis,Ola Christian Rygh |
+| 33B | Tomannsbolig | 1966 | over 150 m² | 1924 | 53/81 | 0870 | 2001-11-26 | Anne Karine Storsveen,Terje Moen |
+| 33C | Enebolig | 1099 | over 150 m² | 1925 | 53/82 | 0870 | 2001-11-26 | Anne E Sandøe Seierstad,Ingar Seierstad |
+| 35A | Tomannsbolig | 549 | over 200 m² | 1929 | 53/459 | 0870 | 2017-07-04 | Anne Marit Raustøl,Joachim Markstøl |
+| 35B | Tomannsbolig | 573 | over 100 m² | 1981 | 53/130 | 0870 | 2015-08-05 | Alexander Flatner,Maria R Laishley Sandbu |
+| 37 | Enebolig | 1553 | over 100 m² | 1924 | 53/83 | 0870 | 2021-06-29 | Kasper Aunan,Mari Saieda Jonsson |
+| 39A | Tomannsbolig | 529 | over 150 m² | 1930 | 53/146 | 0870 | 1996-07-02 | Anna Kristina Bjerre,Søren Bjerre |
+| 39B | Tomannsbolig | 697 | over 70 m² | 1989 | 53/462 | 0870 | 2012-01-18 | Tvetydig – seksjonert/flere treff |
+| 39C | Tomannsbolig | 697 | over 70 m² | 1989 | 53/462 | 0870 | 2012-01-18 | Tvetydig – seksjonert/flere treff |
+| 41A | Tomannsbolig | 1242 | over 30 m² | 1954 | 53/158 | 0870 | 2014-08-27 | Tvetydig – seksjonert/flere treff |
+| 41B | Tomannsbolig | 1242 | over 100 m² | 2014 | 53/158 | 0870 | 2014-08-27 | Tvetydig – seksjonert/flere treff |
+| 43A | Enebolig | 1390 | over 300 m² | 1929 | 53/127 | 0870 | 2011-11-03 | Tvetydig – seksjonert/flere treff |
+| 43B | Enebolig | 686 | over 200 m² | 1928 | 53/129 | 0870 | 2016-11-28 | Erlend Andre Eriksen,Julie Ruø Østensen |
+| 45 | Tomannsbolig | 610 | over 200 m² | 1940 | 53/232 | 0870 | 2021-12-16 | Eva Elisabeth Porsholt,Ragnar Ernst Jensen |
+| 45B | Enebolig | 692 | over 150 m² | 1982 | 53/341 | 0870 | 2010-07-12 | Ulf Berg,Ulrika Eriksson |
+| 47A | Enebolig | 746 | over 200 m² | 2013 | 53/88 | 0870 | 2009-10-23 | Birgitte S Tunås |
+| 47B | Enebolig | 1090 | over 200 m² | 1924 | 53/87 | 0870 | 1993-12-24 | Olaug Spekhus Hjelstuen,Ole Kristian Hjelstuen |
+| 49 | Tomannsbolig | 966 | over 300 m² | 1940 | 53/231 | 0870 | 2023-03-29 | Hanne Kristine Hallingby,Trond Holtvedt |
+| 51 | Tomannsbolig | 966 | over 150 m² | 1939 | 53/231 | 0870 | 2023-03-29 | Hanne Kristine Hallingby,Trond Holtvedt |
+
+### John Colletts allé
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Enebolig | 2074 | over 300 m² | 1914 | 47/37 | 0852 | 1999-07-14 | Helge Flemmen,Nina R Lorgen Flemmen |
+| 2 | Enebolig | 14362 | over 100 m² | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 3 | Enebolig | 1822 | over 200 m² | 1916 | 47/38 | 0852 | 2004-11-22 | Anders Gravir Imenes, Imenes Gunnar Gravir,Olav Gravir Imenes |
+| 4 | Enebolig | 14362 | over 150 m² | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 5 | Rekkehus/småhus | 3748 | over 100 m² | 1920 | 47/228 | 0852 | 2021-12-03 | Haakon Rabben Husøy,Kathrine Atterås Galtung |
+| 6 | Enebolig | 14362 | over 200 m² | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 7 | Rekkehus/småhus | 3748 | over 70 m² | 1917 | 47/228 | 0852 | 2021-12-03 | Haakon Rabben Husøy,Kathrine Atterås Galtung |
+| 8 | Enebolig | 14362 | over 200 m² | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 9 | Tomannsbolig | 8459 | over 100 m² | 1920 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 10 | Enebolig | 14362 | – | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 11 | Tomannsbolig | 8459 | over 150 m² | 1920 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 12 | Enebolig | 14362 | over 100 m² | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 13 | Tomannsbolig | 8459 | over 100 m² | 1920 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 14 | Enebolig | 14362 | over 70 m² | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 15 | Tomannsbolig | 8459 | over 50 m² | 1918 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 16 | Enebolig | 14362 | over 150 m² | 1918 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 17 | Tomannsbolig | 8459 | over 100 m² | 1920 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 18 | Enebolig | 14362 | over 150 m² | 1920 | 47/216 | 0852 | 2025-10-21 | Katrine A Bach-Gansmo,Peter Hallsteinsen |
+| 19 | Tomannsbolig | 8459 | over 100 m² | 1918 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 20 | Ukjent/annet | 7830 | – | – | 47/70 | 0852 | 2023-12-07 | – |
+| 21 | Tomannsbolig | 8459 | over 100 m² | 1917 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 22 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 23 | Tomannsbolig | 8459 | over 100 m² | 1920 | 47/229 | 0852 | 2026-06-01 | Jon-Mikael Kuhlman Arvola,Marianne Carlsen |
+| 24 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 25 | Tomannsbolig | 9034 | over 150 m² | 1920 | 47/220 | 0852 | 2024-12-16 | Anniken Elsa K Nordaas,Lars Kristian Istad |
+| 26 | Rekkehus/småhus | 13870 | over 100 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 27 | Tomannsbolig | 9034 | over 150 m² | 1920 | 47/220 | 0852 | 2024-12-16 | Anniken Elsa K Nordaas,Lars Kristian Istad |
+| 28 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 29 | Tomannsbolig | 9034 | over 150 m² | 1920 | 47/220 | 0852 | 2024-12-16 | Anniken Elsa K Nordaas,Lars Kristian Istad |
+| 30 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 31 | Tomannsbolig | 9034 | over 150 m² | 1920 | 47/220 | 0852 | 2024-12-16 | Anniken Elsa K Nordaas,Lars Kristian Istad |
+| 32 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 33 | Tomannsbolig | 9034 | over 150 m² | 1920 | 47/220 | 0852 | 2024-12-16 | Anniken Elsa K Nordaas,Lars Kristian Istad |
+| 34 | Rekkehus/småhus | 13870 | over 100 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 35 | Tomannsbolig | 9034 | over 150 m² | 1920 | 47/220 | 0852 | 2024-12-16 | Anniken Elsa K Nordaas,Lars Kristian Istad |
+| 36 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 37 | Tomannsbolig | 7157 | over 150 m² | 1920 | 47/219 | 0852 | 2025-07-24 | Alexander Willeke,Marit Borkenhagen |
+| 38 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 39 | Tomannsbolig | 7157 | over 150 m² | 1920 | 47/219 | 0852 | 2025-07-24 | Alexander Willeke,Marit Borkenhagen |
+| 40 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 41 | Tomannsbolig | 7157 | over 150 m² | 1920 | 47/219 | 0852 | 2025-07-24 | Alexander Willeke,Marit Borkenhagen |
+| 42 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 43 | Tomannsbolig | 7157 | over 150 m² | 1920 | 47/219 | 0852 | 2025-07-24 | Alexander Willeke,Marit Borkenhagen |
+| 44 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 45 | Tomannsbolig | 7157 | over 150 m² | 1920 | 47/219 | 0852 | 2025-07-24 | Alexander Willeke,Marit Borkenhagen |
+| 46 | Rekkehus/småhus | 13870 | over 150 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 47 | Tomannsbolig | 7157 | over 200 m² | 1920 | 47/219 | 0852 | 2025-07-24 | Alexander Willeke,Marit Borkenhagen |
+| 48 | Rekkehus/småhus | 13870 | over 100 m² | 1920 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 49 | Rekkehus/småhus | 8039 | over 50 m² | 1918 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 50 | Rekkehus/småhus | 13870 | over 100 m² | 1918 | 47/221 | 0852 | 2026-01-02 | Marit Sæthre |
+| 51 | Rekkehus/småhus | 8039 | over 70 m² | 1918 | 47/214 | 0852 | 2026-06-22 | Elona Faldaas Brown,Oscar Gormsønn Brown |
+| 52 | Rekkehus/småhus | 17695 | – | 1921 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 53 | Tomannsbolig | 16855 | over 150 m² | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 54 | Rekkehus/småhus | 17695 | over 150 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 55 | Tomannsbolig | 16855 | over 200 m² | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 56 | Rekkehus/småhus | 17695 | – | 1921 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 57 | Tomannsbolig | 16855 | over 200 m² | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 58 | Rekkehus/småhus | 17695 | over 150 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 59 | Tomannsbolig | 16855 | – | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 60 | Rekkehus/småhus | 17695 | over 200 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 61 | Tomannsbolig | 16855 | over 100 m² | 1921 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 62 | Rekkehus/småhus | 17695 | over 200 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 63 | Tomannsbolig | 16855 | over 100 m² | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 64 | Rekkehus/småhus | 17695 | over 50 m² | 1921 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 65 | Tomannsbolig | 16855 | over 100 m² | 1920 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 66 | Rekkehus/småhus | 17695 | over 50 m² | 1921 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 67 | Tomannsbolig | 16855 | over 150 m² | 1921 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 68 | Rekkehus/småhus | 17695 | – | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 69 | Tomannsbolig | 16855 | over 200 m² | 1921 | 47/217 | 0854 | 2026-04-30 | Julie Nyjordet Rossvoll,Njål Hjelde Anderssen |
+| 70 | Rekkehus/småhus | 17695 | over 150 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 71 | Ukjent/annet | 2718 | – | – | 47/281 | 0854 | – | – |
+| 72 | Rekkehus/småhus | 17695 | over 200 m² | 1920 | 47/215 | 0854 | 2026-02-09 | Anne Margareta Hals |
+| 74 | Enebolig | 1800 | over 300 m² | 1928 | 48/62 | 0854 | 1993-06-10 | Linda Merete Thoresen,Ole Kristian Furuseth |
+| 75A | Rekkehus/småhus | 1916 | over 100 m² | 1923 | 48/99 | 0854 | 2023-06-16 | Tvetydig – seksjonert/flere treff |
+| 75B | Rekkehus/småhus | 1916 | – | – | 48/99 | 0854 | 2023-06-16 | Tvetydig – seksjonert/flere treff |
+| 75C | Rekkehus/småhus | 1916 | over 50 m² | 1923 | 48/99 | 0854 | 2023-06-16 | Tvetydig – seksjonert/flere treff |
+| 75D | Rekkehus/småhus | 1916 | over 50 m² | 1923 | 48/99 | 0854 | 2023-06-16 | Tvetydig – seksjonert/flere treff |
+| 75E | Rekkehus/småhus | 1916 | over 50 m² | 1923 | 48/99 | 0854 | 2023-06-16 | Tvetydig – seksjonert/flere treff |
+| 75F | Rekkehus/småhus | 1916 | over 150 m² | 1923 | 48/99 | 0854 | 2023-06-16 | Tvetydig – seksjonert/flere treff |
+| 76A | Enebolig | 571 | over 150 m² | 2001 | 48/370 | 0854 | 2017-10-04 | Asbjørn Leinum Seim,Bjørg Ch Leinum Seim |
+| 76B | Enebolig | 1057 | over 150 m² | 1929 | 48/63 | 0854 | 2002-11-01 | Jon Birger Skjærseth,Kristin Høgdahl |
+| 77A | Enebolig | 1267 | over 100 m² | 1931 | 48/127 | 0854 | 2025-11-26 | Tvetydig – seksjonert/flere treff |
+| 77B | Enebolig | 1267 | over 100 m² | 2022 | 48/127 | 0854 | 2025-11-26 | Tvetydig – seksjonert/flere treff |
+| 78 | Enebolig | 1604 | over 150 m² | 1928 | 48/64 | 0854 | 2017-09-21 | Norunn Svenning-Gultvedt,Tom A Svenning-Gultvedt |
+| 79A | Enebolig | 1500 | over 200 m² | 1932 | 48/131 | 0854 | 2024-10-24 | Tvetydig – seksjonert/flere treff |
+| 79B | Enebolig | 1500 | – | – | 48/131 | 0854 | 2024-10-24 | Tvetydig – seksjonert/flere treff |
+| 79C | Tomannsbolig | 963 | over 70 m² | 1932 | 48/135 | 0854 | 2023-11-03 | Tvetydig – seksjonert/flere treff |
+| 79D | Tomannsbolig | 963 | over 100 m² | 1932 | 48/135 | 0854 | 2023-11-03 | Tvetydig – seksjonert/flere treff |
+| 79E | Enebolig | 750 | – | – | 48/375 | 0854 | 2025-09-04 | Bernt Kreutzer Andreassen |
+| 80 | Enebolig | 1580 | over 200 m² | 1928 | 48/65 | 0854 | 2022-08-31 | Benedicte Willumsen Grieg,Kristian Øvsthus |
+| 81A | Tomannsbolig | 974 | over 70 m² | 1934 | 48/136 | 0854 | 2020-04-03 | Tvetydig – seksjonert/flere treff |
+| 81B | Tomannsbolig | 974 | over 150 m² | 1933 | 48/136 | 0854 | 2020-04-03 | Tvetydig – seksjonert/flere treff |
+| 81D | Enebolig | 712 | over 250 m² | 1979 | 48/269 | 0854 | 2015-02-25 | Bjørn Tommy Tollefsen,Trude Linja |
+| 81E | Tomannsbolig | 931 | over 70 m² | 1941 | 48/137 | 0854 | 2021-11-02 | Tvetydig – seksjonert/flere treff |
+| 81F | Tomannsbolig | 931 | over 150 m² | 1935 | 48/137 | 0854 | 2021-11-02 | Tvetydig – seksjonert/flere treff |
+| 81G | Enebolig | 764 | over 250 m² | 1970 | 48/267 | 0854 | 2010-03-17 | Heidi Sveinunggard Dalen,Mass Anders Hus |
+| 82A | Enebolig | 1555 | over 150 m² | 2019 | 48/66 | 0854 | 2020-03-17 | Tvetydig – seksjonert/flere treff |
+| 82B | Enebolig | 1555 | over 150 m² | 2019 | 48/66 | 0854 | 2020-03-17 | Tvetydig – seksjonert/flere treff |
+| 82C | Enebolig | 1555 | over 200 m² | 1929 | 48/66 | 0854 | 2020-03-17 | Tvetydig – seksjonert/flere treff |
+| 83A | Tomannsbolig | 907 | over 100 m² | 1930 | 48/134 | 0854 | 2026-03-27 | Tvetydig – seksjonert/flere treff |
+| 83B | Enebolig | 606 | over 150 m² | 1995 | 48/306 | 0854 | 2002-10-14 | Tor Fauske,Turid Sjøstedt |
+| 84A | Enebolig | 1531 | over 200 m² | 2008 | 48/67 | 0854 | 2026-01-06 | Tvetydig – seksjonert/flere treff |
+| 84B | Enebolig | 1531 | over 200 m² | 1930 | 48/67 | 0854 | 2026-01-06 | Tvetydig – seksjonert/flere treff |
+| 85A | Tomannsbolig | 605 | over 70 m² | 1997 | 48/132 | 0854 | 2024-08-16 | Tvetydig – seksjonert/flere treff |
+| 85B | Enebolig | 777 | over 300 m² | 1998 | 48/367 | 0854 | 2001-02-05 | Geir T Hylland Eriksen,Kari Johanne Spjeldnæs |
+| 86 | Tomannsbolig | 1611 | over 50 m² | 1928 | 48/71 | 0854 | 2023-11-20 | Tvetydig – seksjonert/flere treff |
+| 87 | Tomannsbolig | 1250 | over 250 m² | 1936 | 48/124 | 0854 | 2003-12-23 | Berta Lucy Cassels Hauge,Øystein Aasaaren |
+| 88 | Tomannsbolig | 1705 | over 150 m² | 1929 | 48/72 | 0854 | 2022-10-27 | Adinah Bjåstad Crawfurd |
+| 89A | Tomannsbolig | 732 | over 70 m² | 1931 | 48/117 | 0854 | 2001-06-13 | Tvetydig – seksjonert/flere treff |
+| 89B | Enebolig | 500 | over 200 m² | 1996 | 48/349 | 0854 | 1995-08-29 | Else Barratt-Due,Ove Solum |
+| 90 | Tomannsbolig | 1560 | over 50 m² | 1928 | 48/73 | 0854 | 2018-12-04 | Tvetydig – seksjonert/flere treff |
+| 90B | Rekkehus/småhus | 1859 | over 30 m² | 2001 | 48/86 | 0854 | 2024-02-19 | Tvetydig – seksjonert/flere treff |
+| 90C | Enebolig | 752 | over 200 m² | 1995 | 48/333 | 0854 | 2024-10-01 | Anders Aakhus,Anna Sandvig Brander |
+| 91A | Enebolig | 1243 | over 150 m² | 1930 | 48/116 | 0854 | 2010-07-20 | Tvetydig – seksjonert/flere treff |
+| 91B | Enebolig | 1243 | over 150 m² | 1930 | 48/116 | 0854 | 2010-07-20 | Tvetydig – seksjonert/flere treff |
+| 91C | Enebolig | 1243 | over 200 m² | 2010 | 48/116 | 0854 | 2010-07-20 | Tvetydig – seksjonert/flere treff |
+| 92A | Enebolig | 2114 | over 200 m² | 1928 | 48/89 | 0870 | 2021-06-17 | Tvetydig – seksjonert/flere treff |
+| 92B | Enebolig | 2114 | over 100 m² | 2020 | 48/89 | 0870 | 2021-06-17 | Tvetydig – seksjonert/flere treff |
+| 93A | Tomannsbolig | 1258 | over 30 m² | 1931 | 48/123 | 0854 | 2025-10-24 | Tvetydig – seksjonert/flere treff |
+| 93B | Tomannsbolig | 1258 | over 70 m² | 1931 | 48/123 | 0854 | 2025-10-24 | Tvetydig – seksjonert/flere treff |
+| 93C | Tomannsbolig | 1258 | over 100 m² | 1931 | 48/123 | 0854 | 2025-10-24 | Tvetydig – seksjonert/flere treff |
+| 93D | Tomannsbolig | 1258 | over 100 m² | 2006 | 48/123 | 0854 | 2025-10-24 | Tvetydig – seksjonert/flere treff |
+| 93E | Tomannsbolig | 1258 | over 100 m² | 2006 | 48/123 | 0854 | 2025-10-24 | Tvetydig – seksjonert/flere treff |
+| 94 | Enebolig | 1753 | over 250 m² | 1928 | 48/69 | 0870 | 2018-08-08 | Ragnar Dahl,Torunn Dahl |
+| 95 | Enebolig | 499 | over 70 m² | 1968 | 54/309 | 0854 | 2004-02-05 | Paal Olstad,Tommy Olstad |
+| 95B | Ukjent/annet | 477 | over 150 m² | 1967 | 54/308 | 0854 | 2002-10-30 | Guri Arnesen,Jarle Friedrich Baer |
+| 96 | Enebolig | 1470 | over 150 m² | 1929 | 48/70 | 0870 | 1993-01-06 | Ellen B Hellne-Halvorsen |
+| 97 | Enebolig | 639 | over 200 m² | 1968 | 54/305 | 0854 | 2003-03-07 | Anne Hanshus,Kjetil Hanshus |
+| 97B | Enebolig | 618 | over 70 m² | 1969 | 54/306 | 0854 | 1992-06-24 | Einar Asbjørn Heggelund,Magnhild Heggelund |
+| 98 | Enebolig | 1353 | over 300 m² | 1928 | 48/68 | 0870 | 2019-08-16 | Kjetil Vågen,Rachel Amland |
+| 99 | Enebolig | 1142 | over 200 m² | 1929 | 48/101 | 0870 | 2023-10-16 | Chandan Sethi,Maud E Larsen Sethi |
+| 100 | Enebolig | 1314 | over 200 m² | 1929 | 48/78 | 0870 | 2011-08-03 | Wenche Taugbøl |
+| 101 | Enebolig | 970 | over 150 m² | 1926 | 48/48 | 0870 | 1991-03-07 | Gro Styrmo,James Edward Frazee |
+| 102 | Tomannsbolig | 1204 | over 150 m² | 1932 | 48/76 | 0870 | 2002-06-17 | Berit Aasaker Haugen |
+| 103A | Tomannsbolig | 1314 | over 200 m² | 1930 | 48/42 | 0870 | 2015-06-01 | Anne K Bakken Staff,Jan Børre Staff |
+| 103B | Tomannsbolig | 1314 | over 100 m² | 1930 | 48/42 | 0870 | 2015-06-01 | Anne K Bakken Staff,Jan Børre Staff |
+| 104 | Tomannsbolig | 1308 | over 150 m² | 1930 | 48/93 | 0870 | 2006-11-16 | Dag Eggemoen,Åse Ruth Eggemoen |
+| 105 | Enebolig | 1305 | over 150 m² | 1927 | 48/36 | 0870 | 1997-07-25 | Leif Helge Lindberg,Line Beate Wælgaard |
+| 106 | Ukjent/annet | 13158 | – | – | 48/54 | 0870 | 2005-07-12 | – |
+| 107A | Enebolig | 1098 | over 150 m² | 1925 | 48/34 | 0870 | 2023-06-09 | Tvetydig – seksjonert/flere treff |
+| 107B | Enebolig | 1098 | over 150 m² | 2007 | 48/34 | 0870 | 2023-06-09 | Tvetydig – seksjonert/flere treff |
+| 107C | Enebolig | 1098 | over 100 m² | 2007 | 48/34 | 0870 | 2023-06-09 | Tvetydig – seksjonert/flere treff |
+| 108A | Enebolig | 1290 | over 200 m² | 2025 | 48/108 | 0870 | 2025-08-13 | Tvetydig – seksjonert/flere treff |
+| 108B | Enebolig | 1290 | over 200 m² | 2025 | 48/108 | 0870 | 2025-08-13 | Tvetydig – seksjonert/flere treff |
+| 108C | Enebolig | 1290 | over 200 m² | 2025 | 48/108 | 0870 | 2025-08-13 | Tvetydig – seksjonert/flere treff |
+| 108D | Enebolig | 705 | over 100 m² | 1984 | 48/310 | 0870 | 2020-05-29 | Erik Brock |
+| 109 | Tomannsbolig | 1047 | over 300 m² | 1932 | 48/37 | 0870 | 1997-04-25 | Johannes Nævdal,Ulla Balling Nævdal |
+| 110 | Ukjent/annet | 7791 | – | – | 48/246 | 0870 | 1959-03-23 | Nordnorske Student Og Elevhjem Sti |
+| 111A | Enebolig | 580 | over 150 m² | 1929 | 48/38 | 0870 | 2019-11-19 | Iver Anders Gaski,Ragnhild Tøsse B Gaski |
+| 111B | Enebolig | 510 | over 150 m² | 1997 | 48/288 | 0870 | 2019-10-17 | Silje Hvideberg Tobiassen,Sindre R Tandberg |
+| 113A | Enebolig | 589 | over 150 m² | 1929 | 48/96 | 0870 | 2018-01-12 | Jasmin Jahre Henanger,Runar Henanger |
+| 113B | Enebolig | 576 | over 200 m² | 1989 | 48/318 | 0870 | – | – |
+| 115A | Tomannsbolig | 1095 | over 70 m² | 1930 | 48/95 | 0870 | 2021-08-10 | Tvetydig – seksjonert/flere treff |
+| 115B | Tomannsbolig | 1095 | over 70 m² | 1930 | 48/95 | 0870 | 2021-08-10 | Tvetydig – seksjonert/flere treff |
+| 117 | Tomannsbolig | 1360 | over 300 m² | 1931 | 48/94 | 0870 | 2020-01-30 | Mette Pernille Stavseth |
+| 119 | Tomannsbolig | 1600 | over 100 m² | 1933 | 48/121 | 0870 | 1995-03-29 | Jon Christopher Wikne |
+| 121A | Rekkehus/småhus | 1402 | over 50 m² | 1993 | 48/209 | 0870 | 2020-07-08 | Tvetydig – seksjonert/flere treff |
+| 121B | Rekkehus/småhus | 1402 | over 50 m² | 1993 | 48/209 | 0870 | 2020-07-08 | Tvetydig – seksjonert/flere treff |
+| 121C | Rekkehus/småhus | 1402 | over 100 m² | 1951 | 48/209 | 0870 | 2020-07-08 | Tvetydig – seksjonert/flere treff |
+| 121D | Rekkehus/småhus | 1402 | over 100 m² | 1950 | 48/209 | 0870 | 2020-07-08 | Tvetydig – seksjonert/flere treff |
+| 123A | Tomannsbolig | 387 | over 70 m² | 1960 | 48/213 | 0870 | 2023-06-01 | Aagot Johanne Somdalen |
+| 123B | Tomannsbolig | 702 | over 70 m² | 1960 | 48/251 | 0870 | 1998-07-28 | Per Prøitz,Unni Rullut |

@@ -36,6 +36,8 @@ def latest_transfers(sales):
     """Return the newest transfer by (gnr, bnr), flagging conflicting names."""
     grouped = {}
     for sale in sales:
+        if sale.get("Gnr") is None or sale.get("Bnr") is None:
+            continue  # 1881 occasionally returns unmapped records (e.g. borettslag shares)
         key = (int(sale["Gnr"]), int(sale["Bnr"]))
         iso_date = sale.get("SortableDate", "")[:10] or None
         if not iso_date:
