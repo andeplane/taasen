@@ -82,6 +82,7 @@ STREETS = (
     "Jutulveien",
     "Pastor Fangens vei",
     "John Colletts allé",
+    "Møllesvingen",
 )
 TYPE_ORDER = (
     "Enebolig",

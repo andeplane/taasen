@@ -2,7 +2,7 @@
  "meta": {
   "title": "Tåsen and Korsvoll house knowledge graph",
   "area": "Tåsen/Korsvoll, bydel Nordre Aker, Oslo (kommune 0301)",
-  "generated": "2026-08-16",
+  "generated": "2026-08-17",
   "sources": {
    "addresses": "Kartverket/Geonorge open address API (ws.geonorge.no/adresser)",
    "property": "Kartverket Eiendomsregisteret public JSON API (matrikkel/bygninger) - no login",
@@ -10,16 +10,16 @@
    "latest_transfer": "1881 Eiendomspriser public search service (latest tinglysingsdato and registered buyer/transferee)"
   },
   "counts": {
-   "addresses": 2375,
-   "properties": 1697,
-   "properties_with_sale_date": 1655,
-   "addresses_with_size_class": 2247,
-   "properties_with_registered_transferee": 1261
+   "addresses": 2426,
+   "properties": 1739,
+   "properties_with_sale_date": 1696,
+   "addresses_with_size_class": 2296,
+   "properties_with_registered_transferee": 1293
   },
   "not_included": "Exact sale prices and authoritative current-owner records are not collected.",
   "sale_probability_model": {
    "version": "tenure-weibull-v1",
-   "as_of": "2026-08-16",
+   "as_of": "2026-08-17",
    "horizon_years": 5,
    "weibull_shape": 1.35,
    "maximum_modeled_tenure_years": 60,
@@ -982,7 +982,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "1992-05-06",
    "eiertid_aar": 34.3,
-   "salgssannsynlighet5aar": 0.275,
+   "salgssannsynlighet5aar": 0.276,
    "salgsband": "Middels",
    "registrert_kjoper": "Jan Olav Karud",
    "kjoper_tvetydig": false
@@ -1796,7 +1796,7 @@
    "antall_adresser": 2,
    "tinglysingsdato": "2015-07-22",
    "eiertid_aar": 11.1,
-   "salgssannsynlighet5aar": 0.257,
+   "salgssannsynlighet5aar": 0.258,
    "salgsband": "Middels",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -3084,7 +3084,7 @@
    "antall_adresser": 10,
    "tinglysingsdato": "2025-11-17",
    "eiertid_aar": 0.7,
-   "salgssannsynlighet5aar": 0.179,
+   "salgssannsynlighet5aar": 0.18,
    "salgsband": "Lav",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -3875,7 +3875,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2018-09-04",
-   "eiertid_aar": 7.9,
+   "eiertid_aar": 8.0,
    "salgssannsynlighet5aar": 0.187,
    "salgsband": "Lav",
    "registrert_kjoper": "Ailo Mikkelsen Gaup,Anne Elgård Rimmen",
@@ -4175,7 +4175,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2011-04-11",
-   "eiertid_aar": 15.3,
+   "eiertid_aar": 15.4,
    "salgssannsynlighet5aar": 0.28,
    "salgsband": "Middels",
    "registrert_kjoper": "Marius Krogh, Silje Riiber,Trine Christin Riiber",
@@ -5499,8 +5499,8 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2018-04-11",
-   "eiertid_aar": 8.3,
-   "salgssannsynlighet5aar": 0.24,
+   "eiertid_aar": 8.4,
+   "salgssannsynlighet5aar": 0.241,
    "salgsband": "Middels",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -8073,7 +8073,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2005-01-28",
-   "eiertid_aar": 21.5,
+   "eiertid_aar": 21.6,
    "salgssannsynlighet5aar": 0.242,
    "salgsband": "Middels",
    "registrert_kjoper": "Trym Birger Dahl",
@@ -8155,7 +8155,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2025-12-12",
    "eiertid_aar": 0.7,
-   "salgssannsynlighet5aar": 0.124,
+   "salgssannsynlighet5aar": 0.125,
    "salgsband": "Lav",
    "registrert_kjoper": "Elisabeth Eltvedt Fiane,Morten Rudi Didriksen",
    "kjoper_tvetydig": false
@@ -9054,7 +9054,7 @@
    "festegrunn": false,
    "antall_adresser": 4,
    "tinglysingsdato": "2025-10-10",
-   "eiertid_aar": 0.8,
+   "eiertid_aar": 0.9,
    "salgssannsynlighet5aar": 0.127,
    "salgsband": "Lav",
    "registrert_kjoper": null,
@@ -9802,7 +9802,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2025-02-28",
    "eiertid_aar": 1.5,
-   "salgssannsynlighet5aar": 0.173,
+   "salgssannsynlighet5aar": 0.174,
    "salgsband": "Lav",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -11561,7 +11561,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2026-03-13",
    "eiertid_aar": 0.4,
-   "salgssannsynlighet5aar": 0.172,
+   "salgssannsynlighet5aar": 0.173,
    "salgsband": "Lav",
    "registrert_kjoper": "Anders Timo Christensen,Kristine Eek",
    "kjoper_tvetydig": false
@@ -12326,7 +12326,7 @@
    "antall_adresser": 2,
    "tinglysingsdato": "2017-09-06",
    "eiertid_aar": 8.9,
-   "salgssannsynlighet5aar": 0.192,
+   "salgssannsynlighet5aar": 0.193,
    "salgsband": "Lav",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -13833,7 +13833,7 @@
    "festegrunn": false,
    "antall_adresser": 2,
    "tinglysingsdato": "2004-11-15",
-   "eiertid_aar": 21.7,
+   "eiertid_aar": 21.8,
    "salgssannsynlighet5aar": 0.337,
    "salgsband": "Middels",
    "registrert_kjoper": "Kristin Selboskar,Otto Selboskar",
@@ -14244,7 +14244,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2003-03-06",
-   "eiertid_aar": 23.4,
+   "eiertid_aar": 23.5,
    "salgssannsynlighet5aar": 0.248,
    "salgsband": "Middels",
    "registrert_kjoper": "Anne-Line Lunde,Hans Petter Graver",
@@ -14903,7 +14903,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "1985-09-13",
    "eiertid_aar": 40.9,
-   "salgssannsynlighet5aar": 0.325,
+   "salgssannsynlighet5aar": 0.326,
    "salgsband": "Middels",
    "registrert_kjoper": "Geir Erik Berge",
    "kjoper_tvetydig": false
@@ -15735,7 +15735,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "1992-09-04",
-   "eiertid_aar": 33.9,
+   "eiertid_aar": 34.0,
    "salgssannsynlighet5aar": 0.275,
    "salgsband": "Middels",
    "registrert_kjoper": "Kristin Thuve Dahm",
@@ -15930,7 +15930,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2015-07-30",
-   "eiertid_aar": 11.0,
+   "eiertid_aar": 11.1,
    "salgssannsynlighet5aar": 0.203,
    "salgsband": "Middels",
    "registrert_kjoper": "Elisabeth J Kloster,Torstein Kloster",
@@ -22977,7 +22977,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2007-09-04",
-   "eiertid_aar": 18.9,
+   "eiertid_aar": 19.0,
    "salgssannsynlighet5aar": 0.295,
    "salgsband": "Middels",
    "registrert_kjoper": "Jan Olav Pettersen,Vibeke Trålim",
@@ -25279,7 +25279,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2021-11-16",
-   "eiertid_aar": 4.7,
+   "eiertid_aar": 4.8,
    "salgssannsynlighet5aar": 0.166,
    "salgsband": "Lav",
    "registrert_kjoper": "Hanne Aaserud Aulie,Petter Eggan",
@@ -27249,7 +27249,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "1992-12-22",
-   "eiertid_aar": 33.6,
+   "eiertid_aar": 33.7,
    "salgssannsynlighet5aar": 0.343,
    "salgsband": "Middels",
    "registrert_kjoper": "Torunn Harriet T Aasgaard",
@@ -28815,7 +28815,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2018-03-05",
-   "eiertid_aar": 8.4,
+   "eiertid_aar": 8.5,
    "salgssannsynlighet5aar": 0.241,
    "salgsband": "Middels",
    "registrert_kjoper": "Camilla Boye Fredriksen,Øystein Refsnes",
@@ -29604,7 +29604,7 @@
    "festegrunn": false,
    "antall_adresser": 2,
    "tinglysingsdato": "2026-06-23",
-   "eiertid_aar": 0.1,
+   "eiertid_aar": 0.2,
    "salgssannsynlighet5aar": 0.115,
    "salgsband": "Lav",
    "registrert_kjoper": null,
@@ -30462,7 +30462,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2024-02-26",
    "eiertid_aar": 2.5,
-   "salgssannsynlighet5aar": 0.187,
+   "salgssannsynlighet5aar": 0.188,
    "salgsband": "Lav",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -30704,7 +30704,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2025-10-10",
-   "eiertid_aar": 0.8,
+   "eiertid_aar": 0.9,
    "salgssannsynlighet5aar": 0.163,
    "salgsband": "Lav",
    "registrert_kjoper": "Erling Magnus Solheim,Frøya Hetzel Solheim",
@@ -32492,7 +32492,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "1980-06-25",
    "eiertid_aar": 46.1,
-   "salgssannsynlighet5aar": 0.372,
+   "salgssannsynlighet5aar": 0.373,
    "salgsband": "Høyere",
    "registrert_kjoper": "Asbjørn Aaslund",
    "kjoper_tvetydig": false
@@ -34270,7 +34270,7 @@
    "antall_adresser": 2,
    "tinglysingsdato": "2008-09-26",
    "eiertid_aar": 17.9,
-   "salgssannsynlighet5aar": 0.32,
+   "salgssannsynlighet5aar": 0.321,
    "salgsband": "Middels",
    "registrert_kjoper": "Håkon Øveland Nyhus,Jorunn Øveland Nyhus",
    "kjoper_tvetydig": false
@@ -35366,7 +35366,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2007-09-04",
-   "eiertid_aar": 18.9,
+   "eiertid_aar": 19.0,
    "salgssannsynlighet5aar": 0.234,
    "salgsband": "Middels",
    "registrert_kjoper": "Hanne Osnes-Ringen,Øyvind Osnes-Ringen",
@@ -39774,7 +39774,7 @@
    "festegrunn": false,
    "antall_adresser": 2,
    "tinglysingsdato": "2024-11-15",
-   "eiertid_aar": 1.7,
+   "eiertid_aar": 1.8,
    "salgssannsynlighet5aar": 0.178,
    "salgsband": "Lav",
    "registrert_kjoper": null,
@@ -41570,7 +41570,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "1977-10-10",
-   "eiertid_aar": 48.8,
+   "eiertid_aar": 48.9,
    "salgssannsynlighet5aar": 0.378,
    "salgsband": "Høyere",
    "registrert_kjoper": "Grete Holst Wethe,Per Ivar Wethe",
@@ -41856,7 +41856,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2002-01-28",
-   "eiertid_aar": 24.5,
+   "eiertid_aar": 24.6,
    "salgssannsynlighet5aar": 0.316,
    "salgsband": "Middels",
    "registrert_kjoper": "Elin Kreyberg",
@@ -43357,7 +43357,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "1986-03-05",
-   "eiertid_aar": 40.4,
+   "eiertid_aar": 40.5,
    "salgssannsynlighet5aar": 0.36,
    "salgsband": "Høyere",
    "registrert_kjoper": "Marit Kirsten Vigenstad,Rolf Petter Søvik",
@@ -44249,7 +44249,7 @@
    "antall_adresser": 10,
    "tinglysingsdato": "2026-03-02",
    "eiertid_aar": 0.5,
-   "salgssannsynlighet5aar": 0.244,
+   "salgssannsynlighet5aar": 0.245,
    "salgsband": "Middels",
    "registrert_kjoper": "Pia Røe Nyhus",
    "kjoper_tvetydig": false
@@ -45611,7 +45611,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2020-07-27",
    "eiertid_aar": 6.1,
-   "salgssannsynlighet5aar": 0.247,
+   "salgssannsynlighet5aar": 0.248,
    "salgsband": "Middels",
    "registrert_kjoper": "Andreas Skjørestad,Ingri Johansen",
    "kjoper_tvetydig": false
@@ -46023,7 +46023,7 @@
    "festegrunn": false,
    "antall_adresser": 20,
    "tinglysingsdato": "2026-06-23",
-   "eiertid_aar": 0.1,
+   "eiertid_aar": 0.2,
    "salgssannsynlighet5aar": 0.234,
    "salgsband": "Middels",
    "registrert_kjoper": null,
@@ -48900,7 +48900,7 @@
    "festegrunn": false,
    "antall_adresser": 2,
    "tinglysingsdato": "2024-11-15",
-   "eiertid_aar": 1.7,
+   "eiertid_aar": 1.8,
    "salgssannsynlighet5aar": 0.178,
    "salgsband": "Lav",
    "registrert_kjoper": null,
@@ -50850,7 +50850,7 @@
    "antall_adresser": 2,
    "tinglysingsdato": "2024-04-23",
    "eiertid_aar": 2.3,
-   "salgssannsynlighet5aar": 0.185,
+   "salgssannsynlighet5aar": 0.186,
    "salgsband": "Lav",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -53273,7 +53273,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2015-06-23",
-   "eiertid_aar": 11.1,
+   "eiertid_aar": 11.2,
    "salgssannsynlighet5aar": 0.258,
    "salgsband": "Middels",
    "registrert_kjoper": "Ben-Frode Bjørke,May-Liss Midtlie Bjørke",
@@ -53435,7 +53435,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2017-09-04",
-   "eiertid_aar": 8.9,
+   "eiertid_aar": 9.0,
    "salgssannsynlighet5aar": 0.193,
    "salgsband": "Lav",
    "registrert_kjoper": "Caroline B E G Øigarden,Jon Øigarden",
@@ -55671,7 +55671,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2026-07-06",
    "eiertid_aar": 0.1,
-   "salgssannsynlighet5aar": 0.232,
+   "salgssannsynlighet5aar": 0.233,
    "salgsband": "Middels",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -58208,7 +58208,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2024-09-18",
    "eiertid_aar": 1.9,
-   "salgssannsynlighet5aar": 0.14,
+   "salgssannsynlighet5aar": 0.141,
    "salgsband": "Lav",
    "registrert_kjoper": "Ingeborg S Hjort Kure",
    "kjoper_tvetydig": false
@@ -58975,7 +58975,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2022-11-04",
    "eiertid_aar": 3.8,
-   "salgssannsynlighet5aar": 0.158,
+   "salgssannsynlighet5aar": 0.159,
    "salgsband": "Lav",
    "registrert_kjoper": "Hallvard Selboe,Liv Selboe Eckhoff",
    "kjoper_tvetydig": false
@@ -59017,7 +59017,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2021-12-22",
-   "eiertid_aar": 4.6,
+   "eiertid_aar": 4.7,
    "salgssannsynlighet5aar": 0.165,
    "salgsband": "Lav",
    "registrert_kjoper": "Nils Magnus Eide Englund",
@@ -61658,7 +61658,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2017-04-10",
-   "eiertid_aar": 9.3,
+   "eiertid_aar": 9.4,
    "salgssannsynlighet5aar": 0.195,
    "salgsband": "Lav",
    "registrert_kjoper": "Lise Mari Klepp Hansem,Paal Hansem",
@@ -62351,7 +62351,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "1974-12-23",
-   "eiertid_aar": 51.6,
+   "eiertid_aar": 51.7,
    "salgssannsynlighet5aar": 0.347,
    "salgsband": "Middels",
    "registrert_kjoper": "Anne Karin Bergan",
@@ -64489,7 +64489,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2019-09-04",
-   "eiertid_aar": 6.9,
+   "eiertid_aar": 7.0,
    "salgssannsynlighet5aar": 0.181,
    "salgsband": "Lav",
    "registrert_kjoper": "Sicilie Knudsen Tveøy,Vidar Tveøy Knudsen",
@@ -65176,7 +65176,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2021-10-28",
    "eiertid_aar": 4.8,
-   "salgssannsynlighet5aar": 0.212,
+   "salgssannsynlighet5aar": 0.213,
    "salgsband": "Middels",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -65996,7 +65996,7 @@
    "antall_adresser": 20,
    "tinglysingsdato": "2026-02-09",
    "eiertid_aar": 0.5,
-   "salgssannsynlighet5aar": 0.174,
+   "salgssannsynlighet5aar": 0.175,
    "salgsband": "Lav",
    "registrert_kjoper": "Anne Margareta Hals",
    "kjoper_tvetydig": false
@@ -67718,7 +67718,7 @@
    "antall_adresser": 2,
    "tinglysingsdato": "2024-02-19",
    "eiertid_aar": 2.5,
-   "salgssannsynlighet5aar": 0.208,
+   "salgssannsynlighet5aar": 0.209,
    "salgsband": "Middels",
    "registrert_kjoper": null,
    "kjoper_tvetydig": true
@@ -67837,7 +67837,7 @@
    "antall_adresser": 1,
    "tinglysingsdato": "2006-06-06",
    "eiertid_aar": 20.2,
-   "salgssannsynlighet5aar": 0.33,
+   "salgssannsynlighet5aar": 0.331,
    "salgsband": "Middels",
    "registrert_kjoper": "John Müller Thomasgaard,Undis Rønning",
    "kjoper_tvetydig": false
@@ -69377,7 +69377,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2006-06-23",
-   "eiertid_aar": 20.1,
+   "eiertid_aar": 20.2,
    "salgssannsynlighet5aar": 0.238,
    "salgsband": "Middels",
    "registrert_kjoper": "Aud Johanne Juul Jarval,Espen Rasmus Moen",
@@ -71266,7 +71266,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2000-11-16",
-   "eiertid_aar": 25.7,
+   "eiertid_aar": 25.8,
    "salgssannsynlighet5aar": 0.32,
    "salgsband": "Middels",
    "registrert_kjoper": "Claus Frimann Magelssen,May Britt Sundt Magelssen",
@@ -72352,7 +72352,7 @@
    "festegrunn": false,
    "antall_adresser": 4,
    "tinglysingsdato": "2021-11-16",
-   "eiertid_aar": 4.7,
+   "eiertid_aar": 4.8,
    "salgssannsynlighet5aar": 0.235,
    "salgsband": "Middels",
    "registrert_kjoper": "Jean Christine Cena,Per Zanussi",
@@ -76870,8 +76870,8 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2025-09-04",
-   "eiertid_aar": 0.9,
-   "salgssannsynlighet5aar": 0.128,
+   "eiertid_aar": 1.0,
+   "salgssannsynlighet5aar": 0.129,
    "salgsband": "Lav",
    "registrert_kjoper": "Bernt Kreutzer Andreassen",
    "kjoper_tvetydig": false
@@ -77479,7 +77479,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2003-12-23",
-   "eiertid_aar": 22.6,
+   "eiertid_aar": 22.7,
    "salgssannsynlighet5aar": 0.309,
    "salgsband": "Middels",
    "registrert_kjoper": "Berta Lucy Cassels Hauge,Øystein Aasaaren",
@@ -78478,7 +78478,7 @@
    "festegrunn": false,
    "antall_adresser": 1,
    "tinglysingsdato": "2006-11-16",
-   "eiertid_aar": 19.7,
+   "eiertid_aar": 19.8,
    "salgssannsynlighet5aar": 0.298,
    "salgsband": "Middels",
    "registrert_kjoper": "Dag Eggemoen,Åse Ruth Eggemoen",
@@ -79311,6 +79311,1883 @@
    "id": "bygg:matrikkel:0301-48-251:181 - Garasjeuthus anneks til bolig",
    "type": "Building",
    "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 1",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "1",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1975,
+   "etasjer": 2,
+   "estimat_min_mnok": 17.6,
+   "estimat_maks_mnok": 20.5
+  },
+  {
+   "id": "matrikkel:0301-48-277",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 277,
+   "matrikkelenhetId": 284429905,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 717.0,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2000-11-01",
+   "eiertid_aar": 25.8,
+   "salgssannsynlighet5aar": 0.255,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Ann Pernilla S S Nakken,Pål Johan Nakken",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-277:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 1A",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "1A",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1989,
+   "etasjer": 2,
+   "estimat_min_mnok": 18.2,
+   "estimat_maks_mnok": 20.7
+  },
+  {
+   "id": "matrikkel:0301-48-319",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 319,
+   "matrikkelenhetId": 284429950,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 592.1,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2001-03-02",
+   "eiertid_aar": 25.5,
+   "salgssannsynlighet5aar": 0.254,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Elisabeth Hodnesdal,Sigvald Hodnesdal",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-319:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-319:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 1B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "1B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1925,
+   "etasjer": 3,
+   "estimat_min_mnok": 19.2,
+   "estimat_maks_mnok": 22.6
+  },
+  {
+   "id": "matrikkel:0301-48-7",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 7,
+   "matrikkelenhetId": 284427664,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1402.2,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1975-07-02",
+   "eiertid_aar": 51.1,
+   "salgssannsynlighet5aar": 0.308,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Sverre Lie,Tone Danielsen",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-7:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 1C",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "1C",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 30 m²",
+   "bra_min_m2": 30,
+   "byggeaar": 1977,
+   "etasjer": 2,
+   "estimat_min_mnok": 13.5,
+   "estimat_maks_mnok": 15.5
+  },
+  {
+   "id": "matrikkel:0301-48-278",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 278,
+   "matrikkelenhetId": 284429906,
+   "boligtype": "Tomannsbolig",
+   "tomteareal_m2": 650.3,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2017-04-28",
+   "eiertid_aar": 9.3,
+   "salgssannsynlighet5aar": 0.247,
+   "salgsband": "Middels",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-278:121 - Tomannsbolig, vertikaldelt",
+   "type": "Building",
+   "bygningstype": "121 - Tomannsbolig, vertikaldelt"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-278:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 1D",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "1D",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1977,
+   "etasjer": 2,
+   "estimat_min_mnok": 16.6,
+   "estimat_maks_mnok": 19.4
+  },
+  {
+   "id": "matrikkel:0301-48-279",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 279,
+   "matrikkelenhetId": 284429907,
+   "boligtype": "Tomannsbolig",
+   "tomteareal_m2": 547.4,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2014-08-04",
+   "eiertid_aar": 12.0,
+   "salgssannsynlighet5aar": 0.263,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Christian Celius Bjørvik,Åshild W Bjørvik",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-279:121 - Tomannsbolig, vertikaldelt",
+   "type": "Building",
+   "bygningstype": "121 - Tomannsbolig, vertikaldelt"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-279:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 2",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "2",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1931,
+   "etasjer": 2,
+   "estimat_min_mnok": 15.2,
+   "estimat_maks_mnok": 18.0
+  },
+  {
+   "id": "matrikkel:0301-48-115",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 115,
+   "matrikkelenhetId": 284428784,
+   "boligtype": "Rekkehus/småhus",
+   "tomteareal_m2": 1165.6,
+   "tinglyst": true,
+   "seksjonert": true,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2021-04-27",
+   "eiertid_aar": 5.3,
+   "salgssannsynlighet5aar": 0.241,
+   "salgsband": "Middels",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": true
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-115:136 - Andre småhus m/3 boliger el fl",
+   "type": "Building",
+   "bygningstype": "136 - Andre småhus m/3 boliger el fl"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-115:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 3",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "3",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 250 m²",
+   "bra_min_m2": 250,
+   "byggeaar": 1972,
+   "etasjer": 2,
+   "estimat_min_mnok": 20.4,
+   "estimat_maks_mnok": 23.8
+  },
+  {
+   "id": "matrikkel:0301-48-268",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 268,
+   "matrikkelenhetId": 284429894,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1017.2,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2009-11-05",
+   "eiertid_aar": 16.8,
+   "salgssannsynlighet5aar": 0.227,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Baard Haugan Ingebretsen, Christine Wergeland,Torill Wergeland",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-268:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-268:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 3B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "3B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 300 m²",
+   "bra_min_m2": 300,
+   "byggeaar": 1917,
+   "etasjer": 4,
+   "estimat_min_mnok": 31.6,
+   "estimat_maks_mnok": 36.6
+  },
+  {
+   "id": "matrikkel:0301-48-15",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 15,
+   "matrikkelenhetId": 284427672,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1175.9,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2013-09-03",
+   "eiertid_aar": 13.0,
+   "salgssannsynlighet5aar": 0.212,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Ingrid E Christophersen",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-15:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 4",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "4",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 50 m²",
+   "bra_min_m2": 50,
+   "byggeaar": 1912,
+   "etasjer": 4,
+   "estimat_min_mnok": 15.0,
+   "estimat_maks_mnok": 17.6
+  },
+  {
+   "id": "matrikkel:0301-48-5",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 5,
+   "matrikkelenhetId": 284427660,
+   "boligtype": "Tomannsbolig",
+   "tomteareal_m2": 1247.7,
+   "tinglyst": true,
+   "seksjonert": true,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2025-08-15",
+   "eiertid_aar": 1.0,
+   "salgssannsynlighet5aar": 0.166,
+   "salgsband": "Lav",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": true
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-5:121 - Tomannsbolig, vertikaldelt",
+   "type": "Building",
+   "bygningstype": "121 - Tomannsbolig, vertikaldelt"
+  },
+  {
+   "id": "addr:Møllesvingen 4B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "4B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 100 m²",
+   "bra_min_m2": 100,
+   "byggeaar": 1990,
+   "etasjer": 2,
+   "estimat_min_mnok": 13.9,
+   "estimat_maks_mnok": 16.6
+  },
+  {
+   "id": "matrikkel:0301-48-274",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 274,
+   "matrikkelenhetId": 284429900,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 909.1,
+   "tinglyst": true,
+   "seksjonert": true,
+   "festegrunn": false,
+   "antall_adresser": 2,
+   "tinglysingsdato": "2020-01-13",
+   "eiertid_aar": 6.6,
+   "salgssannsynlighet5aar": 0.179,
+   "salgsband": "Lav",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": true
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-274:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 4C",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "4C",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 100 m²",
+   "bra_min_m2": 100,
+   "byggeaar": 1989,
+   "etasjer": 3,
+   "estimat_min_mnok": 16.4,
+   "estimat_maks_mnok": 18.2
+  },
+  {
+   "id": "addr:Møllesvingen 5",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "5",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": null,
+   "bra_min_m2": null,
+   "byggeaar": null,
+   "etasjer": null,
+   "estimat_min_mnok": null,
+   "estimat_maks_mnok": null
+  },
+  {
+   "id": "matrikkel:0301-48-18",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 18,
+   "matrikkelenhetId": 284428677,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 2263.2,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": null,
+   "eiertid_aar": null,
+   "salgssannsynlighet5aar": 0.206,
+   "salgsband": "Middels",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-18:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-18:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 6A",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "6A",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1982,
+   "etasjer": 3,
+   "estimat_min_mnok": 18.7,
+   "estimat_maks_mnok": 21.4
+  },
+  {
+   "id": "matrikkel:0301-48-299",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 299,
+   "matrikkelenhetId": 284429928,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 867.9,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2010-04-30",
+   "eiertid_aar": 16.3,
+   "salgssannsynlighet5aar": 0.225,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Karine Østtveit,Øyvind Henriksen",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-299:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-299:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 6B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "6B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 50 m²",
+   "bra_min_m2": 50,
+   "byggeaar": 1915,
+   "etasjer": 4,
+   "estimat_min_mnok": 11.1,
+   "estimat_maks_mnok": 13.1
+  },
+  {
+   "id": "matrikkel:0301-48-9",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 9,
+   "matrikkelenhetId": 284427666,
+   "boligtype": "Tomannsbolig",
+   "tomteareal_m2": 1344.2,
+   "tinglyst": true,
+   "seksjonert": true,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2017-12-28",
+   "eiertid_aar": 8.6,
+   "salgssannsynlighet5aar": 0.242,
+   "salgsband": "Middels",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": true
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-9:122 - Tomannsbolig, horisontaldelt",
+   "type": "Building",
+   "bygningstype": "122 - Tomannsbolig, horisontaldelt"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-9:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 7",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "7",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1988,
+   "etasjer": 3,
+   "estimat_min_mnok": 22.2,
+   "estimat_maks_mnok": 25.5
+  },
+  {
+   "id": "matrikkel:0301-48-289",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 289,
+   "matrikkelenhetId": 284429916,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1084.4,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2021-01-12",
+   "eiertid_aar": 5.6,
+   "salgssannsynlighet5aar": 0.172,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Henning Harham Krohnstad,Kristine Harham Krohnstad",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-289:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 8A",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "8A",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1998,
+   "etasjer": 3,
+   "estimat_min_mnok": 17.7,
+   "estimat_maks_mnok": 20.4
+  },
+  {
+   "id": "matrikkel:0301-48-357",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 357,
+   "matrikkelenhetId": 285024877,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 550.6,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2019-09-25",
+   "eiertid_aar": 6.9,
+   "salgssannsynlighet5aar": 0.181,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Marie Lindebø Knutsen,Patrick Johansen",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-357:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 8B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "8B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1998,
+   "etasjer": 3,
+   "estimat_min_mnok": 17.4,
+   "estimat_maks_mnok": 20.4
+  },
+  {
+   "id": "matrikkel:0301-48-358",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 358,
+   "matrikkelenhetId": 285024878,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 465.6,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2017-09-13",
+   "eiertid_aar": 8.9,
+   "salgssannsynlighet5aar": 0.192,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Gulnara Zaripova",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-358:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-358:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 8C",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "8C",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1998,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.5,
+   "estimat_maks_mnok": 18.2
+  },
+  {
+   "id": "matrikkel:0301-48-359",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 359,
+   "matrikkelenhetId": 285024879,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 499.6,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2022-04-01",
+   "eiertid_aar": 4.4,
+   "salgssannsynlighet5aar": 0.163,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Clara Sofie Bratholm,Darijan Ribic",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-359:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-359:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 8D",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "8D",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1997,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.9,
+   "estimat_maks_mnok": 18.0
+  },
+  {
+   "id": "matrikkel:0301-48-360",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 360,
+   "matrikkelenhetId": 285024880,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 425.8,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2008-12-18",
+   "eiertid_aar": 17.7,
+   "salgssannsynlighet5aar": 0.23,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Gunnar Haaland,Oshrat Haaland",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-360:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-360:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 8E",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "8E",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 100 m²",
+   "bra_min_m2": 100,
+   "byggeaar": 1920,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.6,
+   "estimat_maks_mnok": 18.1
+  },
+  {
+   "id": "matrikkel:0301-48-17",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 17,
+   "matrikkelenhetId": 284428676,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 542.3,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2012-08-02",
+   "eiertid_aar": 14.0,
+   "salgssannsynlighet5aar": 0.216,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Pål Christian Offergaard,Roger Moe",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-17:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-17:243 - Veksthus",
+   "type": "Building",
+   "bygningstype": "243 - Veksthus"
+  },
+  {
+   "id": "addr:Møllesvingen 9",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "9",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1921,
+   "etasjer": 3,
+   "estimat_min_mnok": 16.6,
+   "estimat_maks_mnok": 18.5
+  },
+  {
+   "id": "matrikkel:0301-48-20",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 20,
+   "matrikkelenhetId": 284428679,
+   "boligtype": "Tomannsbolig",
+   "tomteareal_m2": 1281.4,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 2,
+   "tinglysingsdato": "1996-09-25",
+   "eiertid_aar": 29.9,
+   "salgssannsynlighet5aar": 0.332,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Hans Christian Storrøsten",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-20:121 - Tomannsbolig, vertikaldelt",
+   "type": "Building",
+   "bygningstype": "121 - Tomannsbolig, vertikaldelt"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-20:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 10A",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "10A",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 100 m²",
+   "bra_min_m2": 100,
+   "byggeaar": 1973,
+   "etasjer": 3,
+   "estimat_min_mnok": 13.9,
+   "estimat_maks_mnok": 15.7
+  },
+  {
+   "id": "matrikkel:0301-48-272",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 272,
+   "matrikkelenhetId": 284429898,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 102.7,
+   "tinglyst": true,
+   "seksjonert": true,
+   "festegrunn": false,
+   "antall_adresser": 2,
+   "tinglysingsdato": "2018-01-11",
+   "eiertid_aar": 8.6,
+   "salgssannsynlighet5aar": 0.191,
+   "salgsband": "Lav",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": true
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-272:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-272:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 10B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "10B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 100 m²",
+   "bra_min_m2": 100,
+   "byggeaar": 1927,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.7,
+   "estimat_maks_mnok": 18.8
+  },
+  {
+   "id": "addr:Møllesvingen 10C",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "10C",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1927,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.2,
+   "estimat_maks_mnok": 18.0
+  },
+  {
+   "id": "matrikkel:0301-48-31",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 31,
+   "matrikkelenhetId": 284428690,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1270.4,
+   "tinglyst": true,
+   "seksjonert": true,
+   "festegrunn": false,
+   "antall_adresser": 3,
+   "tinglysingsdato": "2016-05-12",
+   "eiertid_aar": 10.3,
+   "salgssannsynlighet5aar": 0.199,
+   "salgsband": "Lav",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": true
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-31:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-31:121 - Tomannsbolig, vertikaldelt",
+   "type": "Building",
+   "bygningstype": "121 - Tomannsbolig, vertikaldelt"
+  },
+  {
+   "id": "addr:Møllesvingen 10D",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "10D",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 100 m²",
+   "bra_min_m2": 100,
+   "byggeaar": 2007,
+   "etasjer": 3,
+   "estimat_min_mnok": 14.7,
+   "estimat_maks_mnok": 16.5
+  },
+  {
+   "id": "addr:Møllesvingen 10E",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "10E",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 2007,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.2,
+   "estimat_maks_mnok": 17.8
+  },
+  {
+   "id": "addr:Møllesvingen 11",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "11",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 70 m²",
+   "bra_min_m2": 70,
+   "byggeaar": 1921,
+   "etasjer": 3,
+   "estimat_min_mnok": 10.3,
+   "estimat_maks_mnok": 11.9
+  },
+  {
+   "id": "addr:Møllesvingen 12",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "12",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1928,
+   "etasjer": 2,
+   "estimat_min_mnok": 19.9,
+   "estimat_maks_mnok": 23.3
+  },
+  {
+   "id": "matrikkel:0301-48-35",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 35,
+   "matrikkelenhetId": 284428694,
+   "boligtype": "Rekkehus/småhus",
+   "tomteareal_m2": 1017.6,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2021-11-08",
+   "eiertid_aar": 4.8,
+   "salgssannsynlighet5aar": 0.235,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Mari Tangvall E Friisk,Svein Harald Friisk",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-35:136 - Andre småhus m/3 boliger el fl",
+   "type": "Building",
+   "bygningstype": "136 - Andre småhus m/3 boliger el fl"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-35:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 12B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "12B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 250 m²",
+   "bra_min_m2": 250,
+   "byggeaar": 1982,
+   "etasjer": 3,
+   "estimat_min_mnok": 21.6,
+   "estimat_maks_mnok": 24.2
+  },
+  {
+   "id": "matrikkel:0301-48-287",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 287,
+   "matrikkelenhetId": 284429915,
+   "boligtype": "Tomannsbolig",
+   "tomteareal_m2": 1372.9,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2021-02-05",
+   "eiertid_aar": 5.5,
+   "salgssannsynlighet5aar": 0.219,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Audun Rasmussen,Ingrid Louise Kvam",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-287:122 - Tomannsbolig, horisontaldelt",
+   "type": "Building",
+   "bygningstype": "122 - Tomannsbolig, horisontaldelt"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-287:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 13",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "13",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1927,
+   "etasjer": 3,
+   "estimat_min_mnok": 21.9,
+   "estimat_maks_mnok": 24.6
+  },
+  {
+   "id": "matrikkel:0301-48-385",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 385,
+   "matrikkelenhetId": 498274571,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 509.9,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2014-10-09",
+   "eiertid_aar": 11.9,
+   "salgssannsynlighet5aar": 0.207,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Ingvild Toft Wæhler,Kjetil Wæhler",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-385:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 14",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "14",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1924,
+   "etasjer": 4,
+   "estimat_min_mnok": 23.6,
+   "estimat_maks_mnok": 26.5
+  },
+  {
+   "id": "matrikkel:0301-48-33",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 33,
+   "matrikkelenhetId": 284428692,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1313.0,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2013-04-25",
+   "eiertid_aar": 13.3,
+   "salgssannsynlighet5aar": 0.213,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Siri Pernille Utkilen,Thomas Bjørnstad",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-33:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-33:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 15",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "15",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 250 m²",
+   "bra_min_m2": 250,
+   "byggeaar": 1923,
+   "etasjer": 3,
+   "estimat_min_mnok": 35.1,
+   "estimat_maks_mnok": 41.6
+  },
+  {
+   "id": "matrikkel:0301-48-21",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 21,
+   "matrikkelenhetId": 284428680,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 666.7,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2016-07-05",
+   "eiertid_aar": 10.1,
+   "salgssannsynlighet5aar": 0.199,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Kristina Marie Lundius,Øyvind Jergan",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-21:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 16",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "16",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1961,
+   "etasjer": 2,
+   "estimat_min_mnok": 19.8,
+   "estimat_maks_mnok": 23.4
+  },
+  {
+   "id": "matrikkel:0301-48-253",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 253,
+   "matrikkelenhetId": 284429879,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 991.4,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2022-09-16",
+   "eiertid_aar": 3.9,
+   "salgssannsynlighet5aar": 0.16,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Daniel Voldheim,Marianne Bakke",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-253:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 17A",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "17A",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1920,
+   "etasjer": 3,
+   "estimat_min_mnok": 18.9,
+   "estimat_maks_mnok": 22.0
+  },
+  {
+   "id": "matrikkel:0301-48-22",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 22,
+   "matrikkelenhetId": 284428681,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1197.8,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 2,
+   "tinglysingsdato": "2019-11-20",
+   "eiertid_aar": 6.7,
+   "salgssannsynlighet5aar": 0.18,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Idun Ottersen Bærug,Jørgen Veirød Kjær",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-22:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-22:133 - Kjede/atriumhus",
+   "type": "Building",
+   "bygningstype": "133 - Kjede/atriumhus"
+  },
+  {
+   "id": "addr:Møllesvingen 17B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "17B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 2026,
+   "etasjer": 3,
+   "estimat_min_mnok": 23.4,
+   "estimat_maks_mnok": 26.3
+  },
+  {
+   "id": "addr:Møllesvingen 18",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "18",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1951,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.4,
+   "estimat_maks_mnok": 17.6
+  },
+  {
+   "id": "matrikkel:0301-48-171",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 171,
+   "matrikkelenhetId": 284428848,
+   "boligtype": "Tomannsbolig",
+   "tomteareal_m2": 534.9,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2017-08-22",
+   "eiertid_aar": 9.0,
+   "salgssannsynlighet5aar": 0.245,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Marthe Kristin Kongshaug",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-171:121 - Tomannsbolig, vertikaldelt",
+   "type": "Building",
+   "bygningstype": "121 - Tomannsbolig, vertikaldelt"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-171:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 19",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "19",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 2010,
+   "etasjer": 3,
+   "estimat_min_mnok": 20.1,
+   "estimat_maks_mnok": 23.4
+  },
+  {
+   "id": "matrikkel:0301-48-23",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 23,
+   "matrikkelenhetId": 284428682,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1219.0,
+   "tinglyst": true,
+   "seksjonert": true,
+   "festegrunn": false,
+   "antall_adresser": 3,
+   "tinglysingsdato": "2026-06-18",
+   "eiertid_aar": 0.2,
+   "salgssannsynlighet5aar": 0.116,
+   "salgsband": "Lav",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": true
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-23:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-23:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-23:121 - Tomannsbolig, vertikaldelt",
+   "type": "Building",
+   "bygningstype": "121 - Tomannsbolig, vertikaldelt"
+  },
+  {
+   "id": "addr:Møllesvingen 20A",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "20A",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 300 m²",
+   "bra_min_m2": 300,
+   "byggeaar": 2007,
+   "etasjer": 3,
+   "estimat_min_mnok": 32.3,
+   "estimat_maks_mnok": 36.3
+  },
+  {
+   "id": "matrikkel:0301-48-372",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 372,
+   "matrikkelenhetId": 285091893,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1131.2,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 2,
+   "tinglysingsdato": "2012-10-05",
+   "eiertid_aar": 13.9,
+   "salgssannsynlighet5aar": 0.215,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Maja Bjørnstad Sjåtil,Pål Erik Sjåtil",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-372:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-372:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 20B",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "20B",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": null,
+   "bra_min_m2": null,
+   "byggeaar": null,
+   "etasjer": null,
+   "estimat_min_mnok": null,
+   "estimat_maks_mnok": null
+  },
+  {
+   "id": "addr:Møllesvingen 21",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "21",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 2010,
+   "etasjer": 3,
+   "estimat_min_mnok": 17.8,
+   "estimat_maks_mnok": 21.1
+  },
+  {
+   "id": "addr:Møllesvingen 22",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "22",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1993,
+   "etasjer": 2,
+   "estimat_min_mnok": 18.7,
+   "estimat_maks_mnok": 21.7
+  },
+  {
+   "id": "matrikkel:0301-48-293",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 293,
+   "matrikkelenhetId": 284429920,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 926.8,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1980-07-31",
+   "eiertid_aar": 46.0,
+   "salgssannsynlighet5aar": 0.299,
+   "salgsband": "Middels",
+   "registrert_kjoper": null,
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-293:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-293:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 23",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "23",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 2010,
+   "etasjer": 3,
+   "estimat_min_mnok": 18.3,
+   "estimat_maks_mnok": 21.2
+  },
+  {
+   "id": "addr:Møllesvingen 24",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "24",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 250 m²",
+   "bra_min_m2": 250,
+   "byggeaar": 1928,
+   "etasjer": 3,
+   "estimat_min_mnok": 21.9,
+   "estimat_maks_mnok": 25.2
+  },
+  {
+   "id": "matrikkel:0301-48-53",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 53,
+   "matrikkelenhetId": 284428712,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1121.5,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1996-01-16",
+   "eiertid_aar": 30.6,
+   "salgssannsynlighet5aar": 0.267,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Dag Tryggve Ludvigsen,Lise Kristin Flinstad",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-53:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-53:243 - Veksthus",
+   "type": "Building",
+   "bygningstype": "243 - Veksthus"
+  },
+  {
+   "id": "addr:Møllesvingen 25",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "25",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1973,
+   "etasjer": 2,
+   "estimat_min_mnok": 17.3,
+   "estimat_maks_mnok": 20.8
+  },
+  {
+   "id": "matrikkel:0301-48-260",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 260,
+   "matrikkelenhetId": 284429886,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1218.8,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1967-12-02",
+   "eiertid_aar": 58.7,
+   "salgssannsynlighet5aar": 0.32,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Berit Hofgaard",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-260:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-260:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 26",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "26",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 250 m²",
+   "bra_min_m2": 250,
+   "byggeaar": 1989,
+   "etasjer": 3,
+   "estimat_min_mnok": 17.8,
+   "estimat_maks_mnok": 21.1
+  },
+  {
+   "id": "matrikkel:0301-48-294",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 294,
+   "matrikkelenhetId": 284429921,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 899.1,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1986-12-10",
+   "eiertid_aar": 39.7,
+   "salgssannsynlighet5aar": 0.287,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Joyce Ann Tombre",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-294:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-294:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 27",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "27",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 150 m²",
+   "bra_min_m2": 150,
+   "byggeaar": 1923,
+   "etasjer": 3,
+   "estimat_min_mnok": 15.9,
+   "estimat_maks_mnok": 17.8
+  },
+  {
+   "id": "matrikkel:0301-48-30",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 30,
+   "matrikkelenhetId": 284428689,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 1252.6,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1982-08-18",
+   "eiertid_aar": 44.0,
+   "salgssannsynlighet5aar": 0.295,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Berthe Sofie Østtveit,Ketil Østtveit",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-30:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-30:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 28",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "28",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1997,
+   "etasjer": 3,
+   "estimat_min_mnok": 18.6,
+   "estimat_maks_mnok": 21.9
+  },
+  {
+   "id": "matrikkel:0301-48-47",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 47,
+   "matrikkelenhetId": 284428706,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 657.9,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2025-06-05",
+   "eiertid_aar": 1.2,
+   "salgssannsynlighet5aar": 0.132,
+   "salgsband": "Lav",
+   "registrert_kjoper": "Kjersti M. Nordtveit",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-47:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-47:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 29",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "29",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 250 m²",
+   "bra_min_m2": 250,
+   "byggeaar": 1927,
+   "etasjer": 3,
+   "estimat_min_mnok": 24.9,
+   "estimat_maks_mnok": 28.7
+  },
+  {
+   "id": "matrikkel:0301-48-52",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 52,
+   "matrikkelenhetId": 284428711,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 2345.0,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "2009-01-28",
+   "eiertid_aar": 17.5,
+   "salgssannsynlighet5aar": 0.229,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Alexander Sandberg Lund,Vivi Emilie Iskov",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-52:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-52:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 30",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "30",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1997,
+   "etasjer": 3,
+   "estimat_min_mnok": 19.0,
+   "estimat_maks_mnok": 21.5
+  },
+  {
+   "id": "matrikkel:0301-48-354",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 354,
+   "matrikkelenhetId": 285016161,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 657.8,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1997-08-12",
+   "eiertid_aar": 29.0,
+   "salgssannsynlighet5aar": 0.263,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Inger Berit Hersleth,Per Sanderud",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-354:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "addr:Møllesvingen 32",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "32",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 1997,
+   "etasjer": 3,
+   "estimat_min_mnok": 19.0,
+   "estimat_maks_mnok": 21.8
+  },
+  {
+   "id": "matrikkel:0301-48-355",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 355,
+   "matrikkelenhetId": 285016162,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 657.9,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1997-09-24",
+   "eiertid_aar": 28.9,
+   "salgssannsynlighet5aar": 0.263,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Olga Schmedling,Truls Dramer",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-355:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-355:181 - Garasjeuthus anneks til bolig",
+   "type": "Building",
+   "bygningstype": "181 - Garasjeuthus anneks til bolig"
+  },
+  {
+   "id": "addr:Møllesvingen 34",
+   "type": "Address",
+   "street": "Møllesvingen",
+   "number": "34",
+   "postnr": "0854",
+   "poststed": "OSLO",
+   "bra_klasse": "over 200 m²",
+   "bra_min_m2": 200,
+   "byggeaar": 2001,
+   "etasjer": 3,
+   "estimat_min_mnok": 19.5,
+   "estimat_maks_mnok": 22.6
+  },
+  {
+   "id": "matrikkel:0301-48-356",
+   "type": "Property",
+   "gnr": 48,
+   "bnr": 356,
+   "matrikkelenhetId": 285016163,
+   "boligtype": "Enebolig",
+   "tomteareal_m2": 657.8,
+   "tinglyst": true,
+   "seksjonert": false,
+   "festegrunn": false,
+   "antall_adresser": 1,
+   "tinglysingsdato": "1997-08-12",
+   "eiertid_aar": 29.0,
+   "salgssannsynlighet5aar": 0.263,
+   "salgsband": "Middels",
+   "registrert_kjoper": "Bernt Olufsen,Jorunn Stølan",
+   "kjoper_tvetydig": false
+  },
+  {
+   "id": "bygg:matrikkel:0301-48-356:111 - Enebolig",
+   "type": "Building",
+   "bygningstype": "111 - Enebolig"
   }
  ],
  "edges": [
@@ -104972,6 +106849,626 @@
   {
    "from": "matrikkel:0301-48-251",
    "to": "bygg:matrikkel:0301-48-251:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 1",
+   "to": "matrikkel:0301-48-277",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-277",
+   "to": "bygg:matrikkel:0301-48-277:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 1A",
+   "to": "matrikkel:0301-48-319",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-319",
+   "to": "bygg:matrikkel:0301-48-319:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-319",
+   "to": "bygg:matrikkel:0301-48-319:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 1B",
+   "to": "matrikkel:0301-48-7",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-7",
+   "to": "bygg:matrikkel:0301-48-7:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 1C",
+   "to": "matrikkel:0301-48-278",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-278",
+   "to": "bygg:matrikkel:0301-48-278:121 - Tomannsbolig, vertikaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-278",
+   "to": "bygg:matrikkel:0301-48-278:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 1D",
+   "to": "matrikkel:0301-48-279",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-279",
+   "to": "bygg:matrikkel:0301-48-279:121 - Tomannsbolig, vertikaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-279",
+   "to": "bygg:matrikkel:0301-48-279:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 2",
+   "to": "matrikkel:0301-48-115",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-115",
+   "to": "bygg:matrikkel:0301-48-115:136 - Andre småhus m/3 boliger el fl",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-115",
+   "to": "bygg:matrikkel:0301-48-115:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 3",
+   "to": "matrikkel:0301-48-268",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-268",
+   "to": "bygg:matrikkel:0301-48-268:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-268",
+   "to": "bygg:matrikkel:0301-48-268:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 3B",
+   "to": "matrikkel:0301-48-15",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-15",
+   "to": "bygg:matrikkel:0301-48-15:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 4",
+   "to": "matrikkel:0301-48-5",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-5",
+   "to": "bygg:matrikkel:0301-48-5:121 - Tomannsbolig, vertikaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 4B",
+   "to": "matrikkel:0301-48-274",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-274",
+   "to": "bygg:matrikkel:0301-48-274:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 4C",
+   "to": "matrikkel:0301-48-274",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 5",
+   "to": "matrikkel:0301-48-18",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-18",
+   "to": "bygg:matrikkel:0301-48-18:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-18",
+   "to": "bygg:matrikkel:0301-48-18:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 6A",
+   "to": "matrikkel:0301-48-299",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-299",
+   "to": "bygg:matrikkel:0301-48-299:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-299",
+   "to": "bygg:matrikkel:0301-48-299:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 6B",
+   "to": "matrikkel:0301-48-9",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-9",
+   "to": "bygg:matrikkel:0301-48-9:122 - Tomannsbolig, horisontaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-9",
+   "to": "bygg:matrikkel:0301-48-9:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 7",
+   "to": "matrikkel:0301-48-289",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-289",
+   "to": "bygg:matrikkel:0301-48-289:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 8A",
+   "to": "matrikkel:0301-48-357",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-357",
+   "to": "bygg:matrikkel:0301-48-357:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 8B",
+   "to": "matrikkel:0301-48-358",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-358",
+   "to": "bygg:matrikkel:0301-48-358:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-358",
+   "to": "bygg:matrikkel:0301-48-358:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 8C",
+   "to": "matrikkel:0301-48-359",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-359",
+   "to": "bygg:matrikkel:0301-48-359:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-359",
+   "to": "bygg:matrikkel:0301-48-359:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 8D",
+   "to": "matrikkel:0301-48-360",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-360",
+   "to": "bygg:matrikkel:0301-48-360:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-360",
+   "to": "bygg:matrikkel:0301-48-360:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 8E",
+   "to": "matrikkel:0301-48-17",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-17",
+   "to": "bygg:matrikkel:0301-48-17:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-17",
+   "to": "bygg:matrikkel:0301-48-17:243 - Veksthus",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 9",
+   "to": "matrikkel:0301-48-20",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-20",
+   "to": "bygg:matrikkel:0301-48-20:121 - Tomannsbolig, vertikaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-20",
+   "to": "bygg:matrikkel:0301-48-20:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 10A",
+   "to": "matrikkel:0301-48-272",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-272",
+   "to": "bygg:matrikkel:0301-48-272:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-272",
+   "to": "bygg:matrikkel:0301-48-272:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 10B",
+   "to": "matrikkel:0301-48-272",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 10C",
+   "to": "matrikkel:0301-48-31",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-31",
+   "to": "bygg:matrikkel:0301-48-31:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-31",
+   "to": "bygg:matrikkel:0301-48-31:121 - Tomannsbolig, vertikaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 10D",
+   "to": "matrikkel:0301-48-31",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 10E",
+   "to": "matrikkel:0301-48-31",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 11",
+   "to": "matrikkel:0301-48-20",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 12",
+   "to": "matrikkel:0301-48-35",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-35",
+   "to": "bygg:matrikkel:0301-48-35:136 - Andre småhus m/3 boliger el fl",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-35",
+   "to": "bygg:matrikkel:0301-48-35:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 12B",
+   "to": "matrikkel:0301-48-287",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-287",
+   "to": "bygg:matrikkel:0301-48-287:122 - Tomannsbolig, horisontaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-287",
+   "to": "bygg:matrikkel:0301-48-287:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 13",
+   "to": "matrikkel:0301-48-385",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-385",
+   "to": "bygg:matrikkel:0301-48-385:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 14",
+   "to": "matrikkel:0301-48-33",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-33",
+   "to": "bygg:matrikkel:0301-48-33:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-33",
+   "to": "bygg:matrikkel:0301-48-33:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 15",
+   "to": "matrikkel:0301-48-21",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-21",
+   "to": "bygg:matrikkel:0301-48-21:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 16",
+   "to": "matrikkel:0301-48-253",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-253",
+   "to": "bygg:matrikkel:0301-48-253:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 17A",
+   "to": "matrikkel:0301-48-22",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-22",
+   "to": "bygg:matrikkel:0301-48-22:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-22",
+   "to": "bygg:matrikkel:0301-48-22:133 - Kjede/atriumhus",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 17B",
+   "to": "matrikkel:0301-48-22",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 18",
+   "to": "matrikkel:0301-48-171",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-171",
+   "to": "bygg:matrikkel:0301-48-171:121 - Tomannsbolig, vertikaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-171",
+   "to": "bygg:matrikkel:0301-48-171:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 19",
+   "to": "matrikkel:0301-48-23",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-23",
+   "to": "bygg:matrikkel:0301-48-23:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-23",
+   "to": "bygg:matrikkel:0301-48-23:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-23",
+   "to": "bygg:matrikkel:0301-48-23:121 - Tomannsbolig, vertikaldelt",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 20A",
+   "to": "matrikkel:0301-48-372",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-372",
+   "to": "bygg:matrikkel:0301-48-372:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-372",
+   "to": "bygg:matrikkel:0301-48-372:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 20B",
+   "to": "matrikkel:0301-48-372",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 21",
+   "to": "matrikkel:0301-48-23",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 22",
+   "to": "matrikkel:0301-48-293",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-293",
+   "to": "bygg:matrikkel:0301-48-293:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-293",
+   "to": "bygg:matrikkel:0301-48-293:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 23",
+   "to": "matrikkel:0301-48-23",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "addr:Møllesvingen 24",
+   "to": "matrikkel:0301-48-53",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-53",
+   "to": "bygg:matrikkel:0301-48-53:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-53",
+   "to": "bygg:matrikkel:0301-48-53:243 - Veksthus",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 25",
+   "to": "matrikkel:0301-48-260",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-260",
+   "to": "bygg:matrikkel:0301-48-260:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-260",
+   "to": "bygg:matrikkel:0301-48-260:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 26",
+   "to": "matrikkel:0301-48-294",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-294",
+   "to": "bygg:matrikkel:0301-48-294:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-294",
+   "to": "bygg:matrikkel:0301-48-294:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 27",
+   "to": "matrikkel:0301-48-30",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-30",
+   "to": "bygg:matrikkel:0301-48-30:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-30",
+   "to": "bygg:matrikkel:0301-48-30:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 28",
+   "to": "matrikkel:0301-48-47",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-47",
+   "to": "bygg:matrikkel:0301-48-47:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-47",
+   "to": "bygg:matrikkel:0301-48-47:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 29",
+   "to": "matrikkel:0301-48-52",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-52",
+   "to": "bygg:matrikkel:0301-48-52:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-52",
+   "to": "bygg:matrikkel:0301-48-52:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 30",
+   "to": "matrikkel:0301-48-354",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-354",
+   "to": "bygg:matrikkel:0301-48-354:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 32",
+   "to": "matrikkel:0301-48-355",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-355",
+   "to": "bygg:matrikkel:0301-48-355:111 - Enebolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "matrikkel:0301-48-355",
+   "to": "bygg:matrikkel:0301-48-355:181 - Garasjeuthus anneks til bolig",
+   "rel": "HAS_BUILDING"
+  },
+  {
+   "from": "addr:Møllesvingen 34",
+   "to": "matrikkel:0301-48-356",
+   "rel": "LOCATED_ON"
+  },
+  {
+   "from": "matrikkel:0301-48-356",
+   "to": "bygg:matrikkel:0301-48-356:111 - Enebolig",
    "rel": "HAS_BUILDING"
   }
  ]

@@ -1,6 +1,6 @@
 # Tåsen/Korsvoll — property knowledge graph
 
-Area: **bydel Nordre Aker, Oslo** (kommune 0301). Generated 2026-08-16.
+Area: **bydel Nordre Aker, Oslo** (kommune 0301). Generated 2026-08-17.
 
 Data are property-level, from Kartverket's open registers and 1881
 Eiendomspriser (latest tinglysingsdato and registered buyer/transferee — no
@@ -12,8 +12,8 @@ login). The dataset contains personal names and is for **private/local use**.
 
 ## Summary
 
-- **2375 address points** map to **1697 distinct properties**.
-- Housing mix (by distinct property): **830 Enebolig**, **534 Tomannsbolig**, **228 Rekkehus/småhus**, **23 Leilighetsbygg**, **81 Ukjent/annet**.
+- **2426 address points** map to **1739 distinct properties**.
+- Housing mix (by distinct property): **863 Enebolig**, **541 Tomannsbolig**, **230 Rekkehus/småhus**, **23 Leilighetsbygg**, **81 Ukjent/annet**.
 
 | Street | Addresses | Properties | Enebolig | Tomannsbolig | Rekkehus/småhus | Leilighetsbygg | Annet |
 |---|--:|--:|--:|--:|--:|--:|--:|
@@ -71,6 +71,7 @@ login). The dataset contains personal names and is for **private/local use**.
 | Jutulveien | 58 | 11 | 0 | 2 | 6 | 1 | 2 |
 | Pastor Fangens vei | 47 | 28 | 9 | 10 | 2 | 1 | 5 |
 | John Colletts allé | 162 | 74 | 38 | 24 | 7 | 0 | 5 |
+| Møllesvingen | 51 | 42 | 33 | 7 | 2 | 0 | 0 |
 
 ## Per-address detail
 
@@ -2718,3 +2719,59 @@ login). The dataset contains personal names and is for **private/local use**.
 | 121D | Rekkehus/småhus | 1402 | over 100 m² | 1950 | 48/209 | 0870 | 2020-07-08 | Tvetydig – seksjonert/flere treff |
 | 123A | Tomannsbolig | 387 | over 70 m² | 1960 | 48/213 | 0870 | 2023-06-01 | Aagot Johanne Somdalen |
 | 123B | Tomannsbolig | 702 | over 70 m² | 1960 | 48/251 | 0870 | 1998-07-28 | Per Prøitz,Unni Rullut |
+
+### Møllesvingen
+
+| Address | Type | Tomt m² | Størrelse | Byggeår | gnr/bnr | Post | Tinglysingsdato | Registrert kjøper |
+|---|---|--:|---|--:|---|---|---|---|
+| 1 | Enebolig | 717 | over 150 m² | 1975 | 48/277 | 0854 | 2000-11-01 | Ann Pernilla S S Nakken,Pål Johan Nakken |
+| 1A | Enebolig | 592 | over 200 m² | 1989 | 48/319 | 0854 | 2001-03-02 | Elisabeth Hodnesdal,Sigvald Hodnesdal |
+| 1B | Enebolig | 1402 | over 200 m² | 1925 | 48/7 | 0854 | 1975-07-02 | Sverre Lie,Tone Danielsen |
+| 1C | Tomannsbolig | 650 | over 30 m² | 1977 | 48/278 | 0854 | 2017-04-28 | – |
+| 1D | Tomannsbolig | 547 | over 200 m² | 1977 | 48/279 | 0854 | 2014-08-04 | Christian Celius Bjørvik,Åshild W Bjørvik |
+| 2 | Rekkehus/småhus | 1166 | over 150 m² | 1931 | 48/115 | 0854 | 2021-04-27 | Tvetydig – seksjonert/flere treff |
+| 3 | Enebolig | 1017 | over 250 m² | 1972 | 48/268 | 0854 | 2009-11-05 | Baard Haugan Ingebretsen, Christine Wergeland,Torill Wergeland |
+| 3B | Enebolig | 1176 | over 300 m² | 1917 | 48/15 | 0854 | 2013-09-03 | Ingrid E Christophersen |
+| 4 | Tomannsbolig | 1248 | over 50 m² | 1912 | 48/5 | 0854 | 2025-08-15 | Tvetydig – seksjonert/flere treff |
+| 4B | Enebolig | 909 | over 100 m² | 1990 | 48/274 | 0854 | 2020-01-13 | Tvetydig – seksjonert/flere treff |
+| 4C | Enebolig | 909 | over 100 m² | 1989 | 48/274 | 0854 | 2020-01-13 | Tvetydig – seksjonert/flere treff |
+| 5 | Enebolig | 2263 | – | – | 48/18 | 0854 | – | – |
+| 6A | Enebolig | 868 | over 200 m² | 1982 | 48/299 | 0854 | 2010-04-30 | Karine Østtveit,Øyvind Henriksen |
+| 6B | Tomannsbolig | 1344 | over 50 m² | 1915 | 48/9 | 0854 | 2017-12-28 | Tvetydig – seksjonert/flere treff |
+| 7 | Enebolig | 1084 | over 200 m² | 1988 | 48/289 | 0854 | 2021-01-12 | Henning Harham Krohnstad,Kristine Harham Krohnstad |
+| 8A | Enebolig | 551 | over 150 m² | 1998 | 48/357 | 0854 | 2019-09-25 | Marie Lindebø Knutsen,Patrick Johansen |
+| 8B | Enebolig | 466 | over 150 m² | 1998 | 48/358 | 0854 | 2017-09-13 | Gulnara Zaripova |
+| 8C | Enebolig | 500 | over 150 m² | 1998 | 48/359 | 0854 | 2022-04-01 | Clara Sofie Bratholm,Darijan Ribic |
+| 8D | Enebolig | 426 | over 150 m² | 1997 | 48/360 | 0854 | 2008-12-18 | Gunnar Haaland,Oshrat Haaland |
+| 8E | Enebolig | 542 | over 100 m² | 1920 | 48/17 | 0854 | 2012-08-02 | Pål Christian Offergaard,Roger Moe |
+| 9 | Tomannsbolig | 1281 | over 150 m² | 1921 | 48/20 | 0854 | 1996-09-25 | Hans Christian Storrøsten |
+| 10A | Enebolig | 103 | over 100 m² | 1973 | 48/272 | 0854 | 2018-01-11 | Tvetydig – seksjonert/flere treff |
+| 10B | Enebolig | 103 | over 100 m² | 1927 | 48/272 | 0854 | 2018-01-11 | Tvetydig – seksjonert/flere treff |
+| 10C | Enebolig | 1270 | over 150 m² | 1927 | 48/31 | 0854 | 2016-05-12 | Tvetydig – seksjonert/flere treff |
+| 10D | Enebolig | 1270 | over 100 m² | 2007 | 48/31 | 0854 | 2016-05-12 | Tvetydig – seksjonert/flere treff |
+| 10E | Enebolig | 1270 | over 150 m² | 2007 | 48/31 | 0854 | 2016-05-12 | Tvetydig – seksjonert/flere treff |
+| 11 | Tomannsbolig | 1281 | over 70 m² | 1921 | 48/20 | 0854 | 1996-09-25 | Hans Christian Storrøsten |
+| 12 | Rekkehus/småhus | 1018 | over 200 m² | 1928 | 48/35 | 0854 | 2021-11-08 | Mari Tangvall E Friisk,Svein Harald Friisk |
+| 12B | Tomannsbolig | 1373 | over 250 m² | 1982 | 48/287 | 0854 | 2021-02-05 | Audun Rasmussen,Ingrid Louise Kvam |
+| 13 | Enebolig | 510 | over 200 m² | 1927 | 48/385 | 0854 | 2014-10-09 | Ingvild Toft Wæhler,Kjetil Wæhler |
+| 14 | Enebolig | 1313 | over 150 m² | 1924 | 48/33 | 0854 | 2013-04-25 | Siri Pernille Utkilen,Thomas Bjørnstad |
+| 15 | Enebolig | 667 | over 250 m² | 1923 | 48/21 | 0854 | 2016-07-05 | Kristina Marie Lundius,Øyvind Jergan |
+| 16 | Enebolig | 991 | over 150 m² | 1961 | 48/253 | 0854 | 2022-09-16 | Daniel Voldheim,Marianne Bakke |
+| 17A | Enebolig | 1198 | over 200 m² | 1920 | 48/22 | 0854 | 2019-11-20 | Idun Ottersen Bærug,Jørgen Veirød Kjær |
+| 17B | Enebolig | 1198 | over 200 m² | 2026 | 48/22 | 0854 | 2019-11-20 | Idun Ottersen Bærug,Jørgen Veirød Kjær |
+| 18 | Tomannsbolig | 535 | over 150 m² | 1951 | 48/171 | 0854 | 2017-08-22 | Marthe Kristin Kongshaug |
+| 19 | Enebolig | 1219 | over 150 m² | 2010 | 48/23 | 0854 | 2026-06-18 | Tvetydig – seksjonert/flere treff |
+| 20A | Enebolig | 1131 | over 300 m² | 2007 | 48/372 | 0854 | 2012-10-05 | Maja Bjørnstad Sjåtil,Pål Erik Sjåtil |
+| 20B | Enebolig | 1131 | – | – | 48/372 | 0854 | 2012-10-05 | Maja Bjørnstad Sjåtil,Pål Erik Sjåtil |
+| 21 | Enebolig | 1219 | over 200 m² | 2010 | 48/23 | 0854 | 2026-06-18 | Tvetydig – seksjonert/flere treff |
+| 22 | Enebolig | 927 | over 200 m² | 1993 | 48/293 | 0854 | 1980-07-31 | – |
+| 23 | Enebolig | 1219 | over 150 m² | 2010 | 48/23 | 0854 | 2026-06-18 | Tvetydig – seksjonert/flere treff |
+| 24 | Enebolig | 1122 | over 250 m² | 1928 | 48/53 | 0854 | 1996-01-16 | Dag Tryggve Ludvigsen,Lise Kristin Flinstad |
+| 25 | Enebolig | 1219 | over 150 m² | 1973 | 48/260 | 0854 | 1967-12-02 | Berit Hofgaard |
+| 26 | Enebolig | 899 | over 250 m² | 1989 | 48/294 | 0854 | 1986-12-10 | Joyce Ann Tombre |
+| 27 | Enebolig | 1253 | over 150 m² | 1923 | 48/30 | 0854 | 1982-08-18 | Berthe Sofie Østtveit,Ketil Østtveit |
+| 28 | Enebolig | 658 | over 200 m² | 1997 | 48/47 | 0854 | 2025-06-05 | Kjersti M. Nordtveit |
+| 29 | Enebolig | 2345 | over 250 m² | 1927 | 48/52 | 0854 | 2009-01-28 | Alexander Sandberg Lund,Vivi Emilie Iskov |
+| 30 | Enebolig | 658 | over 200 m² | 1997 | 48/354 | 0854 | 1997-08-12 | Inger Berit Hersleth,Per Sanderud |
+| 32 | Enebolig | 658 | over 200 m² | 1997 | 48/355 | 0854 | 1997-09-24 | Olga Schmedling,Truls Dramer |
+| 34 | Enebolig | 658 | over 200 m² | 2001 | 48/356 | 0854 | 1997-08-12 | Bernt Olufsen,Jorunn Stølan |

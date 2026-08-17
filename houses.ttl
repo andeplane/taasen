@@ -840,7 +840,7 @@ ex:prop-0301-54-411 a ex:Property ;
     ex:boligtype "Enebolig" ;
     ex:gnr 54 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.275 ;
+    ex:salgssannsynlighet5aar 0.276 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1992-05-06"^^xsd:date ;
@@ -1575,7 +1575,7 @@ ex:prop-0301-54-132 a ex:Property ;
     ex:boligtype "Tomannsbolig" ;
     ex:gnr 54 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.257 ;
+    ex:salgssannsynlighet5aar 0.258 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2015-07-22"^^xsd:date ;
@@ -2763,7 +2763,7 @@ ex:prop-0301-53-72 a ex:Property ;
     ex:boligtype "Rekkehus/småhus" ;
     ex:gnr 53 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.179 ;
+    ex:salgssannsynlighet5aar 0.18 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2025-11-17"^^xsd:date ;
@@ -3505,7 +3505,7 @@ ex:prop-0301-53-182 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2018-09-04"^^xsd:date ;
     ex:registrertKjoper "Ailo Mikkelsen Gaup,Anne Elgård Rimmen" ;
-    ex:eiertidAar 7.9 ;
+    ex:eiertidAar 8.0 ;
     ex:tomteareal 1304.7 ;
     ex:hasBuilding ex:prop-0301-53-182-bygg-111 ;
     ex:hasBuilding ex:prop-0301-53-182-bygg-181 .
@@ -3773,7 +3773,7 @@ ex:prop-0301-53-224 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2011-04-11"^^xsd:date ;
     ex:registrertKjoper "Marius Krogh, Silje Riiber,Trine Christin Riiber" ;
-    ex:eiertidAar 15.3 ;
+    ex:eiertidAar 15.4 ;
     ex:tomteareal 1021.6 ;
     ex:hasBuilding ex:prop-0301-53-224-bygg-121 .
 
@@ -4960,12 +4960,12 @@ ex:prop-0301-53-17 a ex:Property ;
     ex:boligtype "Tomannsbolig" ;
     ex:gnr 53 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.24 ;
+    ex:salgssannsynlighet5aar 0.241 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2018-04-11"^^xsd:date ;
     ex:kjoperTvetydig true ;
-    ex:eiertidAar 8.3 ;
+    ex:eiertidAar 8.4 ;
     ex:tomteareal 559.7 ;
     ex:hasBuilding ex:prop-0301-53-17-bygg-122 ;
     ex:hasBuilding ex:prop-0301-53-17-bygg-181 .
@@ -7244,7 +7244,7 @@ ex:prop-0301-57-20 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2005-01-28"^^xsd:date ;
     ex:registrertKjoper "Trym Birger Dahl" ;
-    ex:eiertidAar 21.5 ;
+    ex:eiertidAar 21.6 ;
     ex:tomteareal 585 ;
     ex:hasBuilding ex:prop-0301-57-20-bygg-111 ;
     ex:hasBuilding ex:prop-0301-57-20-bygg-181 .
@@ -7311,7 +7311,7 @@ ex:prop-0301-53-458 a ex:Property ;
     ex:boligtype "Enebolig" ;
     ex:gnr 53 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.124 ;
+    ex:salgssannsynlighet5aar 0.125 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2025-12-12"^^xsd:date ;
@@ -8109,7 +8109,7 @@ ex:prop-0301-59-20 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2025-10-10"^^xsd:date ;
     ex:kjoperTvetydig true ;
-    ex:eiertidAar 0.8 ;
+    ex:eiertidAar 0.9 ;
     ex:tomteareal 1296 ;
     ex:hasBuilding ex:prop-0301-59-20-bygg-122 ;
     ex:hasBuilding ex:prop-0301-59-20-bygg-111 .
@@ -8782,7 +8782,7 @@ ex:prop-0301-53-206 a ex:Property ;
     ex:boligtype "Tomannsbolig" ;
     ex:gnr 53 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.173 ;
+    ex:salgssannsynlighet5aar 0.174 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2025-02-28"^^xsd:date ;
@@ -10372,7 +10372,7 @@ ex:prop-0301-53-435 a ex:Property ;
     ex:boligtype "Rekkehus/småhus" ;
     ex:gnr 53 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.172 ;
+    ex:salgssannsynlighet5aar 0.173 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2026-03-13"^^xsd:date ;
@@ -11070,7 +11070,7 @@ ex:prop-0301-53-42 a ex:Property ;
     ex:boligtype "Enebolig" ;
     ex:gnr 53 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.192 ;
+    ex:salgssannsynlighet5aar 0.193 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2017-09-06"^^xsd:date ;
@@ -12440,7 +12440,7 @@ ex:prop-0301-53-226 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2004-11-15"^^xsd:date ;
     ex:registrertKjoper "Kristin Selboskar,Otto Selboskar" ;
-    ex:eiertidAar 21.7 ;
+    ex:eiertidAar 21.8 ;
     ex:tomteareal 1153.1 ;
     ex:hasBuilding ex:prop-0301-53-226-bygg-136 ;
     ex:hasBuilding ex:prop-0301-53-226-bygg-181 .
@@ -12836,7 +12836,7 @@ ex:prop-0301-48-290 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2003-03-06"^^xsd:date ;
     ex:registrertKjoper "Anne-Line Lunde,Hans Petter Graver" ;
-    ex:eiertidAar 23.4 ;
+    ex:eiertidAar 23.5 ;
     ex:tomteareal 431.6 ;
     ex:hasBuilding ex:prop-0301-48-290-bygg-111 ;
     ex:hasBuilding ex:prop-0301-48-290-bygg-181 .
@@ -13458,7 +13458,7 @@ ex:prop-0301-52-1066 a ex:Property ;
     ex:boligtype "Ukjent/annet" ;
     ex:gnr 52 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.325 ;
+    ex:salgssannsynlighet5aar 0.326 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1985-09-13"^^xsd:date ;
@@ -14213,7 +14213,7 @@ ex:prop-0301-52-357 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1992-09-04"^^xsd:date ;
     ex:registrertKjoper "Kristin Thuve Dahm" ;
-    ex:eiertidAar 33.9 ;
+    ex:eiertidAar 34.0 ;
     ex:tomteareal 618.1 ;
     ex:hasBuilding ex:prop-0301-52-357-bygg-111 .
 
@@ -14387,7 +14387,7 @@ ex:prop-0301-52-1071 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2015-07-30"^^xsd:date ;
     ex:registrertKjoper "Elisabeth J Kloster,Torstein Kloster" ;
-    ex:eiertidAar 11.0 ;
+    ex:eiertidAar 11.1 ;
     ex:tomteareal 719.8 ;
     ex:hasBuilding ex:prop-0301-52-1071-bygg-111 ;
     ex:hasBuilding ex:prop-0301-52-1071-bygg-181 .
@@ -20661,7 +20661,7 @@ ex:prop-0301-54-387 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2007-09-04"^^xsd:date ;
     ex:registrertKjoper "Jan Olav Pettersen,Vibeke Trålim" ;
-    ex:eiertidAar 18.9 ;
+    ex:eiertidAar 19.0 ;
     ex:tomteareal 555.7 ;
     ex:hasBuilding ex:prop-0301-54-387-bygg-121 ;
     ex:hasBuilding ex:prop-0301-54-387-bygg-181 .
@@ -22774,7 +22774,7 @@ ex:prop-0301-58-248 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2021-11-16"^^xsd:date ;
     ex:registrertKjoper "Hanne Aaserud Aulie,Petter Eggan" ;
-    ex:eiertidAar 4.7 ;
+    ex:eiertidAar 4.8 ;
     ex:tomteareal 574.8 ;
     ex:hasBuilding ex:prop-0301-58-248-bygg-111 ;
     ex:hasBuilding ex:prop-0301-58-248-bygg-181 .
@@ -24540,7 +24540,7 @@ ex:prop-0301-52-798 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1992-12-22"^^xsd:date ;
     ex:registrertKjoper "Torunn Harriet T Aasgaard" ;
-    ex:eiertidAar 33.6 ;
+    ex:eiertidAar 33.7 ;
     ex:tomteareal 891.8 ;
     ex:hasBuilding ex:prop-0301-52-798-bygg-121 ;
     ex:hasBuilding ex:prop-0301-52-798-bygg-181 .
@@ -25921,7 +25921,7 @@ ex:prop-0301-52-381 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2018-03-05"^^xsd:date ;
     ex:registrertKjoper "Camilla Boye Fredriksen,Øystein Refsnes" ;
-    ex:eiertidAar 8.4 ;
+    ex:eiertidAar 8.5 ;
     ex:tomteareal 1130.9 ;
     ex:hasBuilding ex:prop-0301-52-381-bygg-122 .
 
@@ -26629,7 +26629,7 @@ ex:prop-0301-58-22 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2026-06-23"^^xsd:date ;
     ex:kjoperTvetydig true ;
-    ex:eiertidAar 0.1 ;
+    ex:eiertidAar 0.2 ;
     ex:tomteareal 101.3 ;
     ex:hasBuilding ex:prop-0301-58-22-bygg-111 ;
     ex:hasBuilding ex:prop-0301-58-22-bygg-181 .
@@ -27390,7 +27390,7 @@ ex:prop-0301-52-463 a ex:Property ;
     ex:boligtype "Tomannsbolig" ;
     ex:gnr 52 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.187 ;
+    ex:salgssannsynlighet5aar 0.188 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2024-02-26"^^xsd:date ;
@@ -27615,7 +27615,7 @@ ex:prop-0301-52-579 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2025-10-10"^^xsd:date ;
     ex:registrertKjoper "Erling Magnus Solheim,Frøya Hetzel Solheim" ;
-    ex:eiertidAar 0.8 ;
+    ex:eiertidAar 0.9 ;
     ex:tomteareal 659.0 ;
     ex:hasBuilding ex:prop-0301-52-579-bygg-181 ;
     ex:hasBuilding ex:prop-0301-52-579-bygg-121 .
@@ -29214,7 +29214,7 @@ ex:prop-0301-52-993 a ex:Property ;
     ex:boligtype "Tomannsbolig" ;
     ex:gnr 52 ;
     ex:salgsband "Høyere" ;
-    ex:salgssannsynlighet5aar 0.372 ;
+    ex:salgssannsynlighet5aar 0.373 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1980-06-25"^^xsd:date ;
@@ -30802,7 +30802,7 @@ ex:prop-0301-52-524 a ex:Property ;
     ex:boligtype "Rekkehus/småhus" ;
     ex:gnr 52 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.32 ;
+    ex:salgssannsynlighet5aar 0.321 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2008-09-26"^^xsd:date ;
@@ -31780,7 +31780,7 @@ ex:prop-0301-52-350 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2007-09-04"^^xsd:date ;
     ex:registrertKjoper "Hanne Osnes-Ringen,Øyvind Osnes-Ringen" ;
-    ex:eiertidAar 18.9 ;
+    ex:eiertidAar 19.0 ;
     ex:tomteareal 667.2 ;
     ex:hasBuilding ex:prop-0301-52-350-bygg-111 .
 
@@ -35649,7 +35649,7 @@ ex:prop-0301-52-35 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2024-11-15"^^xsd:date ;
     ex:kjoperTvetydig true ;
-    ex:eiertidAar 1.7 ;
+    ex:eiertidAar 1.8 ;
     ex:tomteareal 1706.7 ;
     ex:hasBuilding ex:prop-0301-52-35-bygg-122 ;
     ex:hasBuilding ex:prop-0301-52-35-bygg-121 .
@@ -37250,7 +37250,7 @@ ex:prop-0301-52-992 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1977-10-10"^^xsd:date ;
     ex:registrertKjoper "Grete Holst Wethe,Per Ivar Wethe" ;
-    ex:eiertidAar 48.8 ;
+    ex:eiertidAar 48.9 ;
     ex:tomteareal 761.0 ;
     ex:hasBuilding ex:prop-0301-52-992-bygg-181 ;
     ex:hasBuilding ex:prop-0301-52-992-bygg-121 .
@@ -37504,7 +37504,7 @@ ex:prop-0301-50-172 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2002-01-28"^^xsd:date ;
     ex:registrertKjoper "Elin Kreyberg" ;
-    ex:eiertidAar 24.5 ;
+    ex:eiertidAar 24.6 ;
     ex:tomteareal 1371.3 ;
     ex:hasBuilding ex:prop-0301-50-172-bygg-122 .
 
@@ -38836,7 +38836,7 @@ ex:prop-0301-52-786 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1986-03-05"^^xsd:date ;
     ex:registrertKjoper "Marit Kirsten Vigenstad,Rolf Petter Søvik" ;
-    ex:eiertidAar 40.4 ;
+    ex:eiertidAar 40.5 ;
     ex:tomteareal 497.1 ;
     ex:hasBuilding ex:prop-0301-52-786-bygg-121 ;
     ex:hasBuilding ex:prop-0301-52-786-bygg-181 .
@@ -39632,7 +39632,7 @@ ex:prop-0301-52-574 a ex:Property ;
     ex:boligtype "Leilighetsbygg" ;
     ex:gnr 52 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.244 ;
+    ex:salgssannsynlighet5aar 0.245 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2026-03-02"^^xsd:date ;
@@ -40869,7 +40869,7 @@ ex:prop-0301-50-411 a ex:Property ;
     ex:boligtype "Rekkehus/småhus" ;
     ex:gnr 50 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.247 ;
+    ex:salgssannsynlighet5aar 0.248 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2020-07-27"^^xsd:date ;
@@ -41235,7 +41235,7 @@ ex:prop-0301-50-261 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2026-06-23"^^xsd:date ;
     ex:kjoperTvetydig true ;
-    ex:eiertidAar 0.1 ;
+    ex:eiertidAar 0.2 ;
     ex:tomteareal 25168.1 ;
     ex:hasBuilding ex:prop-0301-50-261-bygg-143 ;
     ex:hasBuilding ex:prop-0301-50-261-bygg-612 ;
@@ -43856,7 +43856,7 @@ ex:prop-0301-52-355 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2024-11-15"^^xsd:date ;
     ex:kjoperTvetydig true ;
-    ex:eiertidAar 1.7 ;
+    ex:eiertidAar 1.8 ;
     ex:tomteareal 110.1 ;
     ex:hasBuilding ex:prop-0301-52-355-bygg-121 ;
     ex:hasBuilding ex:prop-0301-52-355-bygg-181 .
@@ -45583,7 +45583,7 @@ ex:prop-0301-52-319 a ex:Property ;
     ex:boligtype "Tomannsbolig" ;
     ex:gnr 52 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.185 ;
+    ex:salgssannsynlighet5aar 0.186 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2024-04-23"^^xsd:date ;
@@ -47754,7 +47754,7 @@ ex:prop-0301-52-1130 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2015-06-23"^^xsd:date ;
     ex:registrertKjoper "Ben-Frode Bjørke,May-Liss Midtlie Bjørke" ;
-    ex:eiertidAar 11.1 ;
+    ex:eiertidAar 11.2 ;
     ex:tomteareal 384.4 ;
     ex:hasBuilding ex:prop-0301-52-1130-bygg-181 ;
     ex:hasBuilding ex:prop-0301-52-1130-bygg-121 .
@@ -47898,7 +47898,7 @@ ex:prop-0301-52-129 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2017-09-04"^^xsd:date ;
     ex:registrertKjoper "Caroline B E G Øigarden,Jon Øigarden" ;
-    ex:eiertidAar 8.9 ;
+    ex:eiertidAar 9.0 ;
     ex:tomteareal 1158.6 ;
     ex:hasBuilding ex:prop-0301-52-129-bygg-111 ;
     ex:hasBuilding ex:prop-0301-52-129-bygg-181 .
@@ -49860,7 +49860,7 @@ ex:prop-0301-77-376 a ex:Property ;
     ex:boligtype "Leilighetsbygg" ;
     ex:gnr 77 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.232 ;
+    ex:salgssannsynlighet5aar 0.233 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2026-07-06"^^xsd:date ;
@@ -52093,7 +52093,7 @@ ex:prop-0301-54-205 a ex:Property ;
     ex:boligtype "Enebolig" ;
     ex:gnr 54 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.14 ;
+    ex:salgssannsynlighet5aar 0.141 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2024-09-18"^^xsd:date ;
@@ -52814,7 +52814,7 @@ ex:prop-0301-52-195 a ex:Property ;
     ex:boligtype "Enebolig" ;
     ex:gnr 52 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.158 ;
+    ex:salgssannsynlighet5aar 0.159 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2022-11-04"^^xsd:date ;
@@ -52857,7 +52857,7 @@ ex:prop-0301-52-181 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2021-12-22"^^xsd:date ;
     ex:registrertKjoper "Nils Magnus Eide Englund" ;
-    ex:eiertidAar 4.6 ;
+    ex:eiertidAar 4.7 ;
     ex:tomteareal 1437.3 ;
     ex:hasBuilding ex:prop-0301-52-181-bygg-111 ;
     ex:hasBuilding ex:prop-0301-52-181-bygg-181 .
@@ -55192,7 +55192,7 @@ ex:prop-0301-52-1058 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2017-04-10"^^xsd:date ;
     ex:registrertKjoper "Lise Mari Klepp Hansem,Paal Hansem" ;
-    ex:eiertidAar 9.3 ;
+    ex:eiertidAar 9.4 ;
     ex:tomteareal 606.1 ;
     ex:hasBuilding ex:prop-0301-52-1058-bygg-181 ;
     ex:hasBuilding ex:prop-0301-52-1058-bygg-111 .
@@ -55825,7 +55825,7 @@ ex:prop-0301-57-348 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "1974-12-23"^^xsd:date ;
     ex:registrertKjoper "Anne Karin Bergan" ;
-    ex:eiertidAar 51.6 ;
+    ex:eiertidAar 51.7 ;
     ex:tomteareal 956.1 .
 
 ex:addr-Irisveien-1 a ex:Address ;
@@ -57725,7 +57725,7 @@ ex:prop-0301-54-71 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2019-09-04"^^xsd:date ;
     ex:registrertKjoper "Sicilie Knudsen Tveøy,Vidar Tveøy Knudsen" ;
-    ex:eiertidAar 6.9 ;
+    ex:eiertidAar 7.0 ;
     ex:tomteareal 917.5 ;
     ex:hasBuilding ex:prop-0301-54-71-bygg-111 ;
     ex:hasBuilding ex:prop-0301-54-71-bygg-181 .
@@ -58334,7 +58334,7 @@ ex:prop-0301-54-143 a ex:Property ;
     ex:boligtype "Tomannsbolig" ;
     ex:gnr 54 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.212 ;
+    ex:salgssannsynlighet5aar 0.213 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2021-10-28"^^xsd:date ;
@@ -59061,7 +59061,7 @@ ex:prop-0301-47-215 a ex:Property ;
     ex:boligtype "Rekkehus/småhus" ;
     ex:gnr 47 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.174 ;
+    ex:salgssannsynlighet5aar 0.175 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2026-02-09"^^xsd:date ;
@@ -60622,7 +60622,7 @@ ex:prop-0301-48-86 a ex:Property ;
     ex:boligtype "Rekkehus/småhus" ;
     ex:gnr 48 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.208 ;
+    ex:salgssannsynlighet5aar 0.209 ;
     ex:seksjonert true ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2024-02-19"^^xsd:date ;
@@ -60728,7 +60728,7 @@ ex:prop-0301-48-322 a ex:Property ;
     ex:boligtype "Rekkehus/småhus" ;
     ex:gnr 48 ;
     ex:salgsband "Middels" ;
-    ex:salgssannsynlighet5aar 0.33 ;
+    ex:salgssannsynlighet5aar 0.331 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2006-06-06"^^xsd:date ;
@@ -62092,7 +62092,7 @@ ex:prop-0301-53-463 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2006-06-23"^^xsd:date ;
     ex:registrertKjoper "Aud Johanne Juul Jarval,Espen Rasmus Moen" ;
-    ex:eiertidAar 20.1 ;
+    ex:eiertidAar 20.2 ;
     ex:tomteareal 651.3 ;
     ex:hasBuilding ex:prop-0301-53-463-bygg-111 ;
     ex:hasBuilding ex:prop-0301-53-463-bygg-181 .
@@ -63797,7 +63797,7 @@ ex:prop-0301-53-420 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2000-11-16"^^xsd:date ;
     ex:registrertKjoper "Claus Frimann Magelssen,May Britt Sundt Magelssen" ;
-    ex:eiertidAar 25.7 ;
+    ex:eiertidAar 25.8 ;
     ex:tomteareal 936.6 ;
     ex:hasBuilding ex:prop-0301-53-420-bygg-122 ;
     ex:hasBuilding ex:prop-0301-53-420-bygg-181 .
@@ -64812,7 +64812,7 @@ ex:prop-0301-47-89 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2021-11-16"^^xsd:date ;
     ex:registrertKjoper "Jean Christine Cena,Per Zanussi" ;
-    ex:eiertidAar 4.7 ;
+    ex:eiertidAar 4.8 ;
     ex:tomteareal 3112.7 ;
     ex:hasBuilding ex:prop-0301-47-89-bygg-136 ;
     ex:hasBuilding ex:prop-0301-47-89-bygg-181 .
@@ -69056,12 +69056,12 @@ ex:prop-0301-48-375 a ex:Property ;
     ex:boligtype "Enebolig" ;
     ex:gnr 48 ;
     ex:salgsband "Lav" ;
-    ex:salgssannsynlighet5aar 0.128 ;
+    ex:salgssannsynlighet5aar 0.129 ;
     ex:seksjonert false ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2025-09-04"^^xsd:date ;
     ex:registrertKjoper "Bernt Kreutzer Andreassen" ;
-    ex:eiertidAar 0.9 ;
+    ex:eiertidAar 1.0 ;
     ex:tomteareal 749.9 ;
     ex:hasBuilding ex:prop-0301-48-375-bygg-111 ;
     ex:hasBuilding ex:prop-0301-48-375-bygg-181 .
@@ -69614,7 +69614,7 @@ ex:prop-0301-48-124 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2003-12-23"^^xsd:date ;
     ex:registrertKjoper "Berta Lucy Cassels Hauge,Øystein Aasaaren" ;
-    ex:eiertidAar 22.6 ;
+    ex:eiertidAar 22.7 ;
     ex:tomteareal 1249.7 ;
     ex:hasBuilding ex:prop-0301-48-124-bygg-122 .
 
@@ -70523,7 +70523,7 @@ ex:prop-0301-48-93 a ex:Property ;
     ex:tinglyst true ;
     ex:tinglysingsdato "2006-11-16"^^xsd:date ;
     ex:registrertKjoper "Dag Eggemoen,Åse Ruth Eggemoen" ;
-    ex:eiertidAar 19.7 ;
+    ex:eiertidAar 19.8 ;
     ex:tomteareal 1307.5 ;
     ex:hasBuilding ex:prop-0301-48-93-bygg-122 ;
     ex:hasBuilding ex:prop-0301-48-93-bygg-181 .
@@ -71263,3 +71263,1673 @@ ex:prop-0301-48-251-bygg-121 a ex:Building ;
 
 ex:prop-0301-48-251-bygg-181 a ex:Building ;
     rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-1 a ex:Address ;
+    rdfs:label "Møllesvingen 1" ;
+    geo:lat 59.945571834994475 ;
+    geo:long 10.733606856896756 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "1" ;
+    ex:locatedOn ex:prop-0301-48-277 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1975 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 17.6 ;
+    ex:verdiestimatMaksMnok 20.5 .
+
+ex:prop-0301-48-277 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/277" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 277 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.255 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2000-11-01"^^xsd:date ;
+    ex:registrertKjoper "Ann Pernilla S S Nakken,Pål Johan Nakken" ;
+    ex:eiertidAar 25.8 ;
+    ex:tomteareal 717.0 ;
+    ex:hasBuilding ex:prop-0301-48-277-bygg-111 .
+
+ex:prop-0301-48-277-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-1A a ex:Address ;
+    rdfs:label "Møllesvingen 1A" ;
+    geo:lat 59.94567479433989 ;
+    geo:long 10.733289978317494 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "1A" ;
+    ex:locatedOn ex:prop-0301-48-319 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1989 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 18.2 ;
+    ex:verdiestimatMaksMnok 20.7 .
+
+ex:prop-0301-48-319 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/319" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 319 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.254 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2001-03-02"^^xsd:date ;
+    ex:registrertKjoper "Elisabeth Hodnesdal,Sigvald Hodnesdal" ;
+    ex:eiertidAar 25.5 ;
+    ex:tomteareal 592.1 ;
+    ex:hasBuilding ex:prop-0301-48-319-bygg-181 ;
+    ex:hasBuilding ex:prop-0301-48-319-bygg-111 .
+
+ex:prop-0301-48-319-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:prop-0301-48-319-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-1B a ex:Address ;
+    rdfs:label "Møllesvingen 1B" ;
+    geo:lat 59.94576552761142 ;
+    geo:long 10.73390342136595 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "1B" ;
+    ex:locatedOn ex:prop-0301-48-7 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1925 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 19.2 ;
+    ex:verdiestimatMaksMnok 22.6 .
+
+ex:prop-0301-48-7 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/7" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 7 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.308 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1975-07-02"^^xsd:date ;
+    ex:registrertKjoper "Sverre Lie,Tone Danielsen" ;
+    ex:eiertidAar 51.1 ;
+    ex:tomteareal 1402.2 ;
+    ex:hasBuilding ex:prop-0301-48-7-bygg-111 .
+
+ex:prop-0301-48-7-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-1C a ex:Address ;
+    rdfs:label "Møllesvingen 1C" ;
+    geo:lat 59.945988967507354 ;
+    geo:long 10.733986704479156 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "1C" ;
+    ex:locatedOn ex:prop-0301-48-278 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 30 m²" ;
+    ex:bruksarealMin 30 ;
+    ex:byggeaar 1977 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 13.5 ;
+    ex:verdiestimatMaksMnok 15.5 .
+
+ex:prop-0301-48-278 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/278" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 278 ;
+    ex:boligtype "Tomannsbolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.247 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2017-04-28"^^xsd:date ;
+    ex:eiertidAar 9.3 ;
+    ex:tomteareal 650.3 ;
+    ex:hasBuilding ex:prop-0301-48-278-bygg-121 ;
+    ex:hasBuilding ex:prop-0301-48-278-bygg-181 .
+
+ex:prop-0301-48-278-bygg-121 a ex:Building ;
+    rdfs:label "121 - Tomannsbolig, vertikaldelt" .
+
+ex:prop-0301-48-278-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-1D a ex:Address ;
+    rdfs:label "Møllesvingen 1D" ;
+    geo:lat 59.946060298929474 ;
+    geo:long 10.73402623682925 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "1D" ;
+    ex:locatedOn ex:prop-0301-48-279 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1977 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 16.6 ;
+    ex:verdiestimatMaksMnok 19.4 .
+
+ex:prop-0301-48-279 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/279" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 279 ;
+    ex:boligtype "Tomannsbolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.263 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2014-08-04"^^xsd:date ;
+    ex:registrertKjoper "Christian Celius Bjørvik,Åshild W Bjørvik" ;
+    ex:eiertidAar 12.0 ;
+    ex:tomteareal 547.4 ;
+    ex:hasBuilding ex:prop-0301-48-279-bygg-121 ;
+    ex:hasBuilding ex:prop-0301-48-279-bygg-181 .
+
+ex:prop-0301-48-279-bygg-121 a ex:Building ;
+    rdfs:label "121 - Tomannsbolig, vertikaldelt" .
+
+ex:prop-0301-48-279-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-2 a ex:Address ;
+    rdfs:label "Møllesvingen 2" ;
+    geo:lat 59.94596623271578 ;
+    geo:long 10.732982936697098 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "2" ;
+    ex:locatedOn ex:prop-0301-48-115 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1931 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 15.2 ;
+    ex:verdiestimatMaksMnok 18.0 .
+
+ex:prop-0301-48-115 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/115" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 115 ;
+    ex:boligtype "Rekkehus/småhus" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.241 ;
+    ex:seksjonert true ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2021-04-27"^^xsd:date ;
+    ex:kjoperTvetydig true ;
+    ex:eiertidAar 5.3 ;
+    ex:tomteareal 1165.6 ;
+    ex:hasBuilding ex:prop-0301-48-115-bygg-136 ;
+    ex:hasBuilding ex:prop-0301-48-115-bygg-181 .
+
+ex:prop-0301-48-115-bygg-136 a ex:Building ;
+    rdfs:label "136 - Andre småhus m/3 boliger el fl" .
+
+ex:prop-0301-48-115-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-3 a ex:Address ;
+    rdfs:label "Møllesvingen 3" ;
+    geo:lat 59.9462263592167 ;
+    geo:long 10.734375074694587 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "3" ;
+    ex:locatedOn ex:prop-0301-48-268 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 250 m²" ;
+    ex:bruksarealMin 250 ;
+    ex:byggeaar 1972 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 20.4 ;
+    ex:verdiestimatMaksMnok 23.8 .
+
+ex:prop-0301-48-268 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/268" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 268 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.227 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2009-11-05"^^xsd:date ;
+    ex:registrertKjoper "Baard Haugan Ingebretsen, Christine Wergeland,Torill Wergeland" ;
+    ex:eiertidAar 16.8 ;
+    ex:tomteareal 1017.2 ;
+    ex:hasBuilding ex:prop-0301-48-268-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-268-bygg-181 .
+
+ex:prop-0301-48-268-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-268-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-3B a ex:Address ;
+    rdfs:label "Møllesvingen 3B" ;
+    geo:lat 59.9464401178235 ;
+    geo:long 10.734511566822542 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "3B" ;
+    ex:locatedOn ex:prop-0301-48-15 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 300 m²" ;
+    ex:bruksarealMin 300 ;
+    ex:byggeaar 1917 ;
+    ex:etasjer 4 ;
+    ex:verdiestimatMinMnok 31.6 ;
+    ex:verdiestimatMaksMnok 36.6 .
+
+ex:prop-0301-48-15 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/15" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 15 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.212 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2013-09-03"^^xsd:date ;
+    ex:registrertKjoper "Ingrid E Christophersen" ;
+    ex:eiertidAar 13.0 ;
+    ex:tomteareal 1175.9 ;
+    ex:hasBuilding ex:prop-0301-48-15-bygg-111 .
+
+ex:prop-0301-48-15-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-4 a ex:Address ;
+    rdfs:label "Møllesvingen 4" ;
+    geo:lat 59.94666046283921 ;
+    geo:long 10.734147104147816 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "4" ;
+    ex:locatedOn ex:prop-0301-48-5 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 50 m²" ;
+    ex:bruksarealMin 50 ;
+    ex:byggeaar 1912 ;
+    ex:etasjer 4 ;
+    ex:verdiestimatMinMnok 15.0 ;
+    ex:verdiestimatMaksMnok 17.6 .
+
+ex:prop-0301-48-5 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/5" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 5 ;
+    ex:boligtype "Tomannsbolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.166 ;
+    ex:seksjonert true ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2025-08-15"^^xsd:date ;
+    ex:kjoperTvetydig true ;
+    ex:eiertidAar 1.0 ;
+    ex:tomteareal 1247.7 ;
+    ex:hasBuilding ex:prop-0301-48-5-bygg-121 .
+
+ex:prop-0301-48-5-bygg-121 a ex:Building ;
+    rdfs:label "121 - Tomannsbolig, vertikaldelt" .
+
+ex:addr-Møllesvingen-4B a ex:Address ;
+    rdfs:label "Møllesvingen 4B" ;
+    geo:lat 59.94646747630538 ;
+    geo:long 10.73379685655231 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "4B" ;
+    ex:locatedOn ex:prop-0301-48-274 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 100 m²" ;
+    ex:bruksarealMin 100 ;
+    ex:byggeaar 1990 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 13.9 ;
+    ex:verdiestimatMaksMnok 16.6 .
+
+ex:prop-0301-48-274 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/274" ;
+    ex:antallAdresser 2 ;
+    ex:bnr 274 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.179 ;
+    ex:seksjonert true ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2020-01-13"^^xsd:date ;
+    ex:kjoperTvetydig true ;
+    ex:eiertidAar 6.6 ;
+    ex:tomteareal 909.1 ;
+    ex:hasBuilding ex:prop-0301-48-274-bygg-111 .
+
+ex:prop-0301-48-274-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-4C a ex:Address ;
+    rdfs:label "Møllesvingen 4C" ;
+    geo:lat 59.94656832004211 ;
+    geo:long 10.733640991474294 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "4C" ;
+    ex:locatedOn ex:prop-0301-48-274 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 100 m²" ;
+    ex:bruksarealMin 100 ;
+    ex:byggeaar 1989 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 16.4 ;
+    ex:verdiestimatMaksMnok 18.2 .
+
+ex:addr-Møllesvingen-5 a ex:Address ;
+    rdfs:label "Møllesvingen 5" ;
+    geo:lat 59.946618651347116 ;
+    geo:long 10.73493625806355 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "5" ;
+    ex:locatedOn ex:prop-0301-48-18 ;
+    ex:postnummer "0854" .
+
+ex:prop-0301-48-18 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/18" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 18 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.206 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tomteareal 2263.2 ;
+    ex:hasBuilding ex:prop-0301-48-18-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-18-bygg-181 .
+
+ex:prop-0301-48-18-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-18-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-6A a ex:Address ;
+    rdfs:label "Møllesvingen 6A" ;
+    geo:lat 59.946800773313164 ;
+    geo:long 10.734405085210408 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "6A" ;
+    ex:locatedOn ex:prop-0301-48-299 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1982 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 18.7 ;
+    ex:verdiestimatMaksMnok 21.4 .
+
+ex:prop-0301-48-299 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/299" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 299 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.225 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2010-04-30"^^xsd:date ;
+    ex:registrertKjoper "Karine Østtveit,Øyvind Henriksen" ;
+    ex:eiertidAar 16.3 ;
+    ex:tomteareal 867.9 ;
+    ex:hasBuilding ex:prop-0301-48-299-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-299-bygg-181 .
+
+ex:prop-0301-48-299-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-299-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-6B a ex:Address ;
+    rdfs:label "Møllesvingen 6B" ;
+    geo:lat 59.947050903240495 ;
+    geo:long 10.734507672783987 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "6B" ;
+    ex:locatedOn ex:prop-0301-48-9 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 50 m²" ;
+    ex:bruksarealMin 50 ;
+    ex:byggeaar 1915 ;
+    ex:etasjer 4 ;
+    ex:verdiestimatMinMnok 11.1 ;
+    ex:verdiestimatMaksMnok 13.1 .
+
+ex:prop-0301-48-9 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/9" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 9 ;
+    ex:boligtype "Tomannsbolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.242 ;
+    ex:seksjonert true ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2017-12-28"^^xsd:date ;
+    ex:kjoperTvetydig true ;
+    ex:eiertidAar 8.6 ;
+    ex:tomteareal 1344.2 ;
+    ex:hasBuilding ex:prop-0301-48-9-bygg-122 ;
+    ex:hasBuilding ex:prop-0301-48-9-bygg-181 .
+
+ex:prop-0301-48-9-bygg-122 a ex:Building ;
+    rdfs:label "122 - Tomannsbolig, horisontaldelt" .
+
+ex:prop-0301-48-9-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-7 a ex:Address ;
+    rdfs:label "Møllesvingen 7" ;
+    geo:lat 59.94682749813834 ;
+    geo:long 10.73510472540461 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "7" ;
+    ex:locatedOn ex:prop-0301-48-289 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1988 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 22.2 ;
+    ex:verdiestimatMaksMnok 25.5 .
+
+ex:prop-0301-48-289 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/289" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 289 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.172 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2021-01-12"^^xsd:date ;
+    ex:registrertKjoper "Henning Harham Krohnstad,Kristine Harham Krohnstad" ;
+    ex:eiertidAar 5.6 ;
+    ex:tomteareal 1084.4 ;
+    ex:hasBuilding ex:prop-0301-48-289-bygg-111 .
+
+ex:prop-0301-48-289-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-8A a ex:Address ;
+    rdfs:label "Møllesvingen 8A" ;
+    geo:lat 59.94713571462063 ;
+    geo:long 10.734888085179895 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "8A" ;
+    ex:locatedOn ex:prop-0301-48-357 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1998 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 17.7 ;
+    ex:verdiestimatMaksMnok 20.4 .
+
+ex:prop-0301-48-357 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/357" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 357 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.181 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2019-09-25"^^xsd:date ;
+    ex:registrertKjoper "Marie Lindebø Knutsen,Patrick Johansen" ;
+    ex:eiertidAar 6.9 ;
+    ex:tomteareal 550.6 ;
+    ex:hasBuilding ex:prop-0301-48-357-bygg-111 .
+
+ex:prop-0301-48-357-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-8B a ex:Address ;
+    rdfs:label "Møllesvingen 8B" ;
+    geo:lat 59.94726560272352 ;
+    geo:long 10.734572602717977 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "8B" ;
+    ex:locatedOn ex:prop-0301-48-358 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1998 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 17.4 ;
+    ex:verdiestimatMaksMnok 20.4 .
+
+ex:prop-0301-48-358 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/358" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 358 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.192 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2017-09-13"^^xsd:date ;
+    ex:registrertKjoper "Gulnara Zaripova" ;
+    ex:eiertidAar 8.9 ;
+    ex:tomteareal 465.6 ;
+    ex:hasBuilding ex:prop-0301-48-358-bygg-181 ;
+    ex:hasBuilding ex:prop-0301-48-358-bygg-111 .
+
+ex:prop-0301-48-358-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:prop-0301-48-358-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-8C a ex:Address ;
+    rdfs:label "Møllesvingen 8C" ;
+    geo:lat 59.94735323746415 ;
+    geo:long 10.73473831762783 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "8C" ;
+    ex:locatedOn ex:prop-0301-48-359 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1998 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.5 ;
+    ex:verdiestimatMaksMnok 18.2 .
+
+ex:prop-0301-48-359 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/359" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 359 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.163 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2022-04-01"^^xsd:date ;
+    ex:registrertKjoper "Clara Sofie Bratholm,Darijan Ribic" ;
+    ex:eiertidAar 4.4 ;
+    ex:tomteareal 499.6 ;
+    ex:hasBuilding ex:prop-0301-48-359-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-359-bygg-181 .
+
+ex:prop-0301-48-359-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-359-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-8D a ex:Address ;
+    rdfs:label "Møllesvingen 8D" ;
+    geo:lat 59.94744063668548 ;
+    geo:long 10.734921925136792 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "8D" ;
+    ex:locatedOn ex:prop-0301-48-360 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1997 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.9 ;
+    ex:verdiestimatMaksMnok 18.0 .
+
+ex:prop-0301-48-360 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/360" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 360 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.23 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2008-12-18"^^xsd:date ;
+    ex:registrertKjoper "Gunnar Haaland,Oshrat Haaland" ;
+    ex:eiertidAar 17.7 ;
+    ex:tomteareal 425.8 ;
+    ex:hasBuilding ex:prop-0301-48-360-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-360-bygg-181 .
+
+ex:prop-0301-48-360-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-360-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-8E a ex:Address ;
+    rdfs:label "Møllesvingen 8E" ;
+    geo:lat 59.947311218444085 ;
+    geo:long 10.735201624566722 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "8E" ;
+    ex:locatedOn ex:prop-0301-48-17 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 100 m²" ;
+    ex:bruksarealMin 100 ;
+    ex:byggeaar 1920 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.6 ;
+    ex:verdiestimatMaksMnok 18.1 .
+
+ex:prop-0301-48-17 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/17" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 17 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.216 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2012-08-02"^^xsd:date ;
+    ex:registrertKjoper "Pål Christian Offergaard,Roger Moe" ;
+    ex:eiertidAar 14.0 ;
+    ex:tomteareal 542.3 ;
+    ex:hasBuilding ex:prop-0301-48-17-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-17-bygg-243 .
+
+ex:prop-0301-48-17-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-17-bygg-243 a ex:Building ;
+    rdfs:label "243 - Veksthus" .
+
+ex:addr-Møllesvingen-9 a ex:Address ;
+    rdfs:label "Møllesvingen 9" ;
+    geo:lat 59.94691939988034 ;
+    geo:long 10.735628737442212 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "9" ;
+    ex:locatedOn ex:prop-0301-48-20 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1921 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 16.6 ;
+    ex:verdiestimatMaksMnok 18.5 .
+
+ex:prop-0301-48-20 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/20" ;
+    ex:antallAdresser 2 ;
+    ex:bnr 20 ;
+    ex:boligtype "Tomannsbolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.332 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1996-09-25"^^xsd:date ;
+    ex:registrertKjoper "Hans Christian Storrøsten" ;
+    ex:eiertidAar 29.9 ;
+    ex:tomteareal 1281.4 ;
+    ex:hasBuilding ex:prop-0301-48-20-bygg-121 ;
+    ex:hasBuilding ex:prop-0301-48-20-bygg-181 .
+
+ex:prop-0301-48-20-bygg-121 a ex:Building ;
+    rdfs:label "121 - Tomannsbolig, vertikaldelt" .
+
+ex:prop-0301-48-20-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-10A a ex:Address ;
+    rdfs:label "Møllesvingen 10A" ;
+    geo:lat 59.947425542659644 ;
+    geo:long 10.735386640651047 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "10A" ;
+    ex:locatedOn ex:prop-0301-48-272 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 100 m²" ;
+    ex:bruksarealMin 100 ;
+    ex:byggeaar 1973 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 13.9 ;
+    ex:verdiestimatMaksMnok 15.7 .
+
+ex:prop-0301-48-272 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/272" ;
+    ex:antallAdresser 2 ;
+    ex:bnr 272 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.191 ;
+    ex:seksjonert true ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2018-01-11"^^xsd:date ;
+    ex:kjoperTvetydig true ;
+    ex:eiertidAar 8.6 ;
+    ex:tomteareal 102.7 ;
+    ex:hasBuilding ex:prop-0301-48-272-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-272-bygg-181 .
+
+ex:prop-0301-48-272-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-272-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-10B a ex:Address ;
+    rdfs:label "Møllesvingen 10B" ;
+    geo:lat 59.947577116929466 ;
+    geo:long 10.735129583968547 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "10B" ;
+    ex:locatedOn ex:prop-0301-48-272 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 100 m²" ;
+    ex:bruksarealMin 100 ;
+    ex:byggeaar 1927 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.7 ;
+    ex:verdiestimatMaksMnok 18.8 .
+
+ex:addr-Møllesvingen-10C a ex:Address ;
+    rdfs:label "Møllesvingen 10C" ;
+    geo:lat 59.94757388421515 ;
+    geo:long 10.735716669339512 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "10C" ;
+    ex:locatedOn ex:prop-0301-48-31 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1927 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.2 ;
+    ex:verdiestimatMaksMnok 18.0 .
+
+ex:prop-0301-48-31 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/31" ;
+    ex:antallAdresser 3 ;
+    ex:bnr 31 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.199 ;
+    ex:seksjonert true ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2016-05-12"^^xsd:date ;
+    ex:kjoperTvetydig true ;
+    ex:eiertidAar 10.3 ;
+    ex:tomteareal 1270.4 ;
+    ex:hasBuilding ex:prop-0301-48-31-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-31-bygg-121 .
+
+ex:prop-0301-48-31-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-31-bygg-121 a ex:Building ;
+    rdfs:label "121 - Tomannsbolig, vertikaldelt" .
+
+ex:addr-Møllesvingen-10D a ex:Address ;
+    rdfs:label "Møllesvingen 10D" ;
+    geo:lat 59.94764165390437 ;
+    geo:long 10.735344226074538 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "10D" ;
+    ex:locatedOn ex:prop-0301-48-31 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 100 m²" ;
+    ex:bruksarealMin 100 ;
+    ex:byggeaar 2007 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 14.7 ;
+    ex:verdiestimatMaksMnok 16.5 .
+
+ex:addr-Møllesvingen-10E a ex:Address ;
+    rdfs:label "Møllesvingen 10E" ;
+    geo:lat 59.94766810881128 ;
+    geo:long 10.735381417340674 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "10E" ;
+    ex:locatedOn ex:prop-0301-48-31 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 2007 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.2 ;
+    ex:verdiestimatMaksMnok 17.8 .
+
+ex:addr-Møllesvingen-11 a ex:Address ;
+    rdfs:label "Møllesvingen 11" ;
+    geo:lat 59.94688588853035 ;
+    geo:long 10.735718294351555 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "11" ;
+    ex:locatedOn ex:prop-0301-48-20 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 70 m²" ;
+    ex:bruksarealMin 70 ;
+    ex:byggeaar 1921 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 10.3 ;
+    ex:verdiestimatMaksMnok 11.9 .
+
+ex:addr-Møllesvingen-12 a ex:Address ;
+    rdfs:label "Møllesvingen 12" ;
+    geo:lat 59.94775553555526 ;
+    geo:long 10.736245389223257 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "12" ;
+    ex:locatedOn ex:prop-0301-48-35 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1928 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 19.9 ;
+    ex:verdiestimatMaksMnok 23.3 .
+
+ex:prop-0301-48-35 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/35" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 35 ;
+    ex:boligtype "Rekkehus/småhus" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.235 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2021-11-08"^^xsd:date ;
+    ex:registrertKjoper "Mari Tangvall E Friisk,Svein Harald Friisk" ;
+    ex:eiertidAar 4.8 ;
+    ex:tomteareal 1017.6 ;
+    ex:hasBuilding ex:prop-0301-48-35-bygg-136 ;
+    ex:hasBuilding ex:prop-0301-48-35-bygg-181 .
+
+ex:prop-0301-48-35-bygg-136 a ex:Building ;
+    rdfs:label "136 - Andre småhus m/3 boliger el fl" .
+
+ex:prop-0301-48-35-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-12B a ex:Address ;
+    rdfs:label "Møllesvingen 12B" ;
+    geo:lat 59.947762128256166 ;
+    geo:long 10.735744416444355 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "12B" ;
+    ex:locatedOn ex:prop-0301-48-287 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 250 m²" ;
+    ex:bruksarealMin 250 ;
+    ex:byggeaar 1982 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 21.6 ;
+    ex:verdiestimatMaksMnok 24.2 .
+
+ex:prop-0301-48-287 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/287" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 287 ;
+    ex:boligtype "Tomannsbolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.219 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2021-02-05"^^xsd:date ;
+    ex:registrertKjoper "Audun Rasmussen,Ingrid Louise Kvam" ;
+    ex:eiertidAar 5.5 ;
+    ex:tomteareal 1372.9 ;
+    ex:hasBuilding ex:prop-0301-48-287-bygg-122 ;
+    ex:hasBuilding ex:prop-0301-48-287-bygg-181 .
+
+ex:prop-0301-48-287-bygg-122 a ex:Building ;
+    rdfs:label "122 - Tomannsbolig, horisontaldelt" .
+
+ex:prop-0301-48-287-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-13 a ex:Address ;
+    rdfs:label "Møllesvingen 13" ;
+    geo:lat 59.94717611152709 ;
+    geo:long 10.735572334239759 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "13" ;
+    ex:locatedOn ex:prop-0301-48-385 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1927 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 21.9 ;
+    ex:verdiestimatMaksMnok 24.6 .
+
+ex:prop-0301-48-385 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/385" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 385 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.207 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2014-10-09"^^xsd:date ;
+    ex:registrertKjoper "Ingvild Toft Wæhler,Kjetil Wæhler" ;
+    ex:eiertidAar 11.9 ;
+    ex:tomteareal 509.9 ;
+    ex:hasBuilding ex:prop-0301-48-385-bygg-111 .
+
+ex:prop-0301-48-385-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-14 a ex:Address ;
+    rdfs:label "Møllesvingen 14" ;
+    geo:lat 59.9478883764904 ;
+    geo:long 10.736456446042798 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "14" ;
+    ex:locatedOn ex:prop-0301-48-33 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1924 ;
+    ex:etasjer 4 ;
+    ex:verdiestimatMinMnok 23.6 ;
+    ex:verdiestimatMaksMnok 26.5 .
+
+ex:prop-0301-48-33 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/33" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 33 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.213 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2013-04-25"^^xsd:date ;
+    ex:registrertKjoper "Siri Pernille Utkilen,Thomas Bjørnstad" ;
+    ex:eiertidAar 13.3 ;
+    ex:tomteareal 1313.0 ;
+    ex:hasBuilding ex:prop-0301-48-33-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-33-bygg-181 .
+
+ex:prop-0301-48-33-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-33-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-15 a ex:Address ;
+    rdfs:label "Møllesvingen 15" ;
+    geo:lat 59.94710411259666 ;
+    geo:long 10.735924856462896 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "15" ;
+    ex:locatedOn ex:prop-0301-48-21 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 250 m²" ;
+    ex:bruksarealMin 250 ;
+    ex:byggeaar 1923 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 35.1 ;
+    ex:verdiestimatMaksMnok 41.6 .
+
+ex:prop-0301-48-21 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/21" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 21 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.199 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2016-07-05"^^xsd:date ;
+    ex:registrertKjoper "Kristina Marie Lundius,Øyvind Jergan" ;
+    ex:eiertidAar 10.1 ;
+    ex:tomteareal 666.7 ;
+    ex:hasBuilding ex:prop-0301-48-21-bygg-111 .
+
+ex:prop-0301-48-21-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-16 a ex:Address ;
+    rdfs:label "Møllesvingen 16" ;
+    geo:lat 59.94825887876811 ;
+    geo:long 10.73689837302562 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "16" ;
+    ex:locatedOn ex:prop-0301-48-253 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1961 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 19.8 ;
+    ex:verdiestimatMaksMnok 23.4 .
+
+ex:prop-0301-48-253 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/253" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 253 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.16 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2022-09-16"^^xsd:date ;
+    ex:registrertKjoper "Daniel Voldheim,Marianne Bakke" ;
+    ex:eiertidAar 3.9 ;
+    ex:tomteareal 991.4 ;
+    ex:hasBuilding ex:prop-0301-48-253-bygg-111 .
+
+ex:prop-0301-48-253-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-17A a ex:Address ;
+    rdfs:label "Møllesvingen 17A" ;
+    geo:lat 59.94735424127644 ;
+    geo:long 10.736027456443685 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "17A" ;
+    ex:locatedOn ex:prop-0301-48-22 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1920 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 18.9 ;
+    ex:verdiestimatMaksMnok 22.0 .
+
+ex:prop-0301-48-22 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/22" ;
+    ex:antallAdresser 2 ;
+    ex:bnr 22 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.18 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2019-11-20"^^xsd:date ;
+    ex:registrertKjoper "Idun Ottersen Bærug,Jørgen Veirød Kjær" ;
+    ex:eiertidAar 6.7 ;
+    ex:tomteareal 1197.8 ;
+    ex:hasBuilding ex:prop-0301-48-22-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-22-bygg-133 .
+
+ex:prop-0301-48-22-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-22-bygg-133 a ex:Building ;
+    rdfs:label "133 - Kjede/atriumhus" .
+
+ex:addr-Møllesvingen-17B a ex:Address ;
+    rdfs:label "Møllesvingen 17B" ;
+    geo:lat 59.947349479282785 ;
+    geo:long 10.73625279753327 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "17B" ;
+    ex:locatedOn ex:prop-0301-48-22 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 2026 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 23.4 ;
+    ex:verdiestimatMaksMnok 26.3 .
+
+ex:addr-Møllesvingen-18 a ex:Address ;
+    rdfs:label "Møllesvingen 18" ;
+    geo:lat 59.948400361755596 ;
+    geo:long 10.737066917063318 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "18" ;
+    ex:locatedOn ex:prop-0301-48-171 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1951 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.4 ;
+    ex:verdiestimatMaksMnok 17.6 .
+
+ex:prop-0301-48-171 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/171" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 171 ;
+    ex:boligtype "Tomannsbolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.245 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2017-08-22"^^xsd:date ;
+    ex:registrertKjoper "Marthe Kristin Kongshaug" ;
+    ex:eiertidAar 9.0 ;
+    ex:tomteareal 534.9 ;
+    ex:hasBuilding ex:prop-0301-48-171-bygg-121 ;
+    ex:hasBuilding ex:prop-0301-48-171-bygg-181 .
+
+ex:prop-0301-48-171-bygg-121 a ex:Building ;
+    rdfs:label "121 - Tomannsbolig, vertikaldelt" .
+
+ex:prop-0301-48-171-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-19 a ex:Address ;
+    rdfs:label "Møllesvingen 19" ;
+    geo:lat 59.94749819041578 ;
+    geo:long 10.736418131386635 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "19" ;
+    ex:locatedOn ex:prop-0301-48-23 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 2010 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 20.1 ;
+    ex:verdiestimatMaksMnok 23.4 .
+
+ex:prop-0301-48-23 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/23" ;
+    ex:antallAdresser 3 ;
+    ex:bnr 23 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.116 ;
+    ex:seksjonert true ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2026-06-18"^^xsd:date ;
+    ex:kjoperTvetydig true ;
+    ex:eiertidAar 0.2 ;
+    ex:tomteareal 1219.0 ;
+    ex:hasBuilding ex:prop-0301-48-23-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-23-bygg-181 ;
+    ex:hasBuilding ex:prop-0301-48-23-bygg-121 .
+
+ex:prop-0301-48-23-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-23-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:prop-0301-48-23-bygg-121 a ex:Building ;
+    rdfs:label "121 - Tomannsbolig, vertikaldelt" .
+
+ex:addr-Møllesvingen-20A a ex:Address ;
+    rdfs:label "Møllesvingen 20A" ;
+    geo:lat 59.94770404195525 ;
+    geo:long 10.738382244821649 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "20A" ;
+    ex:locatedOn ex:prop-0301-48-372 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 300 m²" ;
+    ex:bruksarealMin 300 ;
+    ex:byggeaar 2007 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 32.3 ;
+    ex:verdiestimatMaksMnok 36.3 .
+
+ex:prop-0301-48-372 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/372" ;
+    ex:antallAdresser 2 ;
+    ex:bnr 372 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.215 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2012-10-05"^^xsd:date ;
+    ex:registrertKjoper "Maja Bjørnstad Sjåtil,Pål Erik Sjåtil" ;
+    ex:eiertidAar 13.9 ;
+    ex:tomteareal 1131.2 ;
+    ex:hasBuilding ex:prop-0301-48-372-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-372-bygg-181 .
+
+ex:prop-0301-48-372-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-372-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-20B a ex:Address ;
+    rdfs:label "Møllesvingen 20B" ;
+    geo:lat 59.947645555156925 ;
+    geo:long 10.738117781415568 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "20B" ;
+    ex:locatedOn ex:prop-0301-48-372 ;
+    ex:postnummer "0854" .
+
+ex:addr-Møllesvingen-21 a ex:Address ;
+    rdfs:label "Møllesvingen 21" ;
+    geo:lat 59.94744342318284 ;
+    geo:long 10.736553127627337 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "21" ;
+    ex:locatedOn ex:prop-0301-48-23 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 2010 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 17.8 ;
+    ex:verdiestimatMaksMnok 21.1 .
+
+ex:addr-Møllesvingen-22 a ex:Address ;
+    rdfs:label "Møllesvingen 22" ;
+    geo:lat 59.94742022973806 ;
+    geo:long 10.7391999195535 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "22" ;
+    ex:locatedOn ex:prop-0301-48-293 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1993 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 18.7 ;
+    ex:verdiestimatMaksMnok 21.7 .
+
+ex:prop-0301-48-293 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/293" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 293 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.299 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1980-07-31"^^xsd:date ;
+    ex:eiertidAar 46.0 ;
+    ex:tomteareal 926.8 ;
+    ex:hasBuilding ex:prop-0301-48-293-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-293-bygg-181 .
+
+ex:prop-0301-48-293-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-293-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-23 a ex:Address ;
+    rdfs:label "Møllesvingen 23" ;
+    geo:lat 59.94753742982505 ;
+    geo:long 10.736643984967927 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "23" ;
+    ex:locatedOn ex:prop-0301-48-23 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 2010 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 18.3 ;
+    ex:verdiestimatMaksMnok 21.2 .
+
+ex:addr-Møllesvingen-24 a ex:Address ;
+    rdfs:label "Møllesvingen 24" ;
+    geo:lat 59.94738952964517 ;
+    geo:long 10.73948477534483 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "24" ;
+    ex:locatedOn ex:prop-0301-48-53 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 250 m²" ;
+    ex:bruksarealMin 250 ;
+    ex:byggeaar 1928 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 21.9 ;
+    ex:verdiestimatMaksMnok 25.2 .
+
+ex:prop-0301-48-53 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/53" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 53 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.267 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1996-01-16"^^xsd:date ;
+    ex:registrertKjoper "Dag Tryggve Ludvigsen,Lise Kristin Flinstad" ;
+    ex:eiertidAar 30.6 ;
+    ex:tomteareal 1121.5 ;
+    ex:hasBuilding ex:prop-0301-48-53-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-53-bygg-243 .
+
+ex:prop-0301-48-53-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-53-bygg-243 a ex:Building ;
+    rdfs:label "243 - Veksthus" .
+
+ex:addr-Møllesvingen-25 a ex:Address ;
+    rdfs:label "Møllesvingen 25" ;
+    geo:lat 59.94735947347195 ;
+    geo:long 10.736994545278717 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "25" ;
+    ex:locatedOn ex:prop-0301-48-260 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1973 ;
+    ex:etasjer 2 ;
+    ex:verdiestimatMinMnok 17.3 ;
+    ex:verdiestimatMaksMnok 20.8 .
+
+ex:prop-0301-48-260 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/260" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 260 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.32 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1967-12-02"^^xsd:date ;
+    ex:registrertKjoper "Berit Hofgaard" ;
+    ex:eiertidAar 58.7 ;
+    ex:tomteareal 1218.8 ;
+    ex:hasBuilding ex:prop-0301-48-260-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-260-bygg-181 .
+
+ex:prop-0301-48-260-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-260-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-26 a ex:Address ;
+    rdfs:label "Møllesvingen 26" ;
+    geo:lat 59.947604226522465 ;
+    geo:long 10.739549738124415 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "26" ;
+    ex:locatedOn ex:prop-0301-48-294 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 250 m²" ;
+    ex:bruksarealMin 250 ;
+    ex:byggeaar 1989 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 17.8 ;
+    ex:verdiestimatMaksMnok 21.1 .
+
+ex:prop-0301-48-294 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/294" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 294 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.287 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1986-12-10"^^xsd:date ;
+    ex:registrertKjoper "Joyce Ann Tombre" ;
+    ex:eiertidAar 39.7 ;
+    ex:tomteareal 899.1 ;
+    ex:hasBuilding ex:prop-0301-48-294-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-294-bygg-181 .
+
+ex:prop-0301-48-294-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-294-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-27 a ex:Address ;
+    rdfs:label "Møllesvingen 27" ;
+    geo:lat 59.947190162181805 ;
+    geo:long 10.738256862843095 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "27" ;
+    ex:locatedOn ex:prop-0301-48-30 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 150 m²" ;
+    ex:bruksarealMin 150 ;
+    ex:byggeaar 1923 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 15.9 ;
+    ex:verdiestimatMaksMnok 17.8 .
+
+ex:prop-0301-48-30 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/30" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 30 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.295 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1982-08-18"^^xsd:date ;
+    ex:registrertKjoper "Berthe Sofie Østtveit,Ketil Østtveit" ;
+    ex:eiertidAar 44.0 ;
+    ex:tomteareal 1252.6 ;
+    ex:hasBuilding ex:prop-0301-48-30-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-30-bygg-181 .
+
+ex:prop-0301-48-30-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-30-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-28 a ex:Address ;
+    rdfs:label "Møllesvingen 28" ;
+    geo:lat 59.947356352623466 ;
+    geo:long 10.74009356321386 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "28" ;
+    ex:locatedOn ex:prop-0301-48-47 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1997 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 18.6 ;
+    ex:verdiestimatMaksMnok 21.9 .
+
+ex:prop-0301-48-47 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/47" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 47 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Lav" ;
+    ex:salgssannsynlighet5aar 0.132 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2025-06-05"^^xsd:date ;
+    ex:registrertKjoper "Kjersti M. Nordtveit" ;
+    ex:eiertidAar 1.2 ;
+    ex:tomteareal 657.9 ;
+    ex:hasBuilding ex:prop-0301-48-47-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-47-bygg-181 .
+
+ex:prop-0301-48-47-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-47-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-29 a ex:Address ;
+    rdfs:label "Møllesvingen 29" ;
+    geo:lat 59.947094515460584 ;
+    geo:long 10.73869945076335 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "29" ;
+    ex:locatedOn ex:prop-0301-48-52 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 250 m²" ;
+    ex:bruksarealMin 250 ;
+    ex:byggeaar 1927 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 24.9 ;
+    ex:verdiestimatMaksMnok 28.7 .
+
+ex:prop-0301-48-52 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/52" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 52 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.229 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "2009-01-28"^^xsd:date ;
+    ex:registrertKjoper "Alexander Sandberg Lund,Vivi Emilie Iskov" ;
+    ex:eiertidAar 17.5 ;
+    ex:tomteareal 2345.0 ;
+    ex:hasBuilding ex:prop-0301-48-52-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-52-bygg-181 .
+
+ex:prop-0301-48-52-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-52-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-30 a ex:Address ;
+    rdfs:label "Møllesvingen 30" ;
+    geo:lat 59.94727002802894 ;
+    geo:long 10.740373711046677 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "30" ;
+    ex:locatedOn ex:prop-0301-48-354 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1997 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 19.0 ;
+    ex:verdiestimatMaksMnok 21.5 .
+
+ex:prop-0301-48-354 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/354" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 354 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.263 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1997-08-12"^^xsd:date ;
+    ex:registrertKjoper "Inger Berit Hersleth,Per Sanderud" ;
+    ex:eiertidAar 29.0 ;
+    ex:tomteareal 657.8 ;
+    ex:hasBuilding ex:prop-0301-48-354-bygg-111 .
+
+ex:prop-0301-48-354-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:addr-Møllesvingen-32 a ex:Address ;
+    rdfs:label "Møllesvingen 32" ;
+    geo:lat 59.947213574039765 ;
+    geo:long 10.739887345375696 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "32" ;
+    ex:locatedOn ex:prop-0301-48-355 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 1997 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 19.0 ;
+    ex:verdiestimatMaksMnok 21.8 .
+
+ex:prop-0301-48-355 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/355" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 355 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.263 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1997-09-24"^^xsd:date ;
+    ex:registrertKjoper "Olga Schmedling,Truls Dramer" ;
+    ex:eiertidAar 28.9 ;
+    ex:tomteareal 657.9 ;
+    ex:hasBuilding ex:prop-0301-48-355-bygg-111 ;
+    ex:hasBuilding ex:prop-0301-48-355-bygg-181 .
+
+ex:prop-0301-48-355-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .
+
+ex:prop-0301-48-355-bygg-181 a ex:Building ;
+    rdfs:label "181 - Garasjeuthus anneks til bolig" .
+
+ex:addr-Møllesvingen-34 a ex:Address ;
+    rdfs:label "Møllesvingen 34" ;
+    geo:lat 59.94711036287215 ;
+    geo:long 10.740222109314619 ;
+    ex:gate "Møllesvingen" ;
+    ex:husnummer "34" ;
+    ex:locatedOn ex:prop-0301-48-356 ;
+    ex:postnummer "0854" ;
+    ex:bruksarealKlasse "over 200 m²" ;
+    ex:bruksarealMin 200 ;
+    ex:byggeaar 2001 ;
+    ex:etasjer 3 ;
+    ex:verdiestimatMinMnok 19.5 ;
+    ex:verdiestimatMaksMnok 22.6 .
+
+ex:prop-0301-48-356 a ex:Property ;
+    rdfs:label "Matrikkel 0301/48/356" ;
+    ex:antallAdresser 1 ;
+    ex:bnr 356 ;
+    ex:boligtype "Enebolig" ;
+    ex:gnr 48 ;
+    ex:salgsband "Middels" ;
+    ex:salgssannsynlighet5aar 0.263 ;
+    ex:seksjonert false ;
+    ex:tinglyst true ;
+    ex:tinglysingsdato "1997-08-12"^^xsd:date ;
+    ex:registrertKjoper "Bernt Olufsen,Jorunn Stølan" ;
+    ex:eiertidAar 29.0 ;
+    ex:tomteareal 657.8 ;
+    ex:hasBuilding ex:prop-0301-48-356-bygg-111 .
+
+ex:prop-0301-48-356-bygg-111 a ex:Building ;
+    rdfs:label "111 - Enebolig" .

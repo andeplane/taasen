@@ -1,7 +1,7 @@
 # Tåsen, Korsvoll og Nordberg boligkart — property data & explorer
 
 Mapping the housing stock around **Tåsen and Korsvoll (bydel Nordre Aker,
-Oslo)** to help decide where to buy. The dataset covers 54 complete streets:
+Oslo)** to help decide where to buy. The dataset covers 55 complete streets:
 **Tåsen terrasse, Tåsenveien, Mårveien, Heierstuveien, Bergrådveien,
 Havnabakken, Østhornveien, Nypeveien, Langåsveien, Åmotveien, Korsvollbråtan,
 Maurstien, Morenestien, Rabakken, Hansegata, Skibakkeveien, Korsvollbakken,
@@ -12,9 +12,9 @@ Bregneveien, Gunnar Schjelderups vei, Havnehagan, Gunnar Johnsons vei,
 Holsteinveien, Rødbråtbakken, Krokusveien, Øvre Langås vei, Irisveien,
 Kløverveien, Syrenveien, Humleveien, Nils Lauritssøns vei, Østhellinga,
 Løvåsveien, Tåsen allé, Claus Borchs vei, Bredo Stabells vei, Ugleveien,
-Jutulveien, Pastor Fangens vei, and John Colletts allé**. The generated
-files are for **private/local use** and contain the latest registered
-buyer/transferee names published by 1881.
+Jutulveien, Pastor Fangens vei, John Colletts allé, and Møllesvingen**. The
+generated files are for **private/local use** and contain the latest
+registered buyer/transferee names published by 1881.
 
 ## What's here
 
@@ -22,8 +22,8 @@ buyer/transferee names published by 1881.
 |---|---|
 | `index.html` | The explorer app — sortable/filterable table + interactive map. **Open this.** |
 | `data.js` | GeoJSON bundled for the app (loaded by `index.html`). |
-| `houses.geojson` | Same data as GeoJSON (standard geospatial syntax) — 2,375 address points. |
-| `houses.ttl` | The knowledge graph in **RDF/Turtle** — ~50,500 triples. |
+| `houses.geojson` | Same data as GeoJSON (standard geospatial syntax) — 2,426 address points. |
+| `houses.ttl` | The knowledge graph in **RDF/Turtle** — ~65,900 triples. |
 | `houses.json` | Node/edge graph view (addresses → properties → buildings). |
 | `houses.md` | Human-readable per-street tables + summary. |
 | `fetch_house.py` | Reusable Python to fetch per-house facts (for your own app/search). |
@@ -127,7 +127,7 @@ Full field-by-field schema in `API_SCHEMA.md`.
   `www.eiendomspriser.no/service/search`
 - **Size class / build year / floors / value estimate:** Hjemla (Schibsted)
   public unit API — `consumer-service-hjemla-prod.propcloud.no/public/properties/unit/…`
-  Covers 2,247 of 2,375 addresses. Sizes are **bruksareal ranges** (`under 30`,
+  Covers 2,296 of 2,426 addresses. Sizes are **bruksareal ranges** (`under 30`,
   `over 30/50/70/100/150/200/250/300 m²`) — exact m² is not open data: it sits
   in the matrikkel, and Kartverket's public API exposes no area fields (the
   open WFS `Matrikkelen-Bygningspunkt` has none either; verified).
@@ -152,9 +152,9 @@ complete size signal obtainable without per-property owner access.
 
 ## Key numbers
 
-- **2,375 addresses → 1,697 distinct properties.** Overwhelmingly single-family:
-  830 eneboliger, 534 tomannsboliger and 228 rekkehus; only 23 apartment buildings total.
-- **Unit size/build year (Hjemla):** 2,247/2,375 addresses carry `bra_klasse`
+- **2,426 addresses → 1,739 distinct properties.** Overwhelmingly single-family:
+  863 eneboliger, 541 tomannsboliger and 230 rekkehus; only 23 apartment buildings total.
+- **Unit size/build year (Hjemla):** 2,296/2,426 addresses carry `bra_klasse`
   (size range), `byggeaar`, `etasjer` and `estimat_min/maks_mnok`.
 - **Area turnover (anonymous proxy for "will they move"):** Norway 2025 =
   253,882 between-municipality moves = 4.5%/yr; total residential mobility ~10–11%/yr;
