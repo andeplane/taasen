@@ -28,6 +28,7 @@ registered buyer/transferee names published by 1881.
 | `houses.md` | Human-readable per-street tables + summary. |
 | `fetch_house.py` | Reusable Python to fetch per-house facts (for your own app/search). |
 | `sync_dataset.py` | Compare the configured street list with local data and fetch missing addresses. |
+| `collect_oslo.py` | Collect the latest transfer date for all of Oslo (see below). |
 | `sale_model.py` | Tenure-based five-year sale probability model. |
 | `update_sale_dates.py` | Refresh tinglysingsdato across all generated data files. |
 | `API_SCHEMA.md` | Full schema of every register API endpoint used. |
@@ -116,6 +117,39 @@ curl -s 'https://eiendomsregisteret.kartverket.no/api/teigerForMatrikkelenhet/28
 curl -s 'https://eiendomsregisteret.kartverket.no/api/adresserForMatrikkelenhet/284442462'
 ```
 Full field-by-field schema in `API_SCHEMA.md`.
+
+## All of Oslo
+
+`collect_oslo.py` finds every address in Oslo and the latest transfer date of every property and section.
+It needs only Python. It keeps no names, and leaves the `houses.*` files alone.
+
+```bash
+python3 collect_oslo.py --postcodes 0880,0855 --limit 5   # a trial, about ten requests
+python3 collect_oslo.py                                   # everything
+python3 collect_oslo.py --types                           # then building types, if wanted
+python3 collect_oslo.py --dry-run                         # what is left, and how long it takes
+```
+
+It makes one request at a time. Oslo's 1,299 possible postcodes at two a second take 11 minutes, and
+about 2,500 streets at one a second take 42, so allow an hour. `--types` makes two requests per undivided
+property with one address: 2 h 47 min for every 10,000 of them. Without it houses count but have no type,
+and a shop or small co-op block with one address may be counted as a home.
+
+Stop it whenever you like; the same command goes on where it was. If a service refuses three times in a
+row, it stops and says so. If 1881 seems to cut off a long answer, it asks again for shorter periods, and
+leaves the street out with a warning if that does not help.
+
+Everything lands in `oslo/`, which is gitignored: the cache, and `oslo_transfers.json`, which has a date
+for each property and is for private use. To build the page's data from it, in `andeplane.github.io`:
+
+```bash
+cd demos/oslo-stability
+python3 tools/build_data.py ~/path/to/taasen/oslo/oslo_transfers.json
+python3 tools/check_data.py ~/path/to/taasen/oslo/oslo_transfers.json
+```
+
+So far it has only been run against invented answers (`python3 -m unittest test_collect_oslo`), not
+against the live services. Start with the trial.
 
 ## Data sources (all open, no login)
 
