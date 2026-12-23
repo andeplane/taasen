@@ -139,6 +139,9 @@ Stop it whenever you like; the same command goes on where it was. If a service r
 row, it stops and says so. If 1881 seems to cut off a long answer, it asks again for shorter periods, and
 leaves the street out with a warning if that does not help.
 
+Or everything in one go, with a trial that is checked against the known dates first, then all streets, then
+building types: `bash run_oslo.sh`. It keeps a Mac awake and logs to `oslo/run.log`.
+
 Everything lands in `oslo/`, which is gitignored: the cache, and `oslo_transfers.json`, which has a date
 for each property and is for private use. To build the page's data from it, in `andeplane.github.io`:
 
