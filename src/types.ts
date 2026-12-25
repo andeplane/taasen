@@ -2,7 +2,7 @@ import type { CircleMarker } from 'leaflet';
 
 export type Salgsband = 'Lav' | 'Middels' | 'Høyere';
 
-/** Properties of one address as produced by sync_dataset.py (houses.geojson). */
+/** Properties of one address in houses.geojson, without the private ones (see publicData.ts). */
 export interface HouseProperties {
   adresse: string;
   gate: string;
@@ -23,8 +23,6 @@ export interface HouseProperties {
   etasjer: number | null;
   estimat_min_mnok: number | null;
   estimat_maks_mnok: number | null;
-  registrert_kjoper: string | null;
-  kjoper_tvetydig: boolean;
 }
 
 /** One address enriched with position, identity and app state. */

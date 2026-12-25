@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { braText, buyerNames, buyerText, escapeHtml, estimatText, formatDate, nb } from './format';
+import { braText, escapeHtml, estimatText, formatDate, nb } from './format';
 import { makeHouse } from './test/factory';
 
 describe('escapeHtml', () => {
@@ -22,32 +22,6 @@ describe('formatDate', () => {
   });
   it('returns dash for null', () => {
     expect(formatDate(null)).toBe('–');
-  });
-});
-
-describe('buyerText', () => {
-  it('returns the registered buyer when present', () => {
-    expect(buyerText(makeHouse({ registrert_kjoper: 'Ola' }))).toBe('Ola');
-  });
-  it('flags ambiguous sectioned properties', () => {
-    expect(buyerText(makeHouse({ registrert_kjoper: null, kjoper_tvetydig: true })))
-      .toBe('Tvetydig – seksjonert');
-  });
-  it('returns dash when unknown', () => {
-    expect(buyerText(makeHouse({ registrert_kjoper: null, kjoper_tvetydig: false }))).toBe('–');
-  });
-});
-
-describe('buyerNames', () => {
-  it('splits multiple co-buyers on commas and trims them', () => {
-    expect(buyerNames(makeHouse({ registrert_kjoper: 'Ola Nordmann, Kari Nordmann' })))
-      .toEqual(['Ola Nordmann', 'Kari Nordmann']);
-  });
-  it('returns a single-element array for one buyer', () => {
-    expect(buyerNames(makeHouse({ registrert_kjoper: 'Ola Nordmann' }))).toEqual(['Ola Nordmann']);
-  });
-  it('returns an empty array when unknown', () => {
-    expect(buyerNames(makeHouse({ registrert_kjoper: null }))).toEqual([]);
   });
 });
 

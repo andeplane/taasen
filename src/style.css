@@ -134,7 +134,6 @@ td.adr { color:#eef2f7; font-weight:500; }
 td.num { font-family:'IBM Plex Mono'; color:#aeb9c8; }
 td.est { font-family:'IBM Plex Mono'; color:#dfe6ef; }
 td.mat { font-family:'IBM Plex Mono'; color:#7f8ba0; }
-td.kj { color:#93a0b2; }
 .typecell { display:inline-flex; align-items:center; gap:7px; color:#b9c3d1; }
 .typecell i { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
 .bandpill { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600;

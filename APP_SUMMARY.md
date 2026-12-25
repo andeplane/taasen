@@ -28,13 +28,13 @@ tiles and the third-party JavaScript libraries.
 Every address appears both as a map marker and as a row in the table. The
 explorer shows the official address, housing type, plot area, size class,
 construction year, estimated value range, matrikkel identifier, latest known
-transfer date, registered buyer/transferee and a modelled five-year sale
-outlook. Clicking a table row moves the map to the property, while clicking a
+transfer date and a modelled five-year sale outlook. Buyers' names are in the
+repository's data files but never in the app. Clicking a table row moves the map to the property, while clicking a
 marker opens a detailed popup and selects the corresponding row.
 
 The interface can be filtered by street, housing type, sale-outlook band,
-minimum plot size and minimum size class. Free-text search matches addresses,
-matrikkel identifiers and registered buyer names. Markers can be coloured by
+minimum plot size and minimum size class. Free-text search matches addresses
+and matrikkel identifiers. Markers can be coloured by
 housing type or by sale-outlook band. Summary tiles calculate totals and
 averages directly from the loaded data, and the map automatically fits its
 initial view to all included properties.
@@ -119,8 +119,10 @@ for all existing properties by running `python3 update_sale_dates.py`.
 
 ## Privacy and interpretation
 
-The generated files contain personal names and are intended for private, local
-use. The `registrert_kjoper` value is the transferee published for the latest
+The generated files contain personal names and stay in the repository. The app
+is published, so names are removed from the data before it is bundled
+(`src/publicData.ts`), and nothing is deployed if `npm run check:names` finds
+one in the build. The `registrert_kjoper` value is the transferee published for the latest
 known 1881 transfer record; it is not presented as a verified current owner.
 Names are suppressed when a sectioned property or conflicting records make it
 unsafe to associate one person with one property. Missing values remain null

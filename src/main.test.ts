@@ -32,9 +32,7 @@ beforeAll(async () => {
 });
 
 const matchQ = (h: House, q: string): boolean =>
-  h.adresse.toLowerCase().includes(q)
-  || (h.registrert_kjoper ?? '').toLowerCase().includes(q)
-  || h.gnrbnr.includes(q);
+  h.adresse.toLowerCase().includes(q) || h.gnrbnr.includes(q);
 
 describe('startup', () => {
   it('renders header stats and the total count', () => {
@@ -53,12 +51,6 @@ describe('search', () => {
     search('tåsenveien');
     expect(shown()).toBe(houses.filter(h => matchQ(h, 'tåsenveien')).length);
     expect(chipLabels()).toEqual(['Søk: "tåsenveien"']);
-  });
-  it('matches registered buyers', () => {
-    const buyer = houses.find(h => h.registrert_kjoper)!.registrert_kjoper!.toLowerCase();
-    search(buyer);
-    expect(shown()).toBe(houses.filter(h => matchQ(h, buyer)).length);
-    expect(shown()).toBeGreaterThan(0);
   });
   it('matches matrikkel numbers', () => {
     search('53/2');

@@ -55,8 +55,7 @@ describe('card list', () => {
   it('filters cards with the search box', () => {
     input('q').value = 'tåsenveien';
     input('q').dispatchEvent(new Event('input'));
-    const expected = houses.filter(h => h.adresse.toLowerCase().includes('tåsenveien')
-      || (h.registrert_kjoper ?? '').toLowerCase().includes('tåsenveien')).length;
+    const expected = houses.filter(h => h.adresse.toLowerCase().includes('tåsenveien')).length;
     expect(cards().length).toBe(expected);
     expect($('mcount').textContent).toBe(`${expected} / ${houses.length}`);
     input('q').value = '';

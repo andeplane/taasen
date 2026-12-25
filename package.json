@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+    "check:names": "node check-names.js",
     "preview": "vite preview",
     "test": "vitest",
     "test:ci": "vitest run --coverage",

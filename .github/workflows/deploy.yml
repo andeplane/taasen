@@ -27,6 +27,8 @@ jobs:
       - run: npm run lint
       - run: npm run test:ci
       - run: npm run build -- --base=/taasen/
+      # buyers' names stay in the repository: nothing is published if one is in the build
+      - run: npm run check:names
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

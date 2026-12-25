@@ -1,5 +1,5 @@
 import { bandMeta, typeMeta } from './color';
-import { braText, buyerText, escapeHtml, estimatText, formatDate } from './format';
+import { braText, escapeHtml, estimatText, formatDate } from './format';
 import type { House, SortDir } from './types';
 
 type SortValue = string | number | null;
@@ -22,7 +22,6 @@ export const COLUMNS: Column[] = [
   { key: 'matrikkel', label: 'Matrikkel', cls: 'r', sort: h => h.gnrbnr, str: true },
   { key: 'tinglyst', label: 'Tinglyst', cls: 'r', sort: h => h.tinglysingsdato, str: true },
   { key: 'utsikt', label: 'Utsikt', cls: '', sort: h => h.p5 },
-  { key: 'kjoper', label: 'Registrert kjøper', cls: '', sort: h => h.registrert_kjoper, str: true },
 ];
 
 export interface TableCallbacks {
@@ -53,7 +52,6 @@ function rowHtml(h: House, selectedId: number | null): string {
     <td class="r mat">${escapeHtml(h.gnrbnr)}</td>
     <td class="r num">${formatDate(h.tinglysingsdato)}</td>
     <td><span class="bandpill" style="color:${b.color};background:${b.bg}">${escapeHtml(h.salgsband)} <span class="pct">${(h.p5 * 100).toFixed(0)}%</span></span></td>
-    <td class="kj">${escapeHtml(buyerText(h))}</td>
   </tr>`;
 }
 

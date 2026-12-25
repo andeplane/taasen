@@ -9,13 +9,6 @@ const DATE_FMT = new Intl.DateTimeFormat('nb-NO', { day: '2-digit', month: '2-di
 export const formatDate = (iso: string | null): string =>
   iso ? DATE_FMT.format(new Date(`${iso}T00:00:00`)) : '–';
 
-export const buyerText = (h: House): string =>
-  h.registrert_kjoper ?? (h.kjoper_tvetydig ? 'Tvetydig – seksjonert' : '–');
-
-/** Registered buyer names, split on commas (a property can have multiple co-buyers). */
-export const buyerNames = (h: House): string[] =>
-  h.registrert_kjoper ? h.registrert_kjoper.split(',').map(n => n.trim()).filter(Boolean) : [];
-
 export const braText = (v: number | null): string =>
   v == null ? '–' : v === 0 ? '<30' : `${v}+`;
 
