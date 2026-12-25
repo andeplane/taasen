@@ -196,7 +196,7 @@ def read_buildings(path):
 def read_dwellings(path, types):
     """Every street address in Oslo, and the units there.
 
-    addresses: [(street, number, postcode, lon, lat)]
+    addresses: [(street, number, postcode, lon, lat, basic statistical area)]
     units: Counter of (address index, gnr, bnr, fnr, snr, building type code). A unit is a
     dwelling, or a shop and the like: the type of its building tells, not its number.
     """
@@ -204,7 +204,7 @@ def read_dwellings(path, types):
     with open_only_file(path) as raw:
         reader = csv.DictReader(io.TextIOWrapper(raw, encoding="utf-8-sig"), delimiter=";")
         wanted = {"adressetype", "adressenavn", "nummer", "bokstav", "postnummer", "Nord", "Øst", "gardsnummer",
-                  "bruksnummer", "festenummer", "seksjonsnummer", "bruksenhetId"}
+                  "bruksnummer", "festenummer", "seksjonsnummer", "bruksenhetId", "grunnkretsnavn"}
         if not wanted <= set(reader.fieldnames or ()):
             raise Stopped(f"{path.name} lacks {', '.join(sorted(wanted - set(reader.fieldnames or ())))}; "
                           "its format may have changed.")
@@ -212,14 +212,15 @@ def read_dwellings(path, types):
             if row["adressetype"] != "vegadresse":
                 continue  # a property without a street address
             place = row["adressenavn"], f"{row['nummer']}{row['bokstav']}", row["postnummer"]
-            address = addresses.setdefault(place, (len(addresses), float(row["Øst"]), float(row["Nord"])))[0]
+            address = addresses.setdefault(
+                place, (len(addresses), float(row["Øst"]), float(row["Nord"]), row["grunnkretsnavn"]))[0]
             unit = row["bruksenhetId"]
             if unit and unit not in seen:  # a unit with two addresses counts at the first
                 seen.add(unit)
                 numbers = (int(row[name] or 0) for name in
                            ("gardsnummer", "bruksnummer", "festenummer", "seksjonsnummer"))
                 units[address, *numbers, types.get(unit, 0)] += 1
-    return [(*place, lon, lat) for place, (_, lon, lat) in addresses.items()], units
+    return [(*place, *rest) for place, (_, *rest) in addresses.items()], units
 
 
 def plain(address):
@@ -430,13 +431,13 @@ class Collection:
                               kind, use, sale, part, count])
         days = sorted(r["fetched"] for r in usable)
         meta = {
-            "format": "oslo-transfers-v2",
+            "format": "oslo-transfers-v3",
             "generated": days[-1] if days else None,
             "first_fetched": days[0] if days else None,
             "scope": "all Oslo" if len(usable) == len(names) else f"{len(usable)} streets",
             "sources": {"dwellings": DWELLINGS_FILE, "buildings": BUILDINGS_FILE, "transfers": SALE_SEARCH},
             "columns": {
-                "addresses": ["street", "number", "postcode", "lon", "lat"],
+                "addresses": ["street", "number", "postcode", "lon", "lat", "basic statistical area"],
                 "units": ["address", "gnr", "bnr", "fnr", "snr", "building type", "count"],
                 "homes": ["street", "address", "gnr", "bnr", "fnr", "snr", "share", "date", "property type",
                           "use", "kind of transfer", "of a part", "transfers"]},

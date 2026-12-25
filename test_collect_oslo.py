@@ -18,13 +18,13 @@ import fetch_house
 
 NAME = "Kari Oppdiktet"
 COLUMNS = ("kommunenummer;adressetype;adressenavn;nummer;bokstav;gardsnummer;bruksnummer;festenummer;"
-           "seksjonsnummer;bruksenhetId;bruksenhetsnummerTekst;Nord;Øst;postnummer").split(";")
+           "seksjonsnummer;bruksenhetId;bruksenhetsnummerTekst;Nord;Øst;postnummer;grunnkretsnavn").split(";")
 
 
 def unit(street, nr, post, gnr, bnr, snr="", number=None, letter="", kind="vegadresse"):
     """A line of Kartverket's address file. number is the id of the unit."""
     return dict(zip(COLUMNS, ("0301", kind, street, nr, letter, gnr, bnr, "", snr, number or "", "H0101",
-                              59.95, 10.75, post)))
+                              59.95, 10.75, post, "Dalen rode 2")))
 
 
 def zipped(name, text):
@@ -147,8 +147,9 @@ class WholeRun(Case):
         self.assertEqual(status, 0, text)
         data = self.result()
         self.assertEqual((data["streets"], data["searched"]), (["Agata", "Bgata", "Cgata"], [0, 1, 2]))
-        self.assertEqual(data["addresses"], [[0, "1", "0880", 10.75, 59.95], [0, "3", "0880", 10.75, 59.95],
-                                             [1, "2B", "0881", 10.75, 59.95], [2, "5", "0881", 10.75, 59.95]])
+        self.assertEqual(data["addresses"], [
+            [street, nr, post, 10.75, 59.95, "Dalen rode 2"] for street, nr, post in
+            ((0, "1", "0880"), (0, "3", "0880"), (1, "2B", "0881"), (2, "5", "0881"))])
         self.assertEqual(data["units"], [[0, 1, 1, 0, 0, 111, 1], [1, 1, 2, 0, 1, 142, 1], [1, 1, 2, 0, 2, 142, 1],
                                          [2, 2, 1, 0, 0, 143, 2]])
         self.assertEqual(sorted(home[:8] for home in data["homes"]), [
