@@ -54,6 +54,7 @@ MAX_WAIT = 900  # seconds; a longer Retry-After ends the run instead
 MAX_ATTEMPTS = 4  # tries of a request that fails for another reason
 MAX_FAILED_IN_A_ROW = 5
 EMPTY_STREETS_ALARM = 25
+MAX_MISSING = 0.01  # part of a street's homes that 1881 may announce and not give
 
 
 class Stopped(Exception):
@@ -412,8 +413,10 @@ class Collection:
         number = {name: index for index, name in enumerate(names)}
         places = {plain(f"{address[0]} {address[1]}"): index for index, address in enumerate(addresses)}
         results = [r for r in self.results() if r["street"] in number]
-        usable = [r for r in results if r["status"] == "whole"]
-        capped = {r["street"]: r["missing"] for r in results if r["status"] != "whole"}
+        # A home or two short in a long street changes nothing; leaving the street out would.
+        usable = [r for r in results if r["missing"] <= MAX_MISSING * r["count"]]
+        short = {r["street"]: r["missing"] for r in usable if r["missing"]}
+        capped = {r["street"]: r["missing"] for r in results if r not in usable}
         homes, unplaced, listed_before = [], 0, set()
         for result in usable:
             for gnr, bnr, fnr, snr, day, share, home, kind, use, sale, part, count, address, *_ in result["rows"]:
@@ -437,6 +440,7 @@ class Collection:
                 "units": ["address", "gnr", "bnr", "fnr", "snr", "building type", "count"],
                 "homes": ["street", "address", "gnr", "bnr", "fnr", "snr", "share", "date", "property type",
                           "use", "kind of transfer", "of a part", "transfers"]},
+            "homes_missing": short,
             "streets_left_out": capped,
             "privacy": "A transfer date for each home; for private/local use. Holds no names.",
         }
@@ -452,6 +456,8 @@ class Collection:
                  "co-op shares"]
         if unplaced:
             lines.append(f"{unplaced} homes at an address Kartverket does not have")
+        if short:
+            lines.append(f"{sum(short.values())} homes announced by 1881 but not given, in {len(short)} streets")
         if capped:
             lines.append(f"WARNING: {len(capped)} streets left out, because 1881 announced more homes than it "
                          f"gave: {', '.join(f'{name} ({missing})' for name, missing in list(capped.items())[:20])}")
