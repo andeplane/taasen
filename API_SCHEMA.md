@@ -173,7 +173,7 @@ owner. The paid exact price is not collected.
 | `SalesCount` | number of transfers known |
 | `Address`, `PostCode`, `Coordinate` | `Coordinate` has `Lat` and `Lon` |
 
-`PropertyType` and `Type` come from the form filled in at the transfer, not from the building. Before 1992
+`PropertyType` and `Type` come from the form filled in at the transfer, not from the building. Until 1991
 nothing was filled in: such homes are `Annen bygning.` / `Annen anv. av grunn`, or `Uoppgitt`. For the type
 of a home, use Kartverket's building file (section 8).
 
