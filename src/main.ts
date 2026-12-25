@@ -211,8 +211,7 @@ function apply(): void {
     // ISO dates compare correctly as strings
     && ((!tFrom && !tTo) || (h.tinglysingsdato != null
       && (!tFrom || h.tinglysingsdato >= tFrom) && (!tTo || h.tinglysingsdato <= tTo)))
-    && (!q || h.adresse.toLowerCase().includes(q)
-      || (h.registrert_kjoper ?? '').toLowerCase().includes(q) || h.gnrbnr.includes(q));
+    && (!q || h.adresse.toLowerCase().includes(q) || h.gnrbnr.includes(q));
 
   const list = table.sort(houses.filter(matches));
   mapView.setVisibility(matches);

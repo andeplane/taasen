@@ -14,7 +14,8 @@ Kløverveien, Syrenveien, Humleveien, Nils Lauritssøns vei, Østhellinga,
 Løvåsveien, Tåsen allé, Claus Borchs vei, Bredo Stabells vei, Ugleveien,
 Jutulveien, Pastor Fangens vei, John Colletts allé, and Møllesvingen**. The
 generated files are for **private/local use** and contain the latest
-registered buyer/transferee names published by 1881.
+registered buyer/transferee names published by 1881. **The published app has no names:** the build keeps only
+the fields listed in `src/publicData.ts`, and the deploy stops if `npm run check:names` finds a name in `dist`.
 
 ## What's here
 

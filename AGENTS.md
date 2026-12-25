@@ -52,5 +52,7 @@ transfer data for properties already present in the generated files.
 - Review metadata counts and all human-readable totals before handing off.
 
 The generated files contain personal names and are intended for private/local
-use. Do not add exact sale prices or claim that `registrert_kjoper` is the
+use. The app is public: never show, search or bundle a name there. A new field
+in `houses.geojson` reaches the app only when it is added to
+`src/publicData.ts`; `npm run check:names` checks the build. Do not add exact sale prices or claim that `registrert_kjoper` is the
 verified current owner.

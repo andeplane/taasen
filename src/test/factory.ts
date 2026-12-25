@@ -22,8 +22,6 @@ export function makeHouse(overrides: Partial<House> = {}): House {
     etasjer: 2,
     estimat_min_mnok: 10,
     estimat_maks_mnok: 12,
-    registrert_kjoper: 'Kari Nordmann',
-    kjoper_tvetydig: false,
     id: 0,
     lat: 59.95,
     lon: 10.75,

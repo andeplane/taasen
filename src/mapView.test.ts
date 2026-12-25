@@ -150,7 +150,7 @@ describe('renderLegend', () => {
 
 describe('popup content', () => {
   it('renders all fields, the three external links and the favorite button', () => {
-    const h = houses.find(x => x.bra_klasse != null && x.registrert_kjoper != null)!;
+    const h = houses.find(x => x.bra_klasse != null)!;
     h.fav = true;
     h.marker!.openPopup();
     const el = h.marker!.getPopup()!.getElement()!;
@@ -170,7 +170,6 @@ describe('popup content', () => {
     const html = popupHtml(makeHouse({
       fav: false, bra_klasse: null, bra_min_m2: null, byggeaar: null, tomt_m2: null,
       eiertid_aar: null, estimat_min_mnok: null, estimat_maks_mnok: null,
-      registrert_kjoper: null, kjoper_tvetydig: false,
     }));
     expect(html).toContain('☆');
     expect(html).toContain('Legg til som favoritt');
@@ -183,17 +182,6 @@ describe('popup content', () => {
   it('prefers the bruksareal class text when present', () => {
     const html = popupHtml(makeHouse({ bra_klasse: 'over 150 m²' }));
     expect(html).toContain('over 150 m²');
-  });
-
-  it('links the registered buyer name to a Google search', () => {
-    const html = popupHtml(makeHouse({ registrert_kjoper: 'Kari Nordmann' }));
-    expect(html).toContain('<a href="https://www.google.com/search?q=Kari+Nordmann" target="_blank" rel="noopener">Kari Nordmann</a>');
-  });
-
-  it('splits co-buyers into separate Google search links', () => {
-    const html = popupHtml(makeHouse({ registrert_kjoper: 'Ola Nordmann, Kari Nordmann' }));
-    expect(html).toContain('<a href="https://www.google.com/search?q=Ola+Nordmann" target="_blank" rel="noopener">Ola Nordmann</a>');
-    expect(html).toContain('<a href="https://www.google.com/search?q=Kari+Nordmann" target="_blank" rel="noopener">Kari Nordmann</a>');
   });
 });
 

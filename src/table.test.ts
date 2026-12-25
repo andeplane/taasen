@@ -4,9 +4,9 @@ import { makeHouse } from './test/factory';
 import type { House } from './types';
 
 const HOUSES: House[] = [
-  makeHouse({ id: 0, adresse: 'Aveien 1', boligtype: 'Enebolig', byggeaar: 1950, p5: 0.2, bra_min_m2: 100, registrert_kjoper: 'Åse' }),
-  makeHouse({ id: 1, adresse: 'Bveien 2', boligtype: 'Tomannsbolig', byggeaar: null, p5: 0.9, bra_min_m2: null, registrert_kjoper: 'Bjørn', fav: true, salgsband: 'Høyere' }),
-  makeHouse({ id: 2, adresse: 'Cveien 3', boligtype: 'Ukjent/annet', byggeaar: 1980, p5: 0.5, bra_min_m2: 0, registrert_kjoper: null, salgsband: 'Middels' }),
+  makeHouse({ id: 0, adresse: 'Aveien 1', boligtype: 'Enebolig', byggeaar: 1950, p5: 0.2, bra_min_m2: 100 }),
+  makeHouse({ id: 1, adresse: 'Bveien 2', boligtype: 'Tomannsbolig', byggeaar: null, p5: 0.9, bra_min_m2: null, fav: true, salgsband: 'Høyere' }),
+  makeHouse({ id: 2, adresse: 'Cveien 3', boligtype: 'Ukjent/annet', byggeaar: 1980, p5: 0.5, bra_min_m2: 0, salgsband: 'Middels' }),
 ];
 
 interface Mounted {
@@ -58,10 +58,10 @@ describe('initTable', () => {
 
   it('sorts strings with the Norwegian collator', () => {
     const { view } = mount();
-    view.sortKey = 'kjoper';
+    view.sortKey = 'adresse';
     view.sortDir = 'asc';
-    // Bjørn < Åse in nb; null buyer sorts last
-    expect(view.sort(HOUSES).map(h => h.id)).toEqual([1, 0, 2]);
+    const list = ['Åsveien 1', 'Bveien 2', 'Østveien 3'].map((adresse, id) => makeHouse({ id, adresse }));
+    expect(view.sort(list).map(h => h.id)).toEqual([1, 2, 0]); // B < Ø < Å
   });
 
   it('keeps unknown values last in both directions', () => {
