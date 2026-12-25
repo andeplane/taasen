@@ -28,6 +28,7 @@ registered buyer/transferee names published by 1881.
 | `houses.md` | Human-readable per-street tables + summary. |
 | `fetch_house.py` | Reusable Python to fetch per-house facts (for your own app/search). |
 | `sync_dataset.py` | Compare the configured street list with local data and fetch missing addresses. |
+| `collect_oslo.py` | Collect the latest transfer date for all of Oslo (see below). |
 | `sale_model.py` | Tenure-based five-year sale probability model. |
 | `update_sale_dates.py` | Refresh tinglysingsdato across all generated data files. |
 | `API_SCHEMA.md` | Full schema of every register API endpoint used. |
@@ -116,6 +117,38 @@ curl -s 'https://eiendomsregisteret.kartverket.no/api/teigerForMatrikkelenhet/28
 curl -s 'https://eiendomsregisteret.kartverket.no/api/adresserForMatrikkelenhet/284442462'
 ```
 Full field-by-field schema in `API_SCHEMA.md`.
+
+## All of Oslo
+
+`collect_oslo.py` finds every dwelling in Oslo and the latest registered transfer of each home, flats in
+housing co-operatives included. It needs only Python. It keeps no names, and leaves the `houses.*` files
+alone.
+
+```bash
+bash run_oslo.sh                                          # all of it: a trial, a check, then every street
+python3 collect_oslo.py --postcodes 0880,0855 --limit 5   # only a trial
+python3 collect_oslo.py --dry-run                         # what is left, and how long it takes
+```
+
+- **Dwellings, sections and building types** come from two open files at Kartverket, 44 MB together.
+- **Transfers** come from 1881, one request at a time and one a second. The 2,534 streets take about 2,900
+  requests, so allow an hour.
+
+Stop it whenever you like; the same command goes on where it was. If a service refuses three times in a
+row, it stops and says so.
+
+Everything lands in `oslo/`, which is gitignored: the cache, and `oslo_transfers.json`, which has a date
+for each home and is for private use. Its `meta.columns` names the columns. To build the page's data from
+it, in `andeplane.github.io`:
+
+```bash
+cd demos/oslo-stability
+python3 tools/build_data.py ~/path/to/taasen/oslo/oslo_transfers.json
+python3 tools/check_data.py ~/path/to/taasen/oslo/oslo_transfers.json
+```
+
+Tests, without the network: `python3 -m unittest test_collect_oslo test_check_trial`. How 1881's search
+behaves is in `API_SCHEMA.md`, section 6.
 
 ## Data sources (all open, no login)
 
