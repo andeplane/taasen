@@ -62,8 +62,10 @@ export function initMap(opts: MapViewOptions): MapView {
   // color scale domain, scoped to the currently visible (filtered) houses only
   let domains = fullDomains;
   const map = L.map('map', { preferCanvas: false }).setView([59.9536, 10.7565], 15);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
-    { maxZoom: 19, subdomains: 'abcd', attribution: '&copy; OpenStreetMap &copy; CARTO' }).addTo(map);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+  }).addTo(map);
 
   const markerStyle = (h: House): L.CircleMarkerOptions => ({
     ...(h.id === opts.getSelectedId() ? SEL_STYLE : BASE_STYLE),
