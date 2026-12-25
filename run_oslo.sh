@@ -1,4 +1,5 @@
 #!/bin/bash
+# DO NOT RUN WITHOUT AN AGREEMENT WITH 1881: their terms forbid systematic extraction.
 # Collects all of Oslo in one go: a trial, a check against the known dates, then every street.
 # Stop it with Ctrl-C and start it again as you like: it goes on where it was.
 #   bash run_oslo.sh [houses.json]

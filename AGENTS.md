@@ -6,6 +6,11 @@ house number on those streets—not just example addresses.
 
 ## Collection workflow
 
+**Do not run anything that fetches from 1881 (`collect_oslo.py`, `run_oslo.sh`,
+`sync_dataset.py`, `update_sale_dates.py`, `fetch_house.py --street`) without the
+owner confirming an agreement with 1881.** Their terms forbid systematic
+extraction.
+
 Add requested streets to the ordered `STREETS` tuple in `sync_dataset.py`, then
 run that script. It compares every configured street with local address data,
 collects only missing records, and regenerates every synchronized output. Its

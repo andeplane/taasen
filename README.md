@@ -57,6 +57,9 @@ Import `find_addresses`, `property_facts`, `fetch_house` for your own search.
 
 ## Extending the dataset with more streets
 
+> `sync_dataset.py` and `update_sale_dates.py` fetch transfers from 1881 too, street by street. Their terms forbid
+> systematic extraction, so do not run these either without an agreement.
+
 The input for an extension is a list of street names. For each street, the goal
 is to discover **every registered house number** and collect the same fields as
 the existing dataset:
@@ -120,19 +123,18 @@ Full field-by-field schema in `API_SCHEMA.md`.
 
 ## All of Oslo
 
+> **Do not run this again without an agreement with 1881.** Their terms forbid systematic extraction from
+> Eiendomspriser. The data was collected once, on 25 December 2026, before the terms were checked.
+
 `collect_oslo.py` finds every dwelling in Oslo and the latest registered transfer of each home, flats in
 housing co-operatives included. It needs only Python. It keeps no names, and leaves the `houses.*` files
 alone.
 
-```bash
-bash run_oslo.sh                                          # all of it: a trial, a check, then every street
-python3 collect_oslo.py --postcodes 0880,0855 --limit 5   # only a trial
-python3 collect_oslo.py --dry-run                         # what is left, and how long it takes
-```
+`run_oslo.sh` runs a trial, a check against known dates and then every street. `collect_oslo.py --dry-run` only
+shows what is not fetched yet and asks nobody anything. With an agreement in place:
 
 - **Dwellings, sections and building types** come from two open files at Kartverket, 44 MB together.
-- **Transfers** come from 1881, one request at a time and one a second. The 2,534 streets take about 2,900
-  requests, so allow an hour.
+- **Transfers** come from 1881, one request at a time and one a second: about 2,900 requests, an hour.
 
 Stop it whenever you like; the same command goes on where it was. If a service refuses three times in a
 row, it stops and says so.

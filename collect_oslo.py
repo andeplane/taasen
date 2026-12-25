@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Collect the latest registered transfer of every home in Oslo, and every dwelling there is.
 
+DO NOT RUN WITHOUT AN AGREEMENT WITH 1881: their terms forbid systematic extraction. The data was
+collected once, on 25 December 2026. Only --dry-run asks nobody anything.
+
   python3 collect_oslo.py                 # everything; stop and restart it as you like
   python3 collect_oslo.py --dry-run       # what is left to fetch and how long it takes
   python3 collect_oslo.py --postcodes 0880,0855 --limit 5     # a quick trial
@@ -10,8 +13,7 @@
   2. 1881 Eiendomspriser: every home listed in each street, with its latest transfer
 
 Buyers' names are dropped as each response is read. They are never stored or printed.
-Everything fetched is kept in oslo/cache/ and never fetched twice; delete that folder to
-start afresh. The result, oslo/oslo_transfers.json, has a date for each home. The
+Everything fetched is kept in oslo/cache/ and never fetched twice. The result, oslo/oslo_transfers.json, has a date for each home. The
 whole oslo/ folder is gitignored and is for private use.
 """
 
@@ -464,7 +466,7 @@ class Collection:
                          f"gave: {', '.join(f'{name} ({missing})' for name, missing in list(capped.items())[:20])}")
         if days and (date.fromisoformat(days[-1]) - date.fromisoformat(days[0])).days > 60:
             lines.append(f"WARNING: streets were fetched from {days[0]} to {days[-1]}; the oldest miss "
-                         "newer transfers. Delete oslo/cache/streets to fetch them again")
+                         "newer transfers")
         return lines
 
     def run(self):
