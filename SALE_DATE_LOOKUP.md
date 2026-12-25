@@ -41,6 +41,10 @@ To check a property manually:
 Source: 1881, fed from the public registers. Note: does **not** cover
 *aksjeleiligheter*, or *borettslag* sales before 2006.
 
+A search gives at most 500 homes, and more can be had by period; `collect_oslo.py` does so. See
+`API_SCHEMA.md`, section 6. Flats in co-operatives have a `ShareNumber` and often share one gnr/bnr, so
+`latest_transfers()`, which goes by gnr/bnr, keeps only the newest sale in the whole co-operative.
+
 ---
 
 ## Route B — Kartverket Eiendomsregisteret (authoritative, BankID login)

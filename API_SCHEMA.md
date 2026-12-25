@@ -152,6 +152,34 @@ project stores `SortableDate[:10]` as `tinglysingsdato` and `To` as
 ambiguously onto one gnr/bnr. The field is not treated as proof of the current
 owner. The paid exact price is not collected.
 
+### What the search does (seen 2026-12-25)
+
+- One record per home, with the home's **latest** transfer. `BuildingId` identifies the home. Without a
+  property number (`Gnr` 0) it is unique only within the street.
+- An answer holds at most **500** homes, those with the newest transfers. `TotalCount` says how many there
+  are.
+- `fromDate`/`toDate` are `DD.MM.YYYY` and work only as a pair. The last day is **left out**. Within a period
+  each home shows its latest transfer, and its number of transfers, in that period. So to reach every home,
+  ask again for the time up to the oldest date so far, and keep each home's first appearance.
+
+| field | meaning |
+|---|---|
+| `Gnr`, `Bnr`, `Fnr`, `Snr` | the property; `Snr` is the section |
+| `ShareNumber` | share in a housing co-operative (borettslag): the flat is a home of its own |
+| `PropertyType` | `Blokkleilighet`, `Frittliggende bolig`, `Rekkehus/kjede`, `Tomannsbolig`, `Annen bygning.`, `Ubebygget`, `Uoppgitt` |
+| `Type` | use: `Bolig`, `Fritidseiendom`, `Forretning/kontor`, `Annen anv. av grunn`, `Uoppgitt` … |
+| `SaleType` | `Fritt salg`, `Skifteoppgjør`, `Gave`, `Uskiftebevilling`, `Annen omsetningstype`, `Uoppgitt` … |
+| `PartOf` | the transfer was of a part, such as half |
+| `SalesCount` | number of transfers known |
+| `Address`, `PostCode`, `Coordinate` | `Coordinate` has `Lat` and `Lon` |
+
+`PropertyType` and `Type` come from the form filled in at the transfer, not from the building. Before 1992
+nothing was filled in: such homes are `Annen bygning.` / `Annen anv. av grunn`, or `Uoppgitt`. For the type
+of a home, use Kartverket's building file (section 8).
+
+Shares in co-operatives are listed only if they have changed hands since the share register began on
+1 July 2006.
+
 ---
 
 ## 7. `GET https://consumer-service-hjemla-prod.propcloud.no/public/properties/unit/{municipality}`
@@ -190,6 +218,19 @@ these ranges. Related public endpoints on the same host:
 `/public/locations/search?keyword=…&limit=50` (address autocomplete),
 `/public/properties/{unitId}/saleshistory` (dates + modelled price ranges,
 no exact prices).
+
+---
+
+## 8. Kartverket's open files
+
+Under `https://nedlasting.geonorge.no/geonorge/Basisdata/`, one zip per municipality, CC BY 4.0, no login:
+
+- `MatrikkelenAdresseLeilighetsniva/CSV/`: one line per address and dwelling (`bruksenhetId`), with gnr, bnr,
+  fnr, **section number**, position, postcode and basic statistical area (grunnkrets).
+- `MatrikkelenBygning/GML/`: every building with its type (`bygningstype`, codes as in section 3) and the
+  `bruksenhetId` of each unit in it.
+
+Joined on `bruksenhetId` they tell what kind of building every home in Oslo is in.
 
 ---
 

@@ -1,6 +1,6 @@
 #!/bin/bash
-# Collects all of Oslo in one go: a trial, a check against the known dates, every street,
-# then building types. Stop it with Ctrl-C and start it again as you like: it goes on where it was.
+# Collects all of Oslo in one go: a trial, a check against the known dates, then every street.
+# Stop it with Ctrl-C and start it again as you like: it goes on where it was.
 #   bash run_oslo.sh [houses.json]
 set -o pipefail
 cd "$(dirname "$0")" || exit 1
@@ -18,6 +18,4 @@ if [ ! -f oslo/trial_ok ]; then
   touch oslo/trial_ok
 fi
 run python3 collect_oslo.py || fail "not every street is in; run this again to go on"
-echo "== TRANSFERS DONE" | tee -a "$log"
-run python3 collect_oslo.py --types || fail "building types are not complete; run this again to go on"
 echo "== ALL DONE" | tee -a "$log"

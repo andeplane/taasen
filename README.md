@@ -120,30 +120,26 @@ Full field-by-field schema in `API_SCHEMA.md`.
 
 ## All of Oslo
 
-`collect_oslo.py` finds every address in Oslo and the latest transfer date of every property and section.
-It needs only Python. It keeps no names, and leaves the `houses.*` files alone.
+`collect_oslo.py` finds every dwelling in Oslo and the latest registered transfer of each home, flats in
+housing co-operatives included. It needs only Python. It keeps no names, and leaves the `houses.*` files
+alone.
 
 ```bash
-python3 collect_oslo.py --postcodes 0880,0855 --limit 5   # a trial, about ten requests
-python3 collect_oslo.py                                   # everything
-python3 collect_oslo.py --types                           # then building types, if wanted
+bash run_oslo.sh                                          # all of it: a trial, a check, then every street
+python3 collect_oslo.py --postcodes 0880,0855 --limit 5   # only a trial
 python3 collect_oslo.py --dry-run                         # what is left, and how long it takes
 ```
 
-It makes one request at a time. Oslo's 1,299 possible postcodes at two a second take 11 minutes, and
-about 2,500 streets at one a second take 42, so allow an hour. `--types` makes two requests per undivided
-property with one address: 2 h 47 min for every 10,000 of them. Without it houses count but have no type,
-and a shop or small co-op block with one address may be counted as a home.
+- **Dwellings, sections and building types** come from two open files at Kartverket, 44 MB together.
+- **Transfers** come from 1881, one request at a time and one a second. The 2,534 streets take about 2,900
+  requests, so allow an hour.
 
 Stop it whenever you like; the same command goes on where it was. If a service refuses three times in a
-row, it stops and says so. If 1881 seems to cut off a long answer, it asks again for shorter periods, and
-leaves the street out with a warning if that does not help.
-
-Or everything in one go, with a trial that is checked against the known dates first, then all streets, then
-building types: `bash run_oslo.sh`. It keeps a Mac awake and logs to `oslo/run.log`.
+row, it stops and says so.
 
 Everything lands in `oslo/`, which is gitignored: the cache, and `oslo_transfers.json`, which has a date
-for each property and is for private use. To build the page's data from it, in `andeplane.github.io`:
+for each home and is for private use. Its `meta.columns` names the columns. To build the page's data from
+it, in `andeplane.github.io`:
 
 ```bash
 cd demos/oslo-stability
@@ -151,8 +147,8 @@ python3 tools/build_data.py ~/path/to/taasen/oslo/oslo_transfers.json
 python3 tools/check_data.py ~/path/to/taasen/oslo/oslo_transfers.json
 ```
 
-So far it has only been run against invented answers (`python3 -m unittest test_collect_oslo`), not
-against the live services. Start with the trial.
+Tests, without the network: `python3 -m unittest test_collect_oslo test_check_trial`. How 1881's search
+behaves is in `API_SCHEMA.md`, section 6.
 
 ## Data sources (all open, no login)
 

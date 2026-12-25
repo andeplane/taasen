@@ -1,14 +1,14 @@
-"""Tests for collect_oslo.py. Nothing here touches the network: a small stand-in answers in the
-shapes API_SCHEMA.md describes, with invented values. Run: python3 -m unittest test_collect_oslo"""
+"""Tests for collect_oslo.py. Nothing here touches the network: a small stand-in answers as the
+live services did on 2026-12-25, with invented values. Run: python3 -m unittest test_collect_oslo"""
 
 import contextlib
 import io
 import json
-import re
 import tempfile
 import unittest
 import urllib.error
 import urllib.parse
+import zipfile
 from datetime import datetime
 from pathlib import Path
 from unittest import mock
@@ -17,30 +17,55 @@ import collect_oslo as c
 import fetch_house
 
 NAME = "Kari Oppdiktet"
+COLUMNS = ("kommunenummer;adressetype;adressenavn;nummer;bokstav;gardsnummer;bruksnummer;festenummer;"
+           "seksjonsnummer;bruksenhetId;bruksenhetsnummerTekst;Nord;Øst;postnummer").split(";")
 
 
-def address(street, nr, post, gnr, bnr, fnr=0, units=("H0101",), lon=10.75, lat=59.95):
-    return {"adressetekst": f"{street} {nr}", "adressenavn": street, "nummer": nr, "bokstav": "",
-            "gardsnummer": gnr, "bruksnummer": bnr, "festenummer": fnr, "undernummer": None,
-            "postnummer": post, "poststed": "OSLO", "kommunenummer": "0301",
-            "bruksenhetsnummer": list(units),
-            "representasjonspunkt": {"epsg": "EPSG:4258", "lat": lat, "lon": lon}}
+def unit(street, nr, post, gnr, bnr, snr="", number=None, letter="", kind="vegadresse"):
+    """A line of Kartverket's address file. number is the id of the unit."""
+    return dict(zip(COLUMNS, ("0301", kind, street, nr, letter, gnr, bnr, "", snr, number or "", "H0101",
+                              59.95, 10.75, post)))
 
 
-def sale(gnr, bnr, day, snr=0, fnr=0):
-    return {"Gnr": gnr, "Bnr": bnr, "Fnr": fnr, "Snr": snr, "To": NAME, "From": NAME,
+def zipped(name, text):
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w") as archive:
+        archive.writestr("folder/" + name, text)
+    return out.getvalue()
+
+
+def address_file(lines):
+    rows = [COLUMNS] + [[line[column] for column in COLUMNS] for line in lines]
+    return zipped("a.csv", "\ufeff" + "\r\n".join(";".join(map(str, row)) for row in rows))
+
+
+def building_file(buildings):
+    """buildings: [(type code, [unit ids])]"""
+    space = 'xmlns:app="http://skjema.geonorge.no/x" xmlns:gml="http://www.opengis.net/gml/3.2"'
+    members = "".join(
+        "<gml:featureMember><app:Bygning>" + "".join(
+            f"<app:bruksenhet><app:Bruksenhet><app:bruksenhetId>{number}</app:bruksenhetId></app:Bruksenhet>"
+            "</app:bruksenhet>" for number in numbers)
+        + f"<app:bygningstype>{code}</app:bygningstype></app:Bygning></gml:featureMember>"
+        for code, numbers in buildings)
+    return zipped("b.gml", f"<gml:FeatureCollection {space}>{members}</gml:FeatureCollection>")
+
+
+def sale(address, gnr, bnr, day, snr=0, share="", kind="Blokkleilighet", post="0880"):
+    """A record as 1881 sends it, names and all."""
+    return {"BuildingId": f"0301{gnr:04d}{bnr:04d}0000{snr:04d}{int(share or 0):05d}", "Gnr": gnr, "Bnr": bnr,
+            "Fnr": 0, "Snr": snr, "ShareNumber": share or None, "To": NAME, "From": NAME,
+            "PropertyType": kind, "Type": "Bolig", "SaleType": "Fritt salg", "PartOf": False, "SalesCount": 2,
+            "Address": address, "PostCode": post, "Coordinate": {"Lat": 59.95, "Lon": 10.75},
             "SoldDate": f"{day[8:]}.{day[5:7]}.{day[:4]}", "SortableDate": f"{day}T00:00:00"}
 
 
 class Web:
-    """Answers as the three services are described to, and keeps a log of the requests."""
+    """Answers as the services do, and keeps a log of the requests."""
 
-    def __init__(self, addresses=(), sales=None, cap=None, date_format="%d.%m.%Y"):
-        self.addresses, self.sales, self.cap, self.date_format = list(addresses), sales or {}, cap, date_format
-        self.extra = {}  # more top-level fields in 1881's answer
+    def __init__(self, units=(), buildings=(), sales=None, cap=500):
+        self.units, self.buildings, self.sales, self.cap = list(units), list(buildings), sales or {}, cap
         self.log, self.script, self.slept, self.now = [], [], [], 0.0
-        self.obey_dates = True
-        self.buildings = {}
 
     def client(self):
         return c.Client(self.open, self.sleep, lambda: self.now, say=lambda _: None)
@@ -53,48 +78,28 @@ class Web:
         url = urllib.parse.urlsplit(request.full_url)
         query = {k: v[0] for k, v in urllib.parse.parse_qs(url.query, keep_blank_values=True).items()}
         self.log.append((self.now, url.netloc, url.path, query))
-        if self.script:
-            step = self.script.pop(0)
-            if isinstance(step, Exception):
-                raise step
-            if step is not None:
-                return contextlib.closing(io.BytesIO(step))
-        if url.netloc == "ws.geonorge.no":
-            answer = self.geonorge(query)
-        elif url.netloc == "www.eiendomspriser.no":
-            answer = self.search(query)
+        step = self.script.pop(0) if self.script else None
+        if isinstance(step, Exception):
+            raise step
+        if step is not None:
+            body = step
+        elif url.netloc == "nedlasting.geonorge.no":
+            body = building_file(self.buildings) if "Bygning" in url.path else address_file(self.units)
         else:
-            answer = self.register(url.path, request.full_url)
-        return contextlib.closing(io.BytesIO(json.dumps(answer).encode()))
-
-    def geonorge(self, query):
-        hits = [a for a in self.addresses if a["postnummer"] == query["postnummer"]]
-        size, page = int(query["treffPerSide"]), int(query["side"])
-        return {"metadata": {"totaltAntallTreff": len(hits)}, "adresser": hits[page * size:(page + 1) * size]}
+            body = json.dumps(self.search(query)).encode()
+        return contextlib.closing(io.BytesIO(body))
 
     def search(self, query):
+        """The newest 500 of the homes; the last day of a period is left out."""
         rows = self.sales.get(query["query"].removesuffix(", Oslo"), [])
-        if self.obey_dates:
-            for name, keep in (("fromDate", lambda d, limit: d >= limit), ("toDate", lambda d, limit: d <= limit)):
-                if query[name]:
-                    try:
-                        limit = datetime.strptime(query[name], self.date_format).date().isoformat()
-                    except ValueError:
-                        continue
-                    rows = [r for r in rows if r["SortableDate"] and keep(r["SortableDate"][:10], limit)]
-        rows = sorted(rows, key=lambda r: r["SortableDate"] or "", reverse=True)
-        extra = {k: v(rows) if callable(v) else v for k, v in self.extra.items()}
-        return {"Properties": rows[:self.cap], **extra}
-
-    def register(self, path, url):
-        match = re.search(r"/matrikkelenhet/0301/(\d+)/(\d+)$", path)
-        if match:
-            key = int(match[1]), int(match[2])
-            if key not in self.buildings:
-                raise http_error(404)
-            return {"matrikkelenhetId": key[0] * 1000 + key[1], "isSeksjonert": False}
-        number = int(path.rsplit("/", 1)[1])
-        return [{"type": kind} for kind in self.buildings[number // 1000, number % 1000]]
+        if query["fromDate"] and query["toDate"]:
+            first, last = (datetime.strptime(query[name], "%d.%m.%Y").date().isoformat()
+                           for name in ("fromDate", "toDate"))
+            rows = [r for r in rows if first <= r["SortableDate"][:10] < last]
+        newest = {}
+        for row in sorted(rows, key=lambda r: r["SortableDate"] or "", reverse=True):
+            newest.setdefault(row["BuildingId"], row)
+        return {"Properties": list(newest.values())[:self.cap], "TotalCount": len(newest)}
 
 
 def http_error(code, retry_after=None):
@@ -124,60 +129,64 @@ class Case(unittest.TestCase):
         return json.loads((self.folder / "oslo_transfers.json").read_text(encoding="utf-8"))
 
     def town(self):
-        return Web([address("Agata", 1, "0880", 1, 1), address("Agata", 3, "0880", 1, 2, units=["H0101"] * 9),
-                    address("Bgata", 2, "0881", 2, 1), address("Cgata", 5, "0881", 3, 1)],
-                   {"Agata": [sale(1, 1, "2010-05-01"), sale(1, 1, "1999-01-01"), sale(1, 2, "2020-01-02", snr=1),
-                              sale(1, 2, "2021-01-02", snr=2), sale(77, 7, "2022-02-02")],
-                    "Bgata": [sale(2, 1, "2015-06-07"), {**sale(0, 0, "2015-01-01"), "Gnr": None}],
-                    "Cgata": [{**sale(3, 1, "2001-01-01"), "SortableDate": None}]})
+        return Web(
+            [unit("Agata", 1, "0880", 1, 1, number=11), unit("Agata", 3, "0880", 1, 2, snr=1, number=12),
+             unit("Agata", 3, "0880", 1, 2, snr=2, number=13), unit("Agata", 3, "0880", 1, 2, snr=2, number=13),
+             unit("Bgata", 2, "0881", 2, 1, number=14, letter="B"), unit("Bgata", 2, "0881", 2, 1, number=15, letter="B"),
+             unit("Cgata", 5, "0881", 3, 1), unit("", "", "0881", 9, 9, number=16, kind="matrikkeladresse")],
+            [(111, [11]), (142, [12, 13]), (143, [14, 15, 16])],
+            {"Agata": [sale("Agata 1", 1, 1, "2010-05-01", kind="Frittliggende bolig"), sale("Agata 1", 1, 1, "1999-01-01"),
+                       sale("Agata 3", 1, 2, "2020-01-02", snr=1), sale("Agata 3", 1, 2, "2021-01-02", snr=2)],
+             "Bgata": [sale("Bgata 2 B", 2, 1, "2015-06-07", share="17"), sale("Bgata 2 b", 0, 0, "2015-06-08", share="18")],
+             "Cgata": [{**sale("Cgata 5", 3, 1, "2001-01-01"), "SortableDate": None}]})
 
 
 class WholeRun(Case):
     def test_result(self):
-        status, text = self.run_it(self.town(), "--postcodes", "0880-0881")
+        status, text = self.run_it(self.town())
         self.assertEqual(status, 0, text)
         data = self.result()
-        self.assertEqual(data["streets"], ["Agata", "Bgata", "Cgata"])
-        self.assertEqual(data["searched"], [0, 1, 2])
-        self.assertEqual(data["addresses"][1], [0, "3", "0880", 1, 2, 0, 10.75, 59.95, 9])
-        self.assertEqual(data["transfers"], [[1, 1, 0, 0, "2010-05-01", [0]], [1, 2, 0, 1, "2020-01-02", [0]],
-                                             [1, 2, 0, 2, "2021-01-02", [0]], [2, 1, 0, 0, "2015-06-07", [1]]])
-        counts = data["meta"]["counts"]
-        self.assertEqual((counts["records_outside_the_street"], counts["records_without_property_number"],
-                          counts["records_without_date"]), (1, 1, 1))
-        self.assertEqual(data["meta"]["scope"], "3 streets")  # not all postcodes
+        self.assertEqual((data["streets"], data["searched"]), (["Agata", "Bgata", "Cgata"], [0, 1, 2]))
+        self.assertEqual(data["addresses"], [[0, "1", "0880", 10.75, 59.95], [0, "3", "0880", 10.75, 59.95],
+                                             [1, "2B", "0881", 10.75, 59.95], [2, "5", "0881", 10.75, 59.95]])
+        self.assertEqual(data["units"], [[0, 1, 1, 0, 0, 111, 1], [1, 1, 2, 0, 1, 142, 1], [1, 1, 2, 0, 2, 142, 1],
+                                         [2, 2, 1, 0, 0, 143, 2]])
+        self.assertEqual(sorted(home[:8] for home in data["homes"]), [
+            [0, 0, 1, 1, 0, 0, "", "2010-05-01"], [0, 1, 1, 2, 0, 1, "", "2020-01-02"],
+            [0, 1, 1, 2, 0, 2, "", "2021-01-02"], [1, 2, 0, 0, 0, 0, "18", "2015-06-08"],
+            [1, 2, 2, 1, 0, 0, "17", "2015-06-07"]])
+        self.assertEqual(data["homes"][0][8:], ["Frittliggende bolig", "Bolig", "Fritt salg", 0, 2])
+        self.assertEqual(data["meta"]["scope"], "all Oslo")
 
     def test_no_name_is_stored_or_printed(self):
-        _, text = self.run_it(self.town(), "--postcodes", "0880-0881")
-        files = [path for path in self.folder.rglob("*") if path.is_file()]
-        self.assertEqual(len(files), 6)
+        _, text = self.run_it(self.town())
+        files = [path for path in self.folder.rglob("*.json")]
+        self.assertEqual(len(files), 4)
         for content in [text, *(path.read_text(encoding="utf-8") for path in files)]:
             self.assertNotIn("Oppdiktet", content)
             self.assertNotIn('"To"', content)
 
-    def test_all_postcodes_make_it_all_oslo(self):
-        web = self.town()
-        status, _ = self.run_it(web)
-        self.assertEqual((status, self.result()["meta"]["scope"]), (0, "all Oslo"))
-        self.assertEqual(len(web.log), 1299 + 3)
-
     def test_nothing_is_fetched_twice(self):
-        self.run_it(self.town(), "--postcodes", "0880-0881", "--limit", "1")
+        self.run_it(self.town(), "--limit", "1")
         first = self.result()
         self.assertEqual((first["searched"], first["meta"]["scope"]), ([0], "1 streets"))
         web = self.town()
-        self.run_it(web, "--postcodes", "0880-0881")
+        self.run_it(web)
         self.assertEqual([entry[3]["query"] for entry in web.log], ["Bgata, Oslo", "Cgata, Oslo"])
         web, before = self.town(), (self.folder / "oslo_transfers.json").read_bytes()
-        self.run_it(web, "--postcodes", "0880-0881")
+        self.run_it(web)
         self.assertEqual(web.log, [])
         self.assertEqual((self.folder / "oslo_transfers.json").read_bytes(), before)
+
+    def test_a_trial_searches_the_streets_of_its_postcodes(self):
+        self.run_it(self.town(), "--postcodes", "0881", "--limit", "1")
+        self.assertEqual(self.result()["searched"], [1])
 
     def test_dry_run_asks_nothing_and_writes_nothing(self):
         web = self.town()
         status, text = self.run_it(web, "--dry-run")
         self.assertEqual((status, web.log, self.folder.exists()), (0, [], False))
-        self.assertIn("1299 of 1299", text)
+        self.assertIn("not in yet", text)
 
     def test_the_request_is_the_one_fetch_house_makes(self):
         asked = []
@@ -194,146 +203,88 @@ class WholeRun(Case):
 
     def test_one_request_per_second(self):
         web = self.town()
-        self.run_it(web, "--postcodes", "0880-0881")
-        times = [entry[0] for entry in web.log]
-        self.assertEqual(times, [0, 0.5, 1.5, 2.5, 3.5])
+        self.run_it(web)
+        self.assertEqual([entry[0] for entry in web.log], [0, 1, 2, 3, 4])
 
-    def test_types(self):
-        web = Web([address("Agata", n, "0880", 1, n) for n in range(1, 6)] + [address("Agata", 9, "0880", 1, 9, units=["H"] * 3)],
-                  {"Agata": [sale(1, n, "2010-05-01") for n in (1, 2, 3, 4, 9)] + [sale(1, 4, "2011-01-01", snr=1)]})
-        web.buildings = {(1, 1): ["111 - Enebolig", "181 - Garasje"], (1, 2): ["124 - Våningshus, tomannsb."]}
-        status, text = self.run_it(web, "--postcodes", "0880", "--types")
-        self.assertEqual(status, 0, text)
-        # 4 is divided, 5 has no transfer, 9 has three dwellings; 3 is unknown to the register.
-        self.assertEqual(self.result()["types"], {"1/1/0": {"type": "Enebolig", "sectioned": False},
-                                                  "1/2/0": {"type": "Tomannsbolig", "sectioned": False}})
-        with (self.folder / "cache" / "types.jsonl").open("a", encoding="utf-8") as out:
-            out.write('{"key": [1,')  # as when the machine went down
-        web.log.clear()
-        self.run_it(web, "--postcodes", "0880", "--types")
-        self.assertEqual(web.log, [])
+    def test_a_home_listed_in_two_streets_counts_once(self):
+        web = self.town()
+        web.sales["Bgata"].append(web.sales["Agata"][0])
+        self.run_it(web)
+        self.assertEqual(len(self.result()["homes"]), 5)
 
+    def test_a_file_in_another_shape_stops_the_run(self):
+        web = self.town()
+        web.script = [zipped("a.csv", "gate;nummer\r\nAgata;1")]
+        with self.assertRaisesRegex(c.Stopped, "lacks"):
+            c.read_dwellings(self.file(web.script[0]), {})
 
-class Addresses(Case):
-    def test_paging(self):
-        web = Web([address("Agata", n, "0880", 1, n) for n in range(1, 2501)])
-        rows = c.fetch_postcode(web.client(), "0880", 0)["rows"]
-        self.assertEqual((len(rows), [entry[3]["side"] for entry in web.log]), (2500, ["0", "1", "2"]))
-        self.assertEqual([row[1] for row in rows[:3]], ["1", "2", "3"])
+    def file(self, body):
+        path = self.folder.parent / "x.zip"
+        path.write_bytes(body)
+        return path
 
-    def fails(self, web, words):
-        with self.assertRaisesRegex(c.Stopped, words):
-            c.fetch_postcode(web.client(), "0880", 0)
-
-    def test_truncation_stops_the_run(self):
-        many = {"metadata": {"totaltAntallTreff": 10000}, "adresser": []}
-        short = {"metadata": {"totaltAntallTreff": 3}, "adresser": [address("Agata", 1, "0880", 1, 1)]}
-        none = {"metadata": {"totaltAntallTreff": 3}, "adresser": []}
-        for script, words in (([many], "limit of 10000"), ([short, none], "announced 3 addresses but sent 1"),
-                              ([{"adresser": []}], "no total")):
-            web = Web()
-            web.script = [json.dumps(step).encode() for step in script]
-            self.fails(web, words)
-
-    def test_an_ignored_filter_stops_the_run(self):
-        web = Web()
-        web.script = [json.dumps({"metadata": {"totaltAntallTreff": 1},
-                                  "adresser": [address("Agata", 1, "0999", 1, 1)]}).encode()]
-        self.fails(web, "filter was ignored")
-
-    def test_addresses_without_a_street_are_skipped(self):
-        web = Web([address("Agata", 1, "0880", 1, 1), address("", None, "0880", 1, 2)])
-        result = c.fetch_postcode(web.client(), "0880", 0)
-        self.assertEqual((len(result["rows"]), result["skipped"]), (1, 1))
+    def test_addresses_are_matched_without_regard_to_spelling(self):
+        self.assertEqual(c.plain("7.Juni Plassen 1 B"), c.plain("7. juni-plassen 1B"))
+        self.assertNotEqual(c.plain("Åsveien 1"), c.plain("Asveien 1"))
 
 
-class Caps(Case):
-    def street(self, web, caps=(), **options):
-        return c.fetch_street(web.client(), "Agata", 0, caps, today="2026-12-01", **options)
+class Paging(Case):
+    def street(self, web):
+        return c.fetch_street(web.client(), "Agata", 0, today="2026-12-01")
 
-    def sales(self, count):
-        return {"Agata": [sale(1, n + 1, day) for n, day in enumerate(days(count))]}
-
-    def test_a_round_cap_is_found_and_filled(self):
-        for form in c.DATE_FORMATS:
-            result = self.street(Web(sales=self.sales(330), cap=100, date_format=form))
-            self.assertEqual((result["status"], result["count"], len(result["rows"])), ("split", 100, 330))
-
-    def test_a_round_number_by_chance(self):
-        web = Web(sales=self.sales(100))
+    def test_more_homes_than_one_answer_holds(self):
+        web = Web(sales={"Agata": [sale("Agata 1", 1, n + 1, day) for n, day in enumerate(days(330))]}, cap=100)
         result = self.street(web)
-        self.assertEqual((result["status"], len(result["rows"]), len(web.log)), ("whole", 100, 3))
+        self.assertEqual((result["status"], result["count"], len(result["rows"]), result["pages"]), ("whole", 330, 330, 4))
 
-    def test_a_total_larger_than_the_rows(self):
-        web = Web(sales=self.sales(60), cap=17)
-        web.extra = {"TotalCount": len}
-        result = self.street(web)
-        self.assertEqual((result["status"], len(result["rows"]), result["odd_total"]), ("split", 60, False))
+    def test_the_latest_transfer_counts_not_the_latest_in_an_older_period(self):
+        sales = [sale("Agata 1", 1, n + 1, day) for n, day in enumerate(days(30, 2010))]
+        sales += [sale("Agata 1", 1, n + 1, day) for n, day in enumerate(days(30, 1990))]
+        rows = self.street(Web(sales={"Agata": sales}, cap=10))["rows"]
+        self.assertEqual((len(rows), min(row[4] for row in rows)), (30, "2010-01-01"))
 
-    def test_a_number_that_is_no_total(self):
-        web = Web(sales=self.sales(13))
-        web.extra = {"MaxHits": 5000}
-        result = self.street(web)
-        self.assertEqual((result["status"], len(result["rows"]), result["odd_total"]), ("whole", 13, True))
-        web.log.clear()
-        self.assertEqual(self.street(web, trust_total=False)["status"], "whole")
-        self.assertEqual(len(web.log), 1)
-
-    def test_a_cap_that_cannot_be_split_is_reported_and_left_out(self):
-        web = Web([address("Agata", n, "0880", 1, n) for n in range(1, 331)]
-                  + [address("Bgata", 1, "0880", 2, 1)], {**self.sales(330), "Bgata": [sale(2, 1, "2001-01-01")]}, cap=100)
-        web.obey_dates = False
-        status, text = self.run_it(web, "--postcodes", "0880")
+    def test_too_many_on_one_day_are_reported_and_the_street_left_out(self):
+        web = self.town()
+        web.cap = 10
+        web.sales["Agata"] = [sale("Agata 1", 1, n, "2020-01-01") for n in range(1, 16)]
+        status, text = self.run_it(web)
         self.assertEqual(status, 0)
-        self.assertRegex(text, "WARNING: 1 streets left out.*Agata")
+        self.assertRegex(text, r"WARNING: 1 streets left out.*Agata \(5\)")
         data = self.result()
-        self.assertEqual((data["searched"], data["meta"]["capped_streets"]), ([1], ["Agata"]))
-        self.assertEqual(data["meta"]["scope"], "1 streets")
+        self.assertEqual((data["searched"], data["meta"]["scope"]), ([1, 2], "2 streets"))
 
-    def test_many_records_on_one_day_do_not_loop(self):
-        web = Web(sales={"Agata": [sale(1, n, "2020-01-01") for n in range(1, 140)]}, cap=100)
-        self.assertEqual(self.street(web)["status"], "capped")
-        self.assertLess(len(web.log), 20)
-
-    def test_an_odd_cap_shows_as_a_shared_maximum(self):
-        streets = ["Agata", "Bgata", "Cgata", "Dgata"]
-        sizes = dict(zip(streets, (90, 80, 70, 12)))
-        web = Web([address(s, n + 1, "0880", g, n + 1) for g, s in enumerate(streets) for n in range(sizes[s])],
-                  {s: [sale(g, n + 1, day) for n, day in enumerate(days(sizes[s]))] for g, s in enumerate(streets)},
-                  cap=37)
-        status, text = self.run_it(web, "--postcodes", "0880")
-        self.assertEqual(status, 0, text)
-        self.assertIn("3 streets have the same number of records", text)
-        self.assertEqual(len(self.result()["transfers"]), 90 + 80 + 70 + 12)
-        web.log.clear()
-        self.run_it(web, "--postcodes", "0880")
-        self.assertEqual(web.log, [])
+    def test_an_ignored_period_stops_the_run(self):
+        web = Web(sales={"Agata": [sale("Agata 1", 1, n + 1, day) for n, day in enumerate(days(30))]}, cap=10)
+        answer = json.dumps(web.search({"query": "Agata, Oslo", "fromDate": "", "toDate": ""})).encode()
+        web.script = [answer, answer]
+        with self.assertRaisesRegex(c.Stopped, "ignored the period"):
+            self.street(web)
 
 
 class Refusals(Case):
     def test_retry_after_is_obeyed(self):
         web = self.town()
         web.script = [None, None, http_error(429, "77"), None]
-        status, _ = self.run_it(web, "--postcodes", "0880-0881")
+        status, _ = self.run_it(web)
         self.assertEqual(status, 0)
         self.assertIn(77, web.slept)
 
     def test_repeated_refusals_stop_the_run_and_the_next_goes_on(self):
         web = self.town()
         web.script = [None, None, None] + [http_error(403)] * 9
-        status, text = self.run_it(web, "--postcodes", "0880-0881")
+        status, text = self.run_it(web)
         self.assertEqual(status, 2)
         self.assertRegex(text, "eiendomspriser.no refused 3 times in a row .last: HTTP 403")
         self.assertEqual(len(web.log), 6)  # three answers, three refusals, no more
         self.assertEqual(self.result()["searched"], [0])
         web = self.town()
-        status, _ = self.run_it(web, "--postcodes", "0880-0881")
+        status, _ = self.run_it(web)
         self.assertEqual((status, len(web.log)), (0, 2))
 
     def test_a_long_wait_ends_the_run(self):
         web = self.town()
         web.script = [None, None, http_error(429, "7200")]
-        status, text = self.run_it(web, "--postcodes", "0880-0881")
+        status, text = self.run_it(web)
         self.assertEqual(status, 2)
         self.assertIn("wait 120 minutes", text)
         self.assertNotIn(7200, web.slept)
@@ -341,35 +292,36 @@ class Refusals(Case):
     def test_a_page_instead_of_data_is_a_refusal(self):
         web = self.town()
         web.script = [None, None] + [b"<html>Are you a robot?</html>"] * 9
-        status, text = self.run_it(web, "--postcodes", "0880-0881")
+        status, text = self.run_it(web)
         self.assertEqual((status, len(web.log)), (2, 5))
         self.assertIn("a page instead of data", text)
 
     def test_a_passing_error_is_retried(self):
         web = self.town()
         web.script = [None, None, http_error(500), urllib.error.URLError("reset"), TimeoutError()]
-        status, _ = self.run_it(web, "--postcodes", "0880-0881")
+        status, _ = self.run_it(web)
         self.assertEqual((status, len(self.result()["searched"])), (0, 3))
 
     def test_a_street_that_fails_is_named_and_retried_next_time(self):
         web = self.town()
         web.script = [None, None] + [http_error(500)] * c.MAX_ATTEMPTS
-        status, text = self.run_it(web, "--postcodes", "0880-0881")
+        status, text = self.run_it(web)
         self.assertEqual((status, self.result()["searched"]), (1, [1, 2]))
         self.assertIn("run again to retry: Agata", text)
-        self.assertEqual(self.run_it(self.town(), "--postcodes", "0880-0881")[0], 0)
+        self.assertEqual(self.run_it(self.town())[0], 0)
 
     def test_a_changed_format_is_not_taken_for_no_transfers(self):
         web = self.town()
-        web.script = [None, None, b'{"properties": []}']
-        status, text = self.run_it(web, "--postcodes", "0880-0881")
-        self.assertEqual(status, 2)
-        self.assertIn("no Properties list", text)
+        for answer, words in ((b'{"properties": []}', "no Properties list"), (b'{"Properties": []}', "no TotalCount")):
+            web.script = [answer] if web.log else [None, None, answer]
+            status, text = self.run_it(web)
+            self.assertEqual(status, 2)
+            self.assertIn(words, text)
 
     def test_only_empty_answers_stop_the_run(self):
-        web = Web([address(f"Gate {n:03d}", 1, "0880", n + 1, 1) for n in range(60)])
-        status, text = self.run_it(web, "--postcodes", "0880")
-        self.assertEqual((status, len(web.log)), (2, 1 + c.EMPTY_STREETS_ALARM))
+        web = Web([unit(f"Gate {n:03d}", 1, "0880", n + 1, 1) for n in range(60)])
+        status, text = self.run_it(web)
+        self.assertEqual((status, len(web.log)), (2, 2 + c.EMPTY_STREETS_ALARM))
         self.assertEqual(list((self.folder / "cache" / "streets").iterdir()), [])
 
     def test_retry_after_forms(self):

@@ -18,9 +18,8 @@ SAME = 0.80   # share that must have the very same date
 
 def compare(result, houses):
     searched = {result["streets"][index] for index in result["searched"]}
-    # A trial has the addresses of a few postcodes only; a long street goes on outside them.
-    here = {tuple(address[3:5]) for address in result["addresses"]}
-    dated = {tuple(row[:2]): row[4] for row in result["transfers"] if row[2] == row[3] == 0}
+    dated = {(gnr, bnr): day for _, _, gnr, bnr, fnr, snr, share, day, *_ in result["homes"]
+             if fnr == snr == 0 and not share}
     street_of = {}
     for node in houses["nodes"]:
         if node["type"] == "Address":
@@ -29,8 +28,7 @@ def compare(result, houses):
             if edge["rel"] == "LOCATED_ON" and street_of.get(edge["from"]) in searched}
     known = {(node["gnr"], node["bnr"]): node["tinglysingsdato"] for node in houses["nodes"]
              if node["type"] == "Property" and node["id"] in keys and node["tinglysingsdato"]
-             and not node["seksjonert"] and node["antall_adresser"] == 1
-             and (node["gnr"], node["bnr"]) in here}
+             and not node["seksjonert"] and node["antall_adresser"] == 1}
     same = sum(dated.get(key) == day for key, day in known.items())
     later = sum(dated.get(key, "") > day for key, day in known.items())
     missing = sum(key not in dated for key in known)

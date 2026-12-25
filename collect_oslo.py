@@ -1,25 +1,25 @@
 #!/usr/bin/env python3
-"""Collect the latest registered transfer date of every home in Oslo.
+"""Collect the latest registered transfer of every home in Oslo, and every dwelling there is.
 
   python3 collect_oslo.py                 # everything; stop and restart it as you like
   python3 collect_oslo.py --dry-run       # what is left to fetch and how long it takes
   python3 collect_oslo.py --postcodes 0880,0855 --limit 5     # a quick trial
-  python3 collect_oslo.py --types         # also building types (many more requests)
 
-The all-Oslo version of fetch_house.py and sync_dataset.py, with the same sources:
-  1. Geonorge: every address in Oslo, postcode by postcode
-  2. 1881 Eiendomspriser: the transfers of each street
-  3. Eiendomsregisteret (--types): building type of undivided one-address properties
+  1. Kartverket's two open files for Oslo: every address with its dwellings and the property
+     or section each belongs to, and every building with its type
+  2. 1881 Eiendomspriser: every home listed in each street, with its latest transfer
 
 Buyers' names are dropped as each response is read. They are never stored or printed.
 Everything fetched is kept in oslo/cache/ and never fetched twice; delete that folder to
-start afresh. The result, oslo/oslo_transfers.json, has a date for each property. The
+start afresh. The result, oslo/oslo_transfers.json, has a date for each home. The
 whole oslo/ folder is gitignored and is for private use.
 """
 
 import argparse
+import csv
 import hashlib
 import http.client
+import io
 import json
 import re
 import sys
@@ -27,30 +27,33 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from collections import Counter, defaultdict
+import zipfile
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from xml.etree import ElementTree
 
-from fetch_house import GEONORGE, KOMMUNE, REG, SALE_SEARCH, UA, _klasse
-from sync_dataset import natural_key
+from fetch_house import SALE_SEARCH, UA
 
 FOLDER = Path(__file__).resolve().parent / "oslo"
 POSTCODES = [f"{number:04d}" for number in range(1, 1300)]
-PAGE_SIZE = 1000
-GEONORGE_CAP = 10_000  # the search never returns more than this for one query
+
+# Open data, CC BY 4.0, renewed daily. https://kartkatalog.geonorge.no describes both.
+OPEN_DATA = "https://nedlasting.geonorge.no/geonorge/Basisdata"
+DWELLINGS_FILE = (f"{OPEN_DATA}/MatrikkelenAdresseLeilighetsniva/CSV/"
+                  "Basisdata_0301_Oslo_4258_MatrikkelenAdresseLeilighetsniva_CSV.zip")
+BUILDINGS_FILE = f"{OPEN_DATA}/MatrikkelenBygning/GML/Basisdata_0301_Oslo_25832_MatrikkelenBygning_GML.zip"
 
 SALE_HEADERS = {**UA, "Referer": "https://www.eiendomspriser.no/", "X-Requested-With": "XMLHttpRequest"}
-# How 1881 wants fromDate/toDate is not documented; each is tried until the answer obeys it.
-DATE_FORMATS = ("%d.%m.%Y", "%Y-%m-%d")
+FIRST_DAY = date(1800, 1, 1)
+DATE_FORMAT = "%d.%m.%Y"
 
 MAX_REFUSALS = 3  # refusals in a row before giving up
 MAX_WAIT = 900  # seconds; a longer Retry-After ends the run instead
 MAX_ATTEMPTS = 4  # tries of a request that fails for another reason
 MAX_FAILED_IN_A_ROW = 5
 EMPTY_STREETS_ALARM = 25
-ROUND = 50  # a response of 50, 100, 150 ... records is checked for a cap
-MAX_UNITS_IN_ONE_HOME = 2  # as in the page's build_data.py
 
 
 class Stopped(Exception):
@@ -69,7 +72,8 @@ class Client:
         self.last = None
         self.requests = self.refusals = 0
 
-    def get(self, url, pace, headers=UA):
+    def get(self, url, pace, headers=UA, read=json.loads):
+        """The answer as read() makes of its bytes. A ValueError from it counts as a refusal."""
         host = urllib.parse.urlsplit(url).netloc
         attempt = 0
         while True:
@@ -82,7 +86,7 @@ class Client:
                 with self.opener(urllib.request.Request(url, headers=headers), timeout=30) as response:
                     body = response.read()
                 try:
-                    data = json.loads(body)
+                    data = read(body)
                 except ValueError:
                     reason = "a page instead of data"  # as a block or a robot check would be
                 else:
@@ -154,51 +158,72 @@ def street_file(folder, street):
     return folder / "cache" / "streets" / f"{plain}-{hashlib.sha1(street.encode()).hexdigest()[:8]}.json"
 
 
-# ---------- 1. addresses ----------
+# ---------- 1. addresses, dwellings and buildings ----------
 
 
-def address_url(postcode, page):
-    return GEONORGE + "?" + urllib.parse.urlencode({
-        "postnummer": postcode, "kommunenummer": KOMMUNE, "treffPerSide": PAGE_SIZE, "side": page})
+def check_zip(body):
+    if not zipfile.is_zipfile(io.BytesIO(body)):
+        raise ValueError
+    return body
 
 
-def fetch_postcode(client, postcode, pace):
-    """All addresses of a postcode. Raises if the answer is cut short in any way."""
-    rows, page, total = [], 0, None
-    while total is None or len(rows) < total:
-        data = client.get(address_url(postcode, page), pace)
-        try:
-            total, found = int(data["metadata"]["totaltAntallTreff"]), data["adresser"]
-        except (KeyError, TypeError, ValueError):
-            raise Stopped(f"Geonorge's answer for {postcode} has no total or no addresses; "
-                          "its format may have changed.") from None
-        if total >= GEONORGE_CAP:
-            raise Stopped(f"Postcode {postcode} has {total} hits, at or over the search's limit of "
-                          f"{GEONORGE_CAP}: the rest would be missing.")
-        if not found and len(rows) < total:
-            raise Stopped(f"Postcode {postcode}: Geonorge announced {total} addresses but sent {len(rows)}.")
-        rows += found
-        page += 1
-    if len(rows) != total:
-        raise Stopped(f"Postcode {postcode}: Geonorge announced {total} addresses but sent {len(rows)}.")
-    out, skipped, seen = [], 0, set()
-    for row in rows:
-        if row.get("postnummer") != postcode or row.get("kommunenummer", KOMMUNE) != KOMMUNE:
-            raise Stopped(f"Postcode {postcode}: Geonorge sent an address outside it; the filter was ignored.")
-        point = row.get("representasjonspunkt") or {}
-        if not row.get("adressenavn") or row.get("nummer") is None or point.get("lat") is None:
-            skipped += 1  # an address without a street (matrikkeladresse) or a position
-            continue
-        units = row.get("bruksenhetsnummer")
-        parsed = (row["adressenavn"], f"{row['nummer']}{row.get('bokstav') or ''}",
-                  int(row["gardsnummer"]), int(row["bruksnummer"]), int(row.get("festenummer") or 0),
-                  int(row.get("undernummer") or 0), point["lon"], point["lat"],
-                  len([u for u in units if u]) if isinstance(units, list) else None)
-        if parsed not in seen:
-            seen.add(parsed)
-            out.append(parsed)
-    out.sort(key=lambda row: (row[0], natural_key(row[1]), row[2:6]))
-    return {"rows": out, "skipped": skipped, "repeated": total - skipped - len(out)}
+def open_only_file(path):
+    """The one file inside a zip, as a stream of bytes."""
+    archive = zipfile.ZipFile(path)
+    names = [name for name in archive.namelist() if not name.endswith("/")]
+    if len(names) != 1:
+        raise Stopped(f"{path.name} holds {len(names)} files, not one; its format may have changed.")
+    return archive.open(names[0])
+
+
+def read_buildings(path):
+    """{id of a dwelling or other unit: type code of its building}"""
+    types, units, kind = {}, [], ""
+    for _, element in ElementTree.iterparse(open_only_file(path)):
+        name = element.tag.rpartition("}")[2]
+        if name == "bruksenhetId":
+            units.append(element.text)
+        elif name == "bygningstype":
+            kind = element.text
+        elif name == "Bygning":
+            types.update(dict.fromkeys(units, int(kind or 0)))
+            units, kind = [], ""
+            element.clear()
+    return types
+
+
+def read_dwellings(path, types):
+    """Every street address in Oslo, and the units there.
+
+    addresses: [(street, number, postcode, lon, lat)]
+    units: Counter of (address index, gnr, bnr, fnr, snr, building type code). A unit is a
+    dwelling, or a shop and the like: the type of its building tells, not its number.
+    """
+    addresses, units, seen = {}, Counter(), set()
+    with open_only_file(path) as raw:
+        reader = csv.DictReader(io.TextIOWrapper(raw, encoding="utf-8-sig"), delimiter=";")
+        wanted = {"adressetype", "adressenavn", "nummer", "bokstav", "postnummer", "Nord", "Øst", "gardsnummer",
+                  "bruksnummer", "festenummer", "seksjonsnummer", "bruksenhetId"}
+        if not wanted <= set(reader.fieldnames or ()):
+            raise Stopped(f"{path.name} lacks {', '.join(sorted(wanted - set(reader.fieldnames or ())))}; "
+                          "its format may have changed.")
+        for row in reader:
+            if row["adressetype"] != "vegadresse":
+                continue  # a property without a street address
+            place = row["adressenavn"], f"{row['nummer']}{row['bokstav']}", row["postnummer"]
+            address = addresses.setdefault(place, (len(addresses), float(row["Øst"]), float(row["Nord"])))[0]
+            unit = row["bruksenhetId"]
+            if unit and unit not in seen:  # a unit with two addresses counts at the first
+                seen.add(unit)
+                numbers = (int(row[name] or 0) for name in
+                           ("gardsnummer", "bruksnummer", "festenummer", "seksjonsnummer"))
+                units[address, *numbers, types.get(unit, 0)] += 1
+    return [(*place, lon, lat) for place, (_, lon, lat) in addresses.items()], units
+
+
+def plain(address):
+    """An address without spaces, dots and capitals: "7.Juni Plassen 1" is "7. juni-plassen 1"."""
+    return re.sub(r"[^0-9a-zæøåéüöä]", "", address.casefold())
 
 
 # ---------- 2. transfers ----------
@@ -213,168 +238,69 @@ def search_url(street, start="", end=""):
 
 
 def parse_sales(data, today):
-    """Keep only property number and date of each record. Names go no further than here."""
+    """Keep what tells homes apart, their type, place and dates. Names go no further than here.
+
+    A row is (gnr, bnr, fnr, snr, date, share number, 1881's id of the home, property type, use,
+    kind of transfer, whether it was of a part, number of transfers, address, postcode, lat, lon).
+    A flat in a housing co-operative has a share number, and sometimes no property number (0).
+    """
     if not isinstance(data, dict) or "Properties" not in data:
         raise Stopped("1881's answer has no Properties list; its format may have changed.")
+    if type(data.get("TotalCount")) is not int:
+        raise Stopped("1881's answer has no TotalCount; its format may have changed.")
     sales = data["Properties"] or []
-    rows, unmapped, undated = set(), 0, 0
+    rows, undated = set(), 0
     for sale in sales:
-        if sale.get("Gnr") in (None, "") or sale.get("Bnr") in (None, ""):
-            unmapped += 1  # among others shares in housing co-operatives
-            continue
         day = str(sale.get("SortableDate") or "")[:10]
         try:
             valid = "1800" < day <= today and date.fromisoformat(day).isoformat() == day
         except ValueError:
             valid = False
-        if not valid:
+        if not valid or not sale.get("BuildingId"):
             undated += 1
             continue
-        rows.add((*(int(sale.get(name) or 0) for name in ("Gnr", "Bnr", "Fnr", "Snr")), day))
-    totals = [value for name, value in data.items()
-              if type(value) is int and re.search(r"total|count|hits|antall", name, re.IGNORECASE)]
-    return {"rows": rows, "count": len(sales), "total": max(totals, default=None),
-            "unmapped": unmapped, "undated": undated}
+        point = sale.get("Coordinate") or {}
+        share = str(sale.get("ShareNumber") or "")
+        home = str(sale["BuildingId"])
+        rows.add((*(int(sale.get(name) or 0) for name in ("Gnr", "Bnr", "Fnr", "Snr")), day, share, home,
+                  *(str(sale.get(name) or "") for name in ("PropertyType", "Type", "SaleType")),
+                  int(bool(sale.get("PartOf"))), int(sale.get("SalesCount") or 0),
+                  str(sale.get("Address") or ""), str(sale.get("PostCode") or ""),
+                  float(point.get("Lat") or 0), float(point.get("Lon") or 0)))
+    return {"rows": rows, "count": len(sales), "total": data["TotalCount"], "undated": undated}
 
 
-def looks_capped(page, caps, trust_total):
-    return (trust_total and page["total"] is not None and page["total"] > page["count"]
-            or page["count"] in caps
-            or page["count"] >= ROUND and page["count"] % ROUND == 0)
+def fetch_street(client, street, pace, today=None):
+    """Every home 1881 lists for a street, each with its latest transfer.
 
-
-class Ignored(Exception):
-    """The date limits had no or the wrong effect."""
-
-
-def fetch_street(client, street, pace, caps=(), trust_total=True, today=None):
-    """All transfers 1881 lists for a street.
-
-    If the answer looks cut off, the search is repeated for shorter periods and the parts are
-    joined. status: "whole", "split" (it was cut off, and the parts filled it) or "capped"
-    (it seems cut off and splitting did not help, so records may be missing).
-
-    A number in the answer that is larger than its list of records may be the true total, or
-    something else (a page size, say). It is something else if searching by period finds no
-    more records; "odd_total" tells of that.
+    An answer holds at most 500 homes, those with the newest transfers, and "TotalCount" says
+    how many there are (seen 2026-12-25). For the rest the search is repeated for the time up to
+    the oldest date so far, until as many homes are in as TotalCount announced. A search for a
+    period gives each home's latest transfer and number of transfers WITHIN it, so what counts
+    is a home's first appearance: nothing newer exists, and its number is of all transfers.
+    status: "whole", or "capped" with the number of homes still "missing".
     """
     today = today or date.today().isoformat()
-
-    def fetch(start=None, end=None, form=None):
-        dates = [day.strftime(form) if day else "" for day in (start, end)]
-        return parse_sales(client.get(search_url(street, *dates), pace, SALE_HEADERS), today)
-
-    def split(page, start, end, form, trust):
-        """All records of a period whose own answer looks cut off."""
-        days = sorted(row[4] for row in page["rows"])
-        if not days:
-            raise Ignored
-        middle = date.fromisoformat(days[len(days) // 2])
-        if days[-1] == middle.isoformat():
-            middle -= timedelta(days=1)
-        if start and middle < start:
-            raise Ignored  # a single day that is still cut off
-        rows, count = set(), 0
-        for first, last in ((start, middle), (middle + timedelta(days=1), end)):
-            part = fetch(first, last, form)
-            if any(first and row[4] < first.isoformat() or last and row[4] > last.isoformat()
-                   for row in part["rows"]):
-                raise Ignored
-            if looks_capped(part, caps, trust):
-                more, number = split(part, first, last, form, trust)
-            else:
-                more, number = part["rows"], part["count"]
-            rows |= more
-            count += number
-        if not page["rows"] <= rows:
-            raise Ignored
-        return rows, count
-
-    page = fetch()
-    rows, status, odd_total = page["rows"], "whole", False
-    suspect = looks_capped(page, caps, trust_total)
-    if suspect:
-        status = "capped"
-        larger = trust_total and page["total"] is not None and page["total"] > page["count"]
-        for trust, form in [(t, f) for t in ((True, False) if larger else (False,)) for f in DATE_FORMATS]:
-            try:
-                rows, count = split(page, None, None, form, trust)
-            except Ignored:
-                continue
-            # Records without a date fall out of a search by date; they are no sign of a cap.
-            count += page["undated"] + page["unmapped"]
-            if len(rows) == len(page["rows"]):
-                status, odd_total = "whole", larger
-            elif not larger or count >= page["total"]:
-                status = "split"
+    homes, end, pages, total, undated = {}, None, 0, None, 0
+    while True:
+        # The last day of a period is left out by 1881, and a period with one end is ignored.
+        dates = (FIRST_DAY.strftime(DATE_FORMAT), end.strftime(DATE_FORMAT)) if end else ("", "")
+        page = parse_sales(client.get(search_url(street, *dates), pace, SALE_HEADERS), today)
+        pages += 1
+        if total is None:
+            total, undated = page["total"], page["undated"]
+        if end and any(row[4] >= end.isoformat() for row in page["rows"]):
+            raise Stopped(f"{street}: 1881 ignored the period asked for; its search may have changed.")
+        for row in sorted(page["rows"], key=lambda row: row[4], reverse=True):
+            homes.setdefault(row[6], row)
+        if len(homes) + undated >= total or page["count"] >= page["total"] or not page["rows"]:
             break
-        if status == "capped":
-            rows = page["rows"]
-    return {"street": street, "fetched": today, "count": page["count"], "status": status,
-            "checked": suspect, "odd_total": odd_total, "unmapped": page["unmapped"],
-            "undated": page["undated"], "rows": sorted(rows)}
-
-
-def at_the_maximum(results, caps):
-    """Streets with the largest answer of all, if several share it or it is a known cap.
-
-    That is how a cap that is no round number shows. Streets already checked are left out.
-    """
-    largest = max((result["count"] for result in results), default=0)
-    same = [r for r in results if r["count"] == largest and r["status"] == "whole"]
-    if largest < 10 or len(same) < 3 and largest not in caps:
-        return []
-    return [r["street"] for r in same if not r["checked"]]
-
-
-# ---------- 3. building types ----------
-
-
-def property_type(client, gnr, bnr, pace):
-    """Dwelling class and whether the property is divided, as property_facts() finds them.
-
-    property_facts() turns a failed building request into "Ukjent/annet". Here a failure must
-    stay a failure, so the two requests are made again with the polite client.
-    """
-    try:
-        unit = client.get(f"{REG}/matrikkelenhet/{KOMMUNE}/{gnr}/{bnr}", pace)
-        if "matrikkelenhetId" not in unit:
-            raise Stopped("Eiendomsregisteret's answer has no matrikkelenhetId; its format may have changed.")
-        buildings = client.get(f"{REG}/bygningerForMatrikkelenhet/{unit['matrikkelenhetId']}", pace)
-    except Failed as error:
-        if "HTTP 4" in str(error):  # the register does not know it
-            return {"type": None, "sectioned": None}
-        raise
-    kinds = [building.get("type") for building in buildings if building.get("type")]
-    kind = _klasse(kinds)
-    if kind == "Annet bolig" and any(k.startswith("124") for k in kinds):
-        kind = "Tomannsbolig"  # 124: a house for two households, which _klasse() passes over
-    return {"type": kind, "sectioned": unit.get("isSeksjonert")}
-
-
-def types_wanted(addresses, results):
-    """Undivided properties with one address and a transfer: the only ones whose type decides."""
-    here = Counter(address[3:6] for address in addresses)
-    units = {address[3:6]: address[8] or 0 for address in addresses}
-    dated, divided = set(), set()
-    for result in results:
-        for gnr, bnr, fnr, snr, _ in result["rows"]:
-            (divided if snr else dated).add((gnr, bnr, fnr))
-    # The register is asked by gnr/bnr, which for a leasehold plot is the landowner's property.
-    return sorted(key for key in dated - divided
-                  if here[key] == 1 and units[key] <= MAX_UNITS_IN_ONE_HOME and not key[2])
-
-
-def read_types(path):
-    types = {}
-    if path.exists():
-        for line in path.read_text(encoding="utf-8").splitlines():
-            try:
-                row = json.loads(line)
-                types[tuple(row["key"])] = {"type": row["type"], "sectioned": row["sectioned"]}
-            except ValueError:
-                continue  # a line cut off when the run was stopped
-    return types
+        oldest = date.fromisoformat(min(row[4] for row in page["rows"])) + timedelta(days=1)
+        end = oldest if end is None or oldest < end else end - timedelta(days=1)
+    missing = max(0, total - len(homes) - undated)
+    return {"street": street, "fetched": today, "count": total, "pages": pages,
+            "status": "capped" if missing else "whole", "missing": missing,
+            "undated": undated, "rows": sorted(homes.values())}
 
 
 # ---------- the run ----------
@@ -404,58 +330,49 @@ class Progress:
 class Collection:
     def __init__(self, folder, client, args):
         self.folder, self.client, self.args = folder, client, args
-        self.types_file = folder / "cache" / "types.jsonl"
+        self.files = {folder / "cache" / "kartverket" / url.rpartition("/")[2]: url
+                      for url in (DWELLINGS_FILE, BUILDINGS_FILE)}
+        self._registers = None
 
-    def address_file(self, postcode):
-        return self.folder / "cache" / "addresses" / f"{postcode}.json"
+    def collect_registers(self):
+        for path, url in self.files.items():
+            if not path.exists():
+                print(f"fetching {path.name}", flush=True)
+                try:
+                    body = self.client.get(url, 1, read=check_zip)
+                except Failed as error:
+                    raise Stopped(f"{error}.") from None
+                path.parent.mkdir(parents=True, exist_ok=True)
+                temporary = path.with_suffix(".tmp")
+                temporary.write_bytes(body)
+                temporary.replace(path)
 
-    def addresses(self):
-        """(street, number, postcode, gnr, bnr, fnr, lon, lat, units) of every cached address."""
-        out = {}
-        for path in sorted((self.folder / "cache" / "addresses").glob("*.json")):
-            for street, nr, gnr, bnr, fnr, _, lon, lat, units in load(path)["rows"]:
-                # Buildings that share an address on one property (undernummer) are one address.
-                key = street, nr, path.stem, gnr, bnr, fnr
-                if key in out:
-                    lon, lat, before = out[key]
-                    units = None if units is None and before is None else (units or 0) + (before or 0)
-                out[key] = lon, lat, units
-        return [(*key, *value) for key, value in sorted(
-            out.items(), key=lambda item: (item[0][0], natural_key(item[0][1]), item[0][2:]))]
+    def registers(self):
+        """(addresses, units) as read_dwellings() returns them."""
+        if self._registers is None:
+            dwellings, buildings = self.files
+            self._registers = read_dwellings(dwellings, read_buildings(buildings))
+        return self._registers
 
     def results(self):
         return [load(path) for path in sorted((self.folder / "cache" / "streets").glob("*.json"))]
 
-    def collect_addresses(self):
-        missing = [code for code in self.args.postcodes if not self.address_file(code).exists()]
-        progress, found = Progress("postcodes", len(missing), self.client), 0
-        for postcode in missing:
-            try:
-                result = fetch_postcode(self.client, postcode, self.args.kartverket_pace)
-            except Failed as error:
-                raise Stopped(f"Postcode {postcode}: {error}.") from None
-            save(self.address_file(postcode), result)
-            found += len(result["rows"])
-            progress.step(f"{found} addresses")
-
     def streets(self):
         """The streets to search: those with an address in the chosen postcodes, up to --limit."""
         chosen = set(self.args.postcodes)
-        names = sorted({address[0] for address in self.addresses() if address[2] in chosen})
+        names = sorted({address[0] for address in self.registers()[0] if address[2] in chosen})
         return names[:self.args.limit]
 
     def collect_streets(self, names):
         missing = [name for name in names if not street_file(self.folder, name).exists()]
         done = self.results()
-        caps = {result["count"] for result in done if result["status"] != "whole"}
         progress = Progress("streets", len(missing), self.client)
-        records = failed_in_a_row = 0
+        homes = failed_in_a_row = 0
         failed = []
-        empty = all(not result["count"] for result in done)
+        fresh = []
         for name in missing:
             try:
-                odd = sum(earlier["odd_total"] for earlier in done)
-                result = fetch_street(self.client, name, self.args.pace, caps, trust_total=odd < 3)
+                result = fetch_street(self.client, name, self.args.pace)
             except Failed as error:
                 failed.append(name)
                 failed_in_a_row += 1
@@ -464,151 +381,88 @@ class Collection:
                 progress.step(f"{name} failed")
                 continue
             failed_in_a_row = 0
-            if result["status"] != "whole":
-                caps.add(result["count"])
             save(street_file(self.folder, name), result)
-            done.append(result)
-            records += len(result["rows"])
-            empty = empty and not result["count"]
-            if empty and len(done) >= EMPTY_STREETS_ALARM:
-                for earlier in done:  # do not remember these as streets without transfers
+            fresh.append(result)
+            homes += len(result["rows"])
+            if not homes and not done and len(fresh) >= EMPTY_STREETS_ALARM:
+                for earlier in fresh:  # do not remember these as streets without transfers
                     street_file(self.folder, earlier["street"]).unlink(missing_ok=True)
-                raise Stopped(f"The first {len(done)} streets gave no transfers at all, so the search "
+                raise Stopped(f"The first {len(fresh)} streets gave no transfers at all, so the search "
                               "probably no longer answers as it did.")
-            progress.step(f"{records} transfers")
-        again = at_the_maximum(done, caps)
-        if again:
-            print(f"{len(again)} streets have the same number of records, the most of any: "
-                  "checking whether that is a limit")
-        for name in again:
-            size = max(result["count"] for result in done)
-            try:
-                result = fetch_street(self.client, name, self.args.pace, caps | {size})
-            except Failed as error:
-                raise Stopped(f"{name}: {error}.") from None
-            save(street_file(self.folder, name), result)
+            progress.step(f"{homes} homes")
         return failed
-
-    def collect_types(self):
-        known = read_types(self.types_file)
-        missing = [key for key in types_wanted(self.addresses(), self.results()) if key not in known]
-        progress, failed_in_a_row = Progress("building types", len(missing), self.client), 0
-        self.types_file.parent.mkdir(parents=True, exist_ok=True)
-        with self.types_file.open("a", encoding="utf-8") as out:
-            if missing and out.tell():
-                out.write("\n")  # in case the last line was cut off
-            for key in missing:
-                try:
-                    kind = property_type(self.client, key[0], key[1], self.args.kartverket_pace)
-                except Failed as error:
-                    failed_in_a_row += 1
-                    if failed_in_a_row >= MAX_FAILED_IN_A_ROW:
-                        raise Stopped(f"{failed_in_a_row} properties in a row failed (last: {error}).") from None
-                    continue
-                failed_in_a_row = 0
-                out.write(json.dumps({"key": key, **kind}, ensure_ascii=False) + "\n")
-                out.flush()
-                progress.step(f"{len(known) + progress.done} known")
 
     def plan(self):
         """What is left to fetch, without fetching it."""
-        codes = [code for code in self.args.postcodes if not self.address_file(code).exists()]
-        lines = [f"postcodes left: {len(codes)} of {len(self.args.postcodes)}"]
-        seconds = len(codes) * self.args.kartverket_pace
-        if codes:
-            lines.append("streets left: not known until the addresses are in (Oslo has about 2,500)")
-            seconds += min(2500, self.args.limit or 2500) * self.args.pace
+        if not all(path.exists() for path in self.files):
+            streets = min(2534, self.args.limit or 2534)
+            lines = ["Kartverket's files are not in yet, so the streets are not known (2,534 in December 2026)"]
         else:
             names = self.streets()
-            left = [name for name in names if not street_file(self.folder, name).exists()]
-            lines.append(f"streets left: {len(left)} of {len(names)}")
-            seconds += len(left) * self.args.pace
-        if self.args.types:
-            wanted = types_wanted(self.addresses(), self.results())
-            left = [key for key in wanted if key not in read_types(self.types_file)]
-            lines.append(f"building types left: {len(left)} properties known so far, two requests each")
-            seconds += 2 * len(left) * self.args.kartverket_pace
-        lines.append(f"at least {duration(seconds)} at this pace")
+            streets = sum(not street_file(self.folder, name).exists() for name in names)
+            lines = [f"streets left: {streets} of {len(names)}"]
+        # All 2,534 streets took about 2,900 requests: 500 homes come in one.
+        lines.append(f"at least {duration(streets * 1.15 * self.args.pace)} at this pace")
         return "\n".join(lines)
 
     def write(self):
         """Join the cache into oslo_transfers.json. Returns the lines of a summary."""
-        addresses, results = self.addresses(), self.results()
+        addresses, units = self.registers()
         names = sorted({address[0] for address in addresses})
         number = {name: index for index, name in enumerate(names)}
-        on_street = {(address[0], address[3:6]) for address in addresses}
-        usable = [r for r in results if r["status"] != "capped" and r["street"] in number]
-        capped = sorted(r["street"] for r in results if r["status"] == "capped")
-        newest, seen, dates, elsewhere = {}, defaultdict(set), defaultdict(set), 0
+        places = {plain(f"{address[0]} {address[1]}"): index for index, address in enumerate(addresses)}
+        results = [r for r in self.results() if r["street"] in number]
+        usable = [r for r in results if r["status"] == "whole"]
+        capped = {r["street"]: r["missing"] for r in results if r["status"] != "whole"}
+        homes, unplaced, listed_before = [], 0, set()
         for result in usable:
-            for gnr, bnr, fnr, snr, day in result["rows"]:
-                if (result["street"], (gnr, bnr, fnr)) not in on_street:
-                    elsewhere += 1  # not at an address in the street that was searched
-                    continue
-                key = gnr, bnr, fnr, snr
-                newest[key] = max(day, newest.get(key, ""))
-                seen[key].add(number[result["street"]])
-                dates[key].add(day)
-        whole_city = (len(usable) == len(names)
-                      and all(self.address_file(code).exists() for code in POSTCODES))
+            for gnr, bnr, fnr, snr, day, share, home, kind, use, sale, part, count, address, *_ in result["rows"]:
+                if gnr:  # without a property number the id is unique only within its street
+                    if home in listed_before:
+                        continue
+                    listed_before.add(home)
+                place = places.get(plain(address))
+                unplaced += place is None
+                homes.append([number[result["street"]], place, gnr, bnr, fnr, snr, share, day,
+                              kind, use, sale, part, count])
         days = sorted(r["fetched"] for r in usable)
-        counted = Counter(min(key[3], 1) for key in newest)
-        types = read_types(self.types_file)
         meta = {
-            "format": "oslo-transfers-v1",
+            "format": "oslo-transfers-v2",
             "generated": days[-1] if days else None,
             "first_fetched": days[0] if days else None,
-            "scope": "all Oslo" if whole_city else f"{len(usable)} streets",
-            "sources": {"addresses": GEONORGE, "latest_transfer": SALE_SEARCH, "types": REG},
-            "counts": {"addresses": len(addresses), "streets": len(names), "streets_searched": len(usable),
-                       "whole_properties_dated": counted[0], "sections_dated": counted[1],
-                       "records_outside_the_street": elsewhere,
-                       "records_without_property_number": sum(r["unmapped"] for r in usable),
-                       "records_without_date": sum(r["undated"] for r in usable),
-                       "properties_with_type": len(types)},
-            "capped_streets": capped,
-            "privacy": "A transfer date for each property; for private/local use. Holds no names.",
+            "scope": "all Oslo" if len(usable) == len(names) else f"{len(usable)} streets",
+            "sources": {"dwellings": DWELLINGS_FILE, "buildings": BUILDINGS_FILE, "transfers": SALE_SEARCH},
+            "columns": {
+                "addresses": ["street", "number", "postcode", "lon", "lat"],
+                "units": ["address", "gnr", "bnr", "fnr", "snr", "building type", "count"],
+                "homes": ["street", "address", "gnr", "bnr", "fnr", "snr", "share", "date", "property type",
+                          "use", "kind of transfer", "of a part", "transfers"]},
+            "streets_left_out": capped,
+            "privacy": "A transfer date for each home; for private/local use. Holds no names.",
         }
         save(self.folder / "oslo_transfers.json", {
-            "meta": meta, "streets": names,
-            "searched": sorted(number[r["street"]] for r in usable),
+            "meta": meta, "streets": names, "searched": sorted(number[r["street"]] for r in usable),
             "addresses": [[number[a[0]], *a[1:]] for a in addresses],
-            "transfers": [[*key, newest[key], sorted(seen[key])] for key in sorted(newest)],
-            "types": {"/".join(map(str, key)): value for key, value in sorted(types.items()) if value["type"]},
+            "units": [[*key, count] for key, count in sorted(units.items())],
+            "homes": sorted(homes, key=lambda row: [str(value) for value in row]),
         })
         lines = [f"{meta['scope']}: {len(addresses)} addresses in {len(names)} streets, {len(usable)} searched",
-                 f"latest transfer known for {counted[0]} whole properties and {counted[1]} sections"]
-        split = [r for r in results if r["status"] == "split"]
-        if split:
-            lines.append(f"1881 cut off its answer for {len(split)} streets (at "
-                         f"{', '.join(map(str, sorted({r['count'] for r in split})))} records); "
-                         "they were fetched again in shorter periods")
+                 f"{sum(units.values())} dwellings and other units, {len(homes)} homes with a transfer, of which "
+                 f"{sum(bool(home[5]) for home in homes)} sections and {sum(bool(home[6]) for home in homes)} "
+                 "co-op shares"]
+        if unplaced:
+            lines.append(f"{unplaced} homes at an address Kartverket does not have")
         if capped:
-            lines.append(f"WARNING: {len(capped)} streets left out: their answers seem cut off and shorter "
-                         f"periods did not help, so old transfers may be missing: {', '.join(capped[:20])}")
-        if elsewhere:
-            lines.append(f"{elsewhere} records skipped: not at an address in the street searched")
-        odd = sum(r["odd_total"] for r in results)
-        if odd:
-            lines.append(f"{odd} answers held a number larger than their records, but searching by period "
-                         "found no more")
-        several = sum(len(group) > 1 for group in dates.values())
-        if several:
-            lines.append(f"{several} homes had more than one transfer listed; the latest is used")
-        if addresses and all(a[8] is None for a in addresses):
-            lines.append("WARNING: Geonorge gave no dwelling numbers, so small co-op blocks with one address "
-                         "cannot be left out without --types")
+            lines.append(f"WARNING: {len(capped)} streets left out, because 1881 announced more homes than it "
+                         f"gave: {', '.join(f'{name} ({missing})' for name, missing in list(capped.items())[:20])}")
         if days and (date.fromisoformat(days[-1]) - date.fromisoformat(days[0])).days > 60:
             lines.append(f"WARNING: streets were fetched from {days[0]} to {days[-1]}; the oldest miss "
                          "newer transfers. Delete oslo/cache/streets to fetch them again")
         return lines
 
     def run(self):
-        self.collect_addresses()
-        failed = self.collect_streets(self.streets())
-        if self.args.types:
-            self.collect_types()
-        return failed
+        self.collect_registers()
+        return self.collect_streets(self.streets())
 
 
 def postcode_list(text):
@@ -630,15 +484,12 @@ def positive(text):
 
 def main(argv=None, client=None, folder=FOLDER):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("--types", action="store_true", help="also fetch building types")
     parser.add_argument("--limit", type=int, metavar="N", help="search only the first N streets")
     parser.add_argument("--postcodes", type=postcode_list, default=POSTCODES, metavar="LIST",
                         help="only these, such as 0880,0850-0855")
     parser.add_argument("--dry-run", action="store_true", help="show what is left to fetch, and stop")
     parser.add_argument("--pace", type=positive, default=1.0, metavar="S",
                         help="seconds between requests to 1881 (default 1)")
-    parser.add_argument("--kartverket-pace", type=positive, default=0.5, metavar="S",
-                        help="seconds between requests to Kartverket (default 0.5)")
     args = parser.parse_args(argv)
     collection = Collection(folder, client or Client(), args)
     if args.dry_run:
