@@ -37,6 +37,14 @@ describe('initMap', () => {
     expect(houses.every(h => h.marker != null)).toBe(true);
   });
 
+  it('uses OpenStreetMap tiles and credits them with a link', () => {
+    const srcs = [...document.querySelectorAll<HTMLImageElement>('.leaflet-tile')].map(img => img.src);
+    expect(srcs.length).toBeGreaterThan(0);
+    expect(srcs.every(src => src.startsWith('https://tile.openstreetmap.org/'))).toBe(true);
+    const link = document.querySelector<HTMLAnchorElement>('.leaflet-control-attribution a[href*="openstreetmap"]')!;
+    expect(link.href).toBe('https://www.openstreetmap.org/copyright');
+  });
+
   it('notifies on marker click', () => {
     houses[0].marker!.fire('click');
     expect(onMarkerClick).toHaveBeenCalledWith(houses[0]);
